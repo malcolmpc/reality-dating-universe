@@ -1,0 +1,469 @@
+{
+  "medallion_layer": "bronze",
+  "source_name": "wikipedia_contestants_table",
+  "show_key": "ultimatum_us",
+  "captured_at_utc": "2026-12-10T19:20:43.023655+00:00",
+  "record_count": 46,
+  "records": [
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "April Marie",
+      "role": "issuing_ultimatum",
+      "original_partner": "Jake Cunningham",
+      "age": 23,
+      "result": "Split",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "Jake Cunningham",
+      "role": "partner",
+      "original_partner": "April Marie",
+      "age": 26,
+      "result": "Split",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "Colby Kissinger",
+      "role": "issuing_ultimatum",
+      "original_partner": "Madlyn Ballatori",
+      "age": 25,
+      "result": "Married",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "Madlyn Ballatori",
+      "role": "partner",
+      "original_partner": "Colby Kissinger",
+      "age": 24,
+      "result": "Married",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "Rae Williams",
+      "role": "issuing_ultimatum",
+      "original_partner": "Zay Wilson",
+      "age": 24,
+      "result": "Split",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "Zay Wilson",
+      "role": "partner",
+      "original_partner": "Rae Williams",
+      "age": 25,
+      "result": "Split",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "Shanique Imari",
+      "role": "issuing_ultimatum",
+      "original_partner": "Randall Griffen",
+      "age": 24,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "Randall Griffen",
+      "role": "partner",
+      "original_partner": "Shanique Imari",
+      "age": 26,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "Alexis Maloney",
+      "role": "issuing_ultimatum",
+      "original_partner": "Hunter Parr",
+      "age": 25,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "Hunter Parr",
+      "role": "partner",
+      "original_partner": "Alexis Maloney",
+      "age": 28,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "Nate Ruggles",
+      "role": "issuing_ultimatum",
+      "original_partner": "Lauren Pounds",
+      "age": 30,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 1,
+      "full_name": "Lauren Pounds",
+      "role": "partner",
+      "original_partner": "Nate Ruggles",
+      "age": 29,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 2,
+      "full_name": "Antonio Mattei",
+      "role": "issuing_ultimatum",
+      "original_partner": "Roxanne Kaiser",
+      "age": 30,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 2,
+      "full_name": "Roxanne Kaiser",
+      "role": "partner",
+      "original_partner": "Antonio Mattei",
+      "age": 31,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 2,
+      "full_name": "Lisa Horne",
+      "role": "issuing_ultimatum",
+      "original_partner": "Brian Okoye",
+      "age": 32,
+      "result": "Relationship",
+      "status": "Engaged"
+    },
+    {
+      "edition": "US",
+      "season": 2,
+      "full_name": "Brian Okoye",
+      "role": "partner",
+      "original_partner": "Lisa Horne",
+      "age": 29,
+      "result": "Relationship",
+      "status": "Engaged"
+    },
+    {
+      "edition": "US",
+      "season": 2,
+      "full_name": "Ryann McCracken",
+      "role": "issuing_ultimatum",
+      "original_partner": "James Morris",
+      "age": 24,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 2,
+      "full_name": "James Morris",
+      "role": "partner",
+      "original_partner": "Ryann McCracken",
+      "age": 24,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 2,
+      "full_name": "Trey Brunson",
+      "role": "issuing_ultimatum",
+      "original_partner": "Riah Nyree",
+      "age": 29,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 2,
+      "full_name": "Riah Nyree",
+      "role": "partner",
+      "original_partner": "Trey Brunson",
+      "age": 25,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 2,
+      "full_name": "Kat Shelton",
+      "role": "issuing_ultimatum",
+      "original_partner": "Alex Chapman",
+      "age": 28,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 2,
+      "full_name": "Alex Chapman",
+      "role": "partner",
+      "original_partner": "Kat Shelton",
+      "age": 32,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "Mariah",
+      "role": "issuing_ultimatum",
+      "original_partner": "Caleb",
+      "age": 24,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "Caleb",
+      "role": "partner",
+      "original_partner": "Mariah",
+      "age": 29,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "Zaina",
+      "role": "issuing_ultimatum",
+      "original_partner": "J.R.",
+      "age": 32,
+      "result": "Split",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "J.R.",
+      "role": "partner",
+      "original_partner": "Zaina",
+      "age": 33,
+      "result": "Split",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "Nick",
+      "role": "issuing_ultimatum",
+      "original_partner": "Sandy",
+      "age": 38,
+      "result": "Split",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "Sandy",
+      "role": "partner",
+      "original_partner": "Nick",
+      "age": 27,
+      "result": "Split",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "Scotty",
+      "role": "issuing_ultimatum",
+      "original_partner": "Aria",
+      "age": 30,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "Aria",
+      "role": "partner",
+      "original_partner": "Scotty",
+      "age": 25,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "Vanessa",
+      "role": "issuing_ultimatum",
+      "original_partner": "Dave",
+      "age": 30,
+      "result": "Relationship",
+      "status": "Engaged"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "Dave",
+      "role": "partner",
+      "original_partner": "Vanessa",
+      "age": 34,
+      "result": "Relationship",
+      "status": "Engaged"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "Chanel",
+      "role": "issuing_ultimatum",
+      "original_partner": "Micah",
+      "age": 27,
+      "result": "Relationship",
+      "status": "Engaged"
+    },
+    {
+      "edition": "US",
+      "season": 3,
+      "full_name": "Micah",
+      "role": "partner",
+      "original_partner": "Chanel",
+      "age": 28,
+      "result": "Relationship",
+      "status": "Engaged"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "Blake",
+      "role": "issuing_ultimatum",
+      "original_partner": "Hayley",
+      "age": 26,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "Hayley",
+      "role": "partner",
+      "original_partner": "Blake",
+      "age": 23,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "Ashley",
+      "role": "issuing_ultimatum",
+      "original_partner": "Killian",
+      "age": 26,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "Killian",
+      "role": "partner",
+      "original_partner": "Ashley",
+      "age": 29,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "Casey",
+      "role": "issuing_ultimatum",
+      "original_partner": "David",
+      "age": 34,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "David",
+      "role": "partner",
+      "original_partner": "Casey",
+      "age": 33,
+      "result": "Engaged",
+      "status": "Married"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "Luke",
+      "role": "issuing_ultimatum",
+      "original_partner": "Monica",
+      "age": 30,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "Monica",
+      "role": "partner",
+      "original_partner": "Luke",
+      "age": 28,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "Jessica Grace",
+      "role": "issuing_ultimatum",
+      "original_partner": "Edris",
+      "age": 35,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "Edris",
+      "role": "partner",
+      "original_partner": "Jessica Grace",
+      "age": 39,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "Alex",
+      "role": "issuing_ultimatum",
+      "original_partner": "Jebin",
+      "age": 23,
+      "result": "Removed",
+      "status": "Split"
+    },
+    {
+      "edition": "US",
+      "season": 4,
+      "full_name": "Jebin",
+      "role": "partner",
+      "original_partner": "Alex",
+      "age": 23,
+      "result": "Removed",
+      "status": "Split"
+    }
+  ]
+}

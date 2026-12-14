@@ -1,0 +1,1965 @@
+{
+  "scanned_at": "2026-12-13T03:07:27.739221+00:00",
+  "entries": [
+    {
+      "path": "PROJECT_STATE.md",
+      "type": "Documentation",
+      "size_bytes": 3057
+    },
+    {
+      "path": "ROADMAP_PLAN.md",
+      "type": "Documentation",
+      "size_bytes": 702
+    },
+    {
+      "path": "audit_script_shows.py",
+      "type": "Python Script",
+      "size_bytes": 1561
+    },
+    {
+      "path": "build_au_s8_db.py",
+      "type": "Python Script",
+      "size_bytes": 7395
+    },
+    {
+      "path": "build_love_island_relationships.py",
+      "type": "Python Script",
+      "size_bytes": 19007
+    },
+    {
+      "path": "build_s8_db.py",
+      "type": "Python Script",
+      "size_bytes": 9601
+    },
+    {
+      "path": "build_ultimatum_relationships.py",
+      "type": "Python Script",
+      "size_bytes": 16737
+    },
+    {
+      "path": "build_universe_relationships.py",
+      "type": "Python Script",
+      "size_bytes": 21471
+    },
+    {
+      "path": "build_universe_silver.py",
+      "type": "Python Script",
+      "size_bytes": 13720
+    },
+    {
+      "path": "data",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "data/love_island",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "data/love_island/au_s8_wiki_tables.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 18970
+    },
+    {
+      "path": "data/love_island/data_pipeline_tracker.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 1869
+    },
+    {
+      "path": "data/love_island/fandom_au_s8_photos.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 6183
+    },
+    {
+      "path": "data/love_island/fandom_us_s8_photos.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 9429
+    },
+    {
+      "path": "data/love_island/fandom_us_s8_tables.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 21646
+    },
+    {
+      "path": "data/love_island/file_map.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 47847
+    },
+    {
+      "path": "data/love_island/lineage_schema_detail.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 4252
+    },
+    {
+      "path": "data/love_island/lineage_transform_audit.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 13243
+    },
+    {
+      "path": "data/love_island/love_island.sqlite",
+      "type": "Staging / Raw Data",
+      "size_bytes": 1822720
+    },
+    {
+      "path": "data/love_island/love_island_episodes.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 577667
+    },
+    {
+      "path": "data/love_island/love_island_usa_episodes.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 280495
+    },
+    {
+      "path": "data/love_island/roadmap_plan.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 253
+    },
+    {
+      "path": "data/love_island/s8_episode_report.csv",
+      "type": "Staging / Raw Data",
+      "size_bytes": 1590
+    },
+    {
+      "path": "data/love_island/schema_inventory.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 5917
+    },
+    {
+      "path": "data/love_island/script_io_audit.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 6854
+    },
+    {
+      "path": "data/love_island/tvmaze_au_s8_episodes.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 12497
+    },
+    {
+      "path": "data/love_island/tvmaze_us_s8_episodes.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 23647
+    },
+    {
+      "path": "data/love_island/us_s8_tables_preview.md",
+      "type": "Staging / Raw Data",
+      "size_bytes": 17886
+    },
+    {
+      "path": "data/love_island/us_s8_wiki_tables.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 41408
+    },
+    {
+      "path": "data/universe",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "data/universe/bronze_lib_uk_cast.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 20007
+    },
+    {
+      "path": "data/universe/bronze_lib_us_cast.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 6976
+    },
+    {
+      "path": "data/universe/bronze_perfect_match_cast.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 14965
+    },
+    {
+      "path": "data/universe/bronze_thth_s1_cast.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 3266
+    },
+    {
+      "path": "data/universe/bronze_ultimatum_cast.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 10574
+    },
+    {
+      "path": "data/universe/bronze_ultimatum_queer_love_cast.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 5480
+    },
+    {
+      "path": "data/universe/bronze_ultimatum_tables.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 16248
+    },
+    {
+      "path": "data/universe/bronze_universe_pairings.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 211
+    },
+    {
+      "path": "data/universe/bronze_universe_tables.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 108102
+    },
+    {
+      "path": "data/universe/silver_love_island_edges.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 34125
+    },
+    {
+      "path": "data/universe/silver_relationship_edges.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 391930
+    },
+    {
+      "path": "data/universe/silver_ultimatum_edges.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 66048
+    },
+    {
+      "path": "data/universe/universe_photos.json",
+      "type": "Staging / Raw Data",
+      "size_bytes": 124029
+    },
+    {
+      "path": "episode_report.py",
+      "type": "Python Script",
+      "size_bytes": 5300
+    },
+    {
+      "path": "episodes_grabber.py",
+      "type": "Python Script",
+      "size_bytes": 1324
+    },
+    {
+      "path": "export_relationship_edges.py",
+      "type": "Python Script",
+      "size_bytes": 3859
+    },
+    {
+      "path": "export_universe_data.py",
+      "type": "Python Script",
+      "size_bytes": 12842
+    },
+    {
+      "path": "export_web_data.py",
+      "type": "Python Script",
+      "size_bytes": 24911
+    },
+    {
+      "path": "fetch_islander_photos.py",
+      "type": "Python Script",
+      "size_bytes": 7975
+    },
+    {
+      "path": "fetch_tvmaze_episodes.py",
+      "type": "Python Script",
+      "size_bytes": 4029
+    },
+    {
+      "path": "fetch_universe_pairings.py",
+      "type": "Python Script",
+      "size_bytes": 9103
+    },
+    {
+      "path": "fetch_universe_photos.py",
+      "type": "Python Script",
+      "size_bytes": 14008
+    },
+    {
+      "path": "generate_project_state.py",
+      "type": "Python Script",
+      "size_bytes": 5661
+    },
+    {
+      "path": "ingest_ultimatum_contestants_silver.py",
+      "type": "Python Script",
+      "size_bytes": 3911
+    },
+    {
+      "path": "preview_tables.py",
+      "type": "Python Script",
+      "size_bytes": 1260
+    },
+    {
+      "path": "pyproject.toml",
+      "type": "Config / Other",
+      "size_bytes": 66
+    },
+    {
+      "path": "run_pipeline.py",
+      "type": "Python Script",
+      "size_bytes": 2615
+    },
+    {
+      "path": "scrape_au_s8.py",
+      "type": "Python Script",
+      "size_bytes": 1346
+    },
+    {
+      "path": "scrape_lib_ultimatum_bronze.py",
+      "type": "Python Script",
+      "size_bytes": 10817
+    },
+    {
+      "path": "scrape_wiki_tables.py",
+      "type": "Python Script",
+      "size_bytes": 3599
+    },
+    {
+      "path": "scripts",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "scripts/scrape_ultimatum_bronze.py",
+      "type": "Python Script",
+      "size_bytes": 9452
+    },
+    {
+      "path": "seed_universe_bronze.py",
+      "type": "Python Script",
+      "size_bytes": 20360
+    },
+    {
+      "path": "site",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "site/app.js",
+      "type": "Frontend / Site File",
+      "size_bytes": 173
+    },
+    {
+      "path": "site/assets",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "site/assets/islanders",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "site/assets/islanders/au",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "site/assets/islanders/au/s8_adz.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 282482
+    },
+    {
+      "path": "site/assets/islanders/au/s8_alyssa.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 263082
+    },
+    {
+      "path": "site/assets/islanders/au/s8_amanda.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 292378
+    },
+    {
+      "path": "site/assets/islanders/au/s8_ava.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 260518
+    },
+    {
+      "path": "site/assets/islanders/au/s8_heidi.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 278468
+    },
+    {
+      "path": "site/assets/islanders/au/s8_jack.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 258758
+    },
+    {
+      "path": "site/assets/islanders/au/s8_jai.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 245272
+    },
+    {
+      "path": "site/assets/islanders/au/s8_jared.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 289050
+    },
+    {
+      "path": "site/assets/islanders/au/s8_jarrar.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 247528
+    },
+    {
+      "path": "site/assets/islanders/au/s8_jordan.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 256414
+    },
+    {
+      "path": "site/assets/islanders/au/s8_keanu.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 262430
+    },
+    {
+      "path": "site/assets/islanders/au/s8_kylie.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 266368
+    },
+    {
+      "path": "site/assets/islanders/au/s8_lachie.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 244712
+    },
+    {
+      "path": "site/assets/islanders/au/s8_layla.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 237030
+    },
+    {
+      "path": "site/assets/islanders/au/s8_mackaela.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 273184
+    },
+    {
+      "path": "site/assets/islanders/au/s8_nat.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 215506
+    },
+    {
+      "path": "site/assets/islanders/au/s8_oli.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 312776
+    },
+    {
+      "path": "site/assets/islanders/au/s8_phoebe.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 248512
+    },
+    {
+      "path": "site/assets/islanders/au/s8_reiss.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 289708
+    },
+    {
+      "path": "site/assets/islanders/au/s8_sammi.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 247066
+    },
+    {
+      "path": "site/assets/islanders/au/s8_shawnee.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 223360
+    },
+    {
+      "path": "site/assets/islanders/au/s8_zel.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 317458
+    },
+    {
+      "path": "site/assets/islanders/us",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "site/assets/islanders/us/s8_alannah.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 281614
+    },
+    {
+      "path": "site/assets/islanders/us/s8_amora.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 335298
+    },
+    {
+      "path": "site/assets/islanders/us/s8_aniya.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 147330
+    },
+    {
+      "path": "site/assets/islanders/us/s8_beatriz.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 237050
+    },
+    {
+      "path": "site/assets/islanders/us/s8_bryce.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 302200
+    },
+    {
+      "path": "site/assets/islanders/us/s8_caleb.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 296768
+    },
+    {
+      "path": "site/assets/islanders/us/s8_carl.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 183978
+    },
+    {
+      "path": "site/assets/islanders/us/s8_chandlar.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 322416
+    },
+    {
+      "path": "site/assets/islanders/us/s8_chay.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 308418
+    },
+    {
+      "path": "site/assets/islanders/us/s8_corbin.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 466238
+    },
+    {
+      "path": "site/assets/islanders/us/s8_corey.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 267520
+    },
+    {
+      "path": "site/assets/islanders/us/s8_dylan.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 203240
+    },
+    {
+      "path": "site/assets/islanders/us/s8_gabriel.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 265126
+    },
+    {
+      "path": "site/assets/islanders/us/s8_gal.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 188310
+    },
+    {
+      "path": "site/assets/islanders/us/s8_jaiden.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 225820
+    },
+    {
+      "path": "site/assets/islanders/us/s8_jen.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 286672
+    },
+    {
+      "path": "site/assets/islanders/us/s8_kayda.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 85394
+    },
+    {
+      "path": "site/assets/islanders/us/s8_kc.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 252428
+    },
+    {
+      "path": "site/assets/islanders/us/s8_kenzie.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 372970
+    },
+    {
+      "path": "site/assets/islanders/us/s8_keyon.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 299626
+    },
+    {
+      "path": "site/assets/islanders/us/s8_kyle.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 229808
+    },
+    {
+      "path": "site/assets/islanders/us/s8_melanie.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 163668
+    },
+    {
+      "path": "site/assets/islanders/us/s8_parmida.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 176808
+    },
+    {
+      "path": "site/assets/islanders/us/s8_ronnie.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 207220
+    },
+    {
+      "path": "site/assets/islanders/us/s8_ryan.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 220130
+    },
+    {
+      "path": "site/assets/islanders/us/s8_sean.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 197230
+    },
+    {
+      "path": "site/assets/islanders/us/s8_sincere.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 277290
+    },
+    {
+      "path": "site/assets/islanders/us/s8_sol.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 190830
+    },
+    {
+      "path": "site/assets/islanders/us/s8_sydney.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 325642
+    },
+    {
+      "path": "site/assets/islanders/us/s8_tierra.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 332562
+    },
+    {
+      "path": "site/assets/islanders/us/s8_tino.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 302362
+    },
+    {
+      "path": "site/assets/islanders/us/s8_trae.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 264750
+    },
+    {
+      "path": "site/assets/islanders/us/s8_trinity.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 140948
+    },
+    {
+      "path": "site/assets/islanders/us/s8_zach.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 133298
+    },
+    {
+      "path": "site/assets/universe",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "site/assets/universe/aanu.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/aaron-murrell.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16094
+    },
+    {
+      "path": "site/assets/universe/abbey-humphreys.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 20704
+    },
+    {
+      "path": "site/assets/universe/abhishek-chatterjee.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 38437
+    },
+    {
+      "path": "site/assets/universe/ajay-cheema.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 29664
+    },
+    {
+      "path": "site/assets/universe/alara-taneri.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 90428
+    },
+    {
+      "path": "site/assets/universe/alex-begyinah.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/assets/universe/alex-chapman.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 51676
+    },
+    {
+      "path": "site/assets/universe/alex-zamora.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 20572
+    },
+    {
+      "path": "site/assets/universe/alex.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 20582
+    },
+    {
+      "path": "site/assets/universe/alexa-alfia.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16398
+    },
+    {
+      "path": "site/assets/universe/amber-desiree-smith.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 21272
+    },
+    {
+      "path": "site/assets/universe/amber-pike.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 80000
+    },
+    {
+      "path": "site/assets/universe/amy-jane.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 40312
+    },
+    {
+      "path": "site/assets/universe/anne-sophie-petit-frere.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 45172
+    },
+    {
+      "path": "site/assets/universe/antonio-mattei.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 64956
+    },
+    {
+      "path": "site/assets/universe/april-marie.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 32774
+    },
+    {
+      "path": "site/assets/universe/aria.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 63715
+    },
+    {
+      "path": "site/assets/universe/ashleigh-berry.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 27312
+    },
+    {
+      "path": "site/assets/universe/ashley-johnson.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 44489
+    },
+    {
+      "path": "site/assets/universe/ashley.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 25158
+    },
+    {
+      "path": "site/assets/universe/aussie-chau.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 44034
+    },
+    {
+      "path": "site/assets/universe/bardha-krasniqi.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 25184
+    },
+    {
+      "path": "site/assets/universe/bartise-bowden.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 20490
+    },
+    {
+      "path": "site/assets/universe/benaiah-grunewald-brydie.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16666
+    },
+    {
+      "path": "site/assets/universe/billy-jervis.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 25520
+    },
+    {
+      "path": "site/assets/universe/blake.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40020
+    },
+    {
+      "path": "site/assets/universe/blue-braithwaite.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/assets/universe/bobby-johnson.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 21932
+    },
+    {
+      "path": "site/assets/universe/brennon-lemieux.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 19962
+    },
+    {
+      "path": "site/assets/universe/brianna-balram.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39084
+    },
+    {
+      "path": "site/assets/universe/bridget-matloff.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 14487
+    },
+    {
+      "path": "site/assets/universe/britney-thompson.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 40850
+    },
+    {
+      "path": "site/assets/universe/brittan-byrd.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 57042
+    },
+    {
+      "path": "site/assets/universe/bryton-constantin.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 31463
+    },
+    {
+      "path": "site/assets/universe/caitlin-mckee.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 11760
+    },
+    {
+      "path": "site/assets/universe/calvin-crooks.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 76702
+    },
+    {
+      "path": "site/assets/universe/cameron-hamilton.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 28736
+    },
+    {
+      "path": "site/assets/universe/carlton-morton.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 60536
+    },
+    {
+      "path": "site/assets/universe/casey.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 72050
+    },
+    {
+      "path": "site/assets/universe/catherine-richards.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 17726
+    },
+    {
+      "path": "site/assets/universe/chanel.png",
+      "type": "Cached Media Asset",
+      "size_bytes": 6036
+    },
+    {
+      "path": "site/assets/universe/charlie-antony.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/charlie-mawson.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 19900
+    },
+    {
+      "path": "site/assets/universe/chase-demoor.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 72972
+    },
+    {
+      "path": "site/assets/universe/chevanique-t.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/assets/universe/chloe-veitch.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 55512
+    },
+    {
+      "path": "site/assets/universe/chris-hahn.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 90428
+    },
+    {
+      "path": "site/assets/universe/chris-o-byrne.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/christine-hogan.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/christine-obanor.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 27472
+    },
+    {
+      "path": "site/assets/universe/ciara-murphy.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 27530
+    },
+    {
+      "path": "site/assets/universe/cole-barnett.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 23112
+    },
+    {
+      "path": "site/assets/universe/colleen-reed.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 77130
+    },
+    {
+      "path": "site/assets/universe/colony-reeves.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 45172
+    },
+    {
+      "path": "site/assets/universe/conor-griffin.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 22788
+    },
+    {
+      "path": "site/assets/universe/cuba-riggs.png",
+      "type": "Cached Media Asset",
+      "size_bytes": 2440
+    },
+    {
+      "path": "site/assets/universe/damian-powers.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 51554
+    },
+    {
+      "path": "site/assets/universe/danielle-drouin.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 125622
+    },
+    {
+      "path": "site/assets/universe/danielle-kelly.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/danielle-ruhl.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 22458
+    },
+    {
+      "path": "site/assets/universe/dave-hand.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 41086
+    },
+    {
+      "path": "site/assets/universe/dave.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 50294
+    },
+    {
+      "path": "site/assets/universe/david-birtwistle.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 62238
+    },
+    {
+      "path": "site/assets/universe/david.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 51884
+    },
+    {
+      "path": "site/assets/universe/deepti-vempati.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16798
+    },
+    {
+      "path": "site/assets/universe/demari-davis.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 37010
+    },
+    {
+      "path": "site/assets/universe/demi-brown.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16366
+    },
+    {
+      "path": "site/assets/universe/demola-ayilara.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 33300
+    },
+    {
+      "path": "site/assets/universe/demola-mann.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 33300
+    },
+    {
+      "path": "site/assets/universe/diamond-jack.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 66270
+    },
+    {
+      "path": "site/assets/universe/dom-gabriel.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 76702
+    },
+    {
+      "path": "site/assets/universe/dominique-defoe.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 35498
+    },
+    {
+      "path": "site/assets/universe/edris.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 43238
+    },
+    {
+      "path": "site/assets/universe/ella-liliana.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16608
+    },
+    {
+      "path": "site/assets/universe/elle.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 17858
+    },
+    {
+      "path": "site/assets/universe/elys-hutchinson.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 29080
+    },
+    {
+      "path": "site/assets/universe/faye-domaille.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 32430
+    },
+    {
+      "path": "site/assets/universe/francesca-emmanuel.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 28278
+    },
+    {
+      "path": "site/assets/universe/francesca-farago.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 52332
+    },
+    {
+      "path": "site/assets/universe/freddie-powell.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 21638
+    },
+    {
+      "path": "site/assets/universe/george-morgan.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/assets/universe/georgia-hassarati.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 54422
+    },
+    {
+      "path": "site/assets/universe/giannina-gibelli.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 66554
+    },
+    {
+      "path": "site/assets/universe/haley-cureton.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 82188
+    },
+    {
+      "path": "site/assets/universe/hannah-burns.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 33706
+    },
+    {
+      "path": "site/assets/universe/hannah-connolly.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/assets/universe/harry-jowsey.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 15571
+    },
+    {
+      "path": "site/assets/universe/hayley.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 24598
+    },
+    {
+      "path": "site/assets/universe/holly-kingdon.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 34308
+    },
+    {
+      "path": "site/assets/universe/holly-scarfone.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 57024
+    },
+    {
+      "path": "site/assets/universe/holly.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 34308
+    },
+    {
+      "path": "site/assets/universe/ines-tazi.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 76702
+    },
+    {
+      "path": "site/assets/universe/iyanna-mcneely.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 11406
+    },
+    {
+      "path": "site/assets/universe/izzy-fairthorne.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 46082
+    },
+    {
+      "path": "site/assets/universe/izzy-zapata.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 18798
+    },
+    {
+      "path": "site/assets/universe/j-r.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 57062
+    },
+    {
+      "path": "site/assets/universe/jacob.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 40530
+    },
+    {
+      "path": "site/assets/universe/jake-singleton-hill.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 14186
+    },
+    {
+      "path": "site/assets/universe/jalen-olomu-brown.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 55854
+    },
+    {
+      "path": "site/assets/universe/james-clark.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/james-joey-miller.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 17308
+    },
+    {
+      "path": "site/assets/universe/james-morris.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 81084
+    },
+    {
+      "path": "site/assets/universe/jarrette-jones.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 15784
+    },
+    {
+      "path": "site/assets/universe/jasmine-chamberlain.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 15936
+    },
+    {
+      "path": "site/assets/universe/javen-palmer.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 25322
+    },
+    {
+      "path": "site/assets/universe/jed-chouman.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 23694
+    },
+    {
+      "path": "site/assets/universe/jessica-batten.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 44518
+    },
+    {
+      "path": "site/assets/universe/jessica-grace.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 31488
+    },
+    {
+      "path": "site/assets/universe/jessica-vestal.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 14334
+    },
+    {
+      "path": "site/assets/universe/jimmy-presnell.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 15678
+    },
+    {
+      "path": "site/assets/universe/joanes.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40206
+    },
+    {
+      "path": "site/assets/universe/joey-sasso.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 76702
+    },
+    {
+      "path": "site/assets/universe/jonathan-harrold.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/assets/universe/joseph-subuola.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 36640
+    },
+    {
+      "path": "site/assets/universe/jr-warren.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 18054
+    },
+    {
+      "path": "site/assets/universe/justin-assada.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 18774
+    },
+    {
+      "path": "site/assets/universe/justine-joy-ndiba.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 31914
+    },
+    {
+      "path": "site/assets/universe/kal-pasha.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 23264
+    },
+    {
+      "path": "site/assets/universe/kariselle-snow.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 76702
+    },
+    {
+      "path": "site/assets/universe/katisha-atkinson.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 25632
+    },
+    {
+      "path": "site/assets/universe/kayla-richart.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 36642
+    },
+    {
+      "path": "site/assets/universe/kaz-bishop.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 90428
+    },
+    {
+      "path": "site/assets/universe/kelechi-dyke.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 72114
+    },
+    {
+      "path": "site/assets/universe/kelly-chase.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 56544
+    },
+    {
+      "path": "site/assets/universe/kenny-barnes.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 28906
+    },
+    {
+      "path": "site/assets/universe/kieran-holmes-darby.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 24814
+    },
+    {
+      "path": "site/assets/universe/killian.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 62154
+    },
+    {
+      "path": "site/assets/universe/komel-waqar.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/assets/universe/kori-sampson.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 50532
+    },
+    {
+      "path": "site/assets/universe/lauren-chamblin.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40010
+    },
+    {
+      "path": "site/assets/universe/lauren-speed.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 20660
+    },
+    {
+      "path": "site/assets/universe/laurie-marie.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/lexie-skipper.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 64440
+    },
+    {
+      "path": "site/assets/universe/lisa-hendrie.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16978
+    },
+    {
+      "path": "site/assets/universe/lisa-horne.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 35236
+    },
+    {
+      "path": "site/assets/universe/loll-sturgess.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/louis-russell.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 50214
+    },
+    {
+      "path": "site/assets/universe/lucy-syed.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40714
+    },
+    {
+      "path": "site/assets/universe/luke-watson.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/assets/universe/luke.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 45968
+    },
+    {
+      "path": "site/assets/universe/lydia-clyma.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 58636
+    },
+    {
+      "path": "site/assets/universe/lydia-james.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 14302
+    },
+    {
+      "path": "site/assets/universe/madison-errichiello.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 20914
+    },
+    {
+      "path": "site/assets/universe/madison-wyborny.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 47964
+    },
+    {
+      "path": "site/assets/universe/mal-wright.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 44277
+    },
+    {
+      "path": "site/assets/universe/mallory-zapata.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 28956
+    },
+    {
+      "path": "site/assets/universe/maria-benkhermaz.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 17596
+    },
+    {
+      "path": "site/assets/universe/mariah.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 36376
+    },
+    {
+      "path": "site/assets/universe/marie-robertson.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 46741
+    },
+    {
+      "path": "site/assets/universe/marissa-george.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 34038
+    },
+    {
+      "path": "site/assets/universe/mark-cuevas.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 65032
+    },
+    {
+      "path": "site/assets/universe/matt-bolton.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 30312
+    },
+    {
+      "path": "site/assets/universe/matthew-barnett.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 27942
+    },
+    {
+      "path": "site/assets/universe/matthew-smith.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 68556
+    },
+    {
+      "path": "site/assets/universe/megan-jupp.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 28730
+    },
+    {
+      "path": "site/assets/universe/melinda-melrose.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 46726
+    },
+    {
+      "path": "site/assets/universe/met-emir.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/assets/universe/micah-lussier.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 14924
+    },
+    {
+      "path": "site/assets/universe/micah.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 27332
+    },
+    {
+      "path": "site/assets/universe/mike-mitchell.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 83156
+    },
+    {
+      "path": "site/assets/universe/mitchell-eason.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 76702
+    },
+    {
+      "path": "site/assets/universe/monica.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 38282
+    },
+    {
+      "path": "site/assets/universe/monum.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/assets/universe/nancy-rodriguez.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 15872
+    },
+    {
+      "path": "site/assets/universe/natalie-cruz.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 47998
+    },
+    {
+      "path": "site/assets/universe/natalie-lee.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 12704
+    },
+    {
+      "path": "site/assets/universe/natasha-waters.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 17236
+    },
+    {
+      "path": "site/assets/universe/nick-thompson.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 12570
+    },
+    {
+      "path": "site/assets/universe/nick-uhlenhuth.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 28880
+    },
+    {
+      "path": "site/assets/universe/nick.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 28880
+    },
+    {
+      "path": "site/assets/universe/nicole-o-brien.png",
+      "type": "Cached Media Asset",
+      "size_bytes": 20790
+    },
+    {
+      "path": "site/assets/universe/nicole-stevens.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16266
+    },
+    {
+      "path": "site/assets/universe/nigel-jones.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 34984
+    },
+    {
+      "path": "site/assets/universe/olivia-lavelle.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 14806
+    },
+    {
+      "path": "site/assets/universe/olivia-rae.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 30882
+    },
+    {
+      "path": "site/assets/universe/ollie-sutherland.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16908
+    },
+    {
+      "path": "site/assets/universe/patrick-justus.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 25456
+    },
+    {
+      "path": "site/assets/universe/pilar-dizon.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 27978
+    },
+    {
+      "path": "site/assets/universe/priyanka-grewal.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 17026
+    },
+    {
+      "path": "site/assets/universe/rachel-recchia.png",
+      "type": "Cached Media Asset",
+      "size_bytes": 217040
+    },
+    {
+      "path": "site/assets/universe/rae-williams.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 61960
+    },
+    {
+      "path": "site/assets/universe/raelyn-cheung-sutton.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 55869
+    },
+    {
+      "path": "site/assets/universe/randall-griffen.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 82030
+    },
+    {
+      "path": "site/assets/universe/raven-ross.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16246
+    },
+    {
+      "path": "site/assets/universe/ray-gantt.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 26984
+    },
+    {
+      "path": "site/assets/universe/rhonda-paul.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 79970
+    },
+    {
+      "path": "site/assets/universe/ria-prosser.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 29548
+    },
+    {
+      "path": "site/assets/universe/richie.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40206
+    },
+    {
+      "path": "site/assets/universe/rory-newbrough.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 41410
+    },
+    {
+      "path": "site/assets/universe/ross-b.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16246
+    },
+    {
+      "path": "site/assets/universe/ross-millington.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/sabrina-egerton.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 19726
+    },
+    {
+      "path": "site/assets/universe/salvador-perez.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 10766
+    },
+    {
+      "path": "site/assets/universe/sam-klein.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 15950
+    },
+    {
+      "path": "site/assets/universe/sam-mark.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 9904
+    },
+    {
+      "path": "site/assets/universe/sammy-harper.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 13508
+    },
+    {
+      "path": "site/assets/universe/sandy.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 9506
+    },
+    {
+      "path": "site/assets/universe/sarover-aujla.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 23196
+    },
+    {
+      "path": "site/assets/universe/savannah-palacio.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 28841
+    },
+    {
+      "path": "site/assets/universe/scott-van-der-sluis.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 26440
+    },
+    {
+      "path": "site/assets/universe/scotty.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 68288
+    },
+    {
+      "path": "site/assets/universe/shaina-hurley.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 10900
+    },
+    {
+      "path": "site/assets/universe/sharlotte-ritchie.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16558
+    },
+    {
+      "path": "site/assets/universe/sharron-townsend.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 47164
+    },
+    {
+      "path": "site/assets/universe/shayne-jansen.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 19462
+    },
+    {
+      "path": "site/assets/universe/shirley-bekker.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16232
+    },
+    {
+      "path": "site/assets/universe/sikiru-alagbada.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 14690
+    },
+    {
+      "path": "site/assets/universe/sophie-tregaskiss.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 29128
+    },
+    {
+      "path": "site/assets/universe/sophie-willett.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 23980
+    },
+    {
+      "path": "site/assets/universe/stevan-ditter.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 54166
+    },
+    {
+      "path": "site/assets/universe/steven-smith.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 19698
+    },
+    {
+      "path": "site/assets/universe/tara-mason.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/taylor-burgen.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 29128
+    },
+    {
+      "path": "site/assets/universe/tom-jackson.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/tom-stroud.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 15426
+    },
+    {
+      "path": "site/assets/universe/trevor-sova.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 16034
+    },
+    {
+      "path": "site/assets/universe/vanessa.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 65230
+    },
+    {
+      "path": "site/assets/universe/westley-baer.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40782
+    },
+    {
+      "path": "site/assets/universe/will-richardson.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 76702
+    },
+    {
+      "path": "site/assets/universe/xanthi-perdikomatis.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 35345
+    },
+    {
+      "path": "site/assets/universe/yamen-sanders.jpg",
+      "type": "Cached Media Asset",
+      "size_bytes": 40684
+    },
+    {
+      "path": "site/assets/universe/yasmin-toseafa.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/assets/universe/yolanda.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 40776
+    },
+    {
+      "path": "site/assets/universe/yoly-rojas.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 35678
+    },
+    {
+      "path": "site/assets/universe/zanab-jaffrey.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 15166
+    },
+    {
+      "path": "site/assets/universe/zay-wilson.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 76702
+    },
+    {
+      "path": "site/assets/universe/zelania-ann-marie.webp",
+      "type": "Cached Media Asset",
+      "size_bytes": 39888
+    },
+    {
+      "path": "site/data",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "site/data/au",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "site/data/au/coupling_graph.json",
+      "type": "Web JSON Export",
+      "size_bytes": 5607
+    },
+    {
+      "path": "site/data/au/episodes.json",
+      "type": "Web JSON Export",
+      "size_bytes": 15919
+    },
+    {
+      "path": "site/data/au/events.json",
+      "type": "Web JSON Export",
+      "size_bytes": 35143
+    },
+    {
+      "path": "site/data/au/fandom_final_couples.json",
+      "type": "Web JSON Export",
+      "size_bytes": 3
+    },
+    {
+      "path": "site/data/au/fandom_storylines.json",
+      "type": "Web JSON Export",
+      "size_bytes": 3
+    },
+    {
+      "path": "site/data/au/islanders.json",
+      "type": "Web JSON Export",
+      "size_bytes": 21001
+    },
+    {
+      "path": "site/data/au/manifest.json",
+      "type": "Web JSON Export",
+      "size_bytes": 1297
+    },
+    {
+      "path": "site/data/au/storylines.json",
+      "type": "Web JSON Export",
+      "size_bytes": 9700
+    },
+    {
+      "path": "site/data/episodes.json",
+      "type": "Web JSON Export",
+      "size_bytes": 6586
+    },
+    {
+      "path": "site/data/events.json",
+      "type": "Web JSON Export",
+      "size_bytes": 108324
+    },
+    {
+      "path": "site/data/islanders.json",
+      "type": "Web JSON Export",
+      "size_bytes": 9951
+    },
+    {
+      "path": "site/data/universe",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "site/data/universe/cast.json",
+      "type": "Web JSON Export",
+      "size_bytes": 483596
+    },
+    {
+      "path": "site/data/universe/crossover_edges.json",
+      "type": "Web JSON Export",
+      "size_bytes": 18707
+    },
+    {
+      "path": "site/data/universe/manifest.json",
+      "type": "Web JSON Export",
+      "size_bytes": 1871
+    },
+    {
+      "path": "site/data/universe/relationship_edges.json",
+      "type": "Web JSON Export",
+      "size_bytes": 544747
+    },
+    {
+      "path": "site/data/us",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "site/data/us/coupling_graph.json",
+      "type": "Web JSON Export",
+      "size_bytes": 3589
+    },
+    {
+      "path": "site/data/us/episodes.json",
+      "type": "Web JSON Export",
+      "size_bytes": 24924
+    },
+    {
+      "path": "site/data/us/events.json",
+      "type": "Web JSON Export",
+      "size_bytes": 135179
+    },
+    {
+      "path": "site/data/us/fandom_final_couples.json",
+      "type": "Web JSON Export",
+      "size_bytes": 1402
+    },
+    {
+      "path": "site/data/us/fandom_storylines.json",
+      "type": "Web JSON Export",
+      "size_bytes": 12464
+    },
+    {
+      "path": "site/data/us/islanders.json",
+      "type": "Web JSON Export",
+      "size_bytes": 31395
+    },
+    {
+      "path": "site/data/us/manifest.json",
+      "type": "Web JSON Export",
+      "size_bytes": 1300
+    },
+    {
+      "path": "site/data/us/storylines.json",
+      "type": "Web JSON Export",
+      "size_bytes": 3
+    },
+    {
+      "path": "site/index.html",
+      "type": "Frontend / Site File",
+      "size_bytes": 3723
+    },
+    {
+      "path": "site/styles.css",
+      "type": "Frontend / Site File",
+      "size_bytes": 3188
+    },
+    {
+      "path": "site/universe.js",
+      "type": "Frontend / Site File",
+      "size_bytes": 16924
+    },
+    {
+      "path": "starter.py",
+      "type": "Python Script",
+      "size_bytes": 1853
+    },
+    {
+      "path": "tests",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "tests/test_gold_contracts.py",
+      "type": "Python Script",
+      "size_bytes": 5955
+    },
+    {
+      "path": "tests/test_universe_contracts.py",
+      "type": "Python Script",
+      "size_bytes": 4856
+    },
+    {
+      "path": "tmp",
+      "type": "Directory",
+      "size_bytes": null
+    },
+    {
+      "path": "tmp/check_edges.py",
+      "type": "Python Script",
+      "size_bytes": 1013
+    },
+    {
+      "path": "update_file_map.py",
+      "type": "Python Script",
+      "size_bytes": 3405
+    }
+  ]
+}

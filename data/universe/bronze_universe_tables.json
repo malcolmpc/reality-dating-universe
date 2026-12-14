@@ -1,0 +1,4280 @@
+{
+  "medallion_layer": "bronze",
+  "source_name": "wikipedia_raw_tables_scraper",
+  "show_key": "UNIVERSE_TABLES",
+  "captured_at_utc": "2026-12-10T06:07:46.596670+00:00",
+  "table_count": 45,
+  "tables": [
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 1,
+      "page_title": "Love_Is_Blind_season_1",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_1",
+      "table_index": 0,
+      "preceding_heading": null,
+      "caption": null,
+      "headers": [
+        "Love Is Blind"
+      ],
+      "row_count": 8,
+      "rows": [
+        [
+          "Season 1"
+        ],
+        [
+          "Presented by",
+          "Nick Lachey Vanessa Lachey"
+        ],
+        [
+          "No. of episodes",
+          "14"
+        ],
+        [
+          "Release"
+        ],
+        [
+          "Original network",
+          "Netflix"
+        ],
+        [
+          "Original release",
+          "February 13, 2020 ( 2020-02-13 ) – July 28, 2021 ( 2021-07-28 )"
+        ],
+        [
+          "Season chronology"
+        ],
+        [
+          "Next → Season 2"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 1,
+      "page_title": "Love_Is_Blind_season_1",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_1",
+      "table_index": 1,
+      "preceding_heading": "Season summary",
+      "caption": null,
+      "headers": [
+        "Couples",
+        "Married",
+        "Still together",
+        "Relationship notes"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "Lauren and Cameron",
+          "Yes",
+          "Yes",
+          "Married in November 2018. In October 2025, the couple announced the birth of their son."
+        ],
+        [
+          "Amber and Matthew",
+          "Yes",
+          "Yes",
+          "Married in November 2018. In April 2025, the couple announced the birth of their daughter."
+        ],
+        [
+          "Giannina and Damian",
+          "No",
+          "No",
+          "Split on their wedding day after Damian said no (Giannina said yes). During the reunion special, it was revealed that they had gotten back together. After the airing of After the Altar , Giannina revealed the couple had broken up again in early 2021. Giannina is now married to Blake Horstmann, runner up on season 14 of The Bachelorette , as of June 20, 2026. Their first child was born March 29, 2024."
+        ],
+        [
+          "Jessica and Mark",
+          "No",
+          "No",
+          "Jessica left Mark at the altar on their wedding day. Mark did not attend filming for After the Altar but was mentioned to be dating Aubrey Rainey. Mark and Aubrey married in September 2022 and have two sons together. Mark announced their breakup in March 2025. Jessica married podiatrist Ben McGrath in August 2022. Their first child was born in June 2023."
+        ],
+        [
+          "Kelly and Kenny",
+          "No",
+          "No",
+          "Split on their wedding day after Kelly said no. During the reunion special, it was revealed that Kenny was in a relationship. Kenny married his partner, Alexandra Garrison, in the spring of 2022 and as of February 2025, are expecting a baby. As of May 2025 Kelly is single."
+        ],
+        [
+          "Diamond and Carlton",
+          "No",
+          "No",
+          "The relationship imploded after a dramatic fight during the couple's trip to Playa del Carmen , Mexico , during which they fought about Carlton's recently disclosed bisexuality, his lack of communication, and Carlton's derogatory comments about Diamond. As of May 2025, both were single."
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 1,
+      "page_title": "Love_Is_Blind_season_1",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_1",
+      "table_index": 2,
+      "preceding_heading": "Participants",
+      "caption": null,
+      "headers": [
+        "Name",
+        "Age",
+        "Occupation",
+        "Relationship Status"
+      ],
+      "row_count": 30,
+      "rows": [
+        [
+          "Lauren Speed",
+          "32",
+          "Content Creator",
+          "Married November 2018"
+        ],
+        [
+          "Cameron Hamilton",
+          "28",
+          "Data Scientist"
+        ],
+        [
+          "Amber Pike",
+          "27",
+          "Ex-Tank Mechanic",
+          "Married November 2018"
+        ],
+        [
+          "Matthew Barnett",
+          "27",
+          "Engineer"
+        ],
+        [
+          "Giannina Gibelli",
+          "25",
+          "Business Owner",
+          "Split at the wedding; broke up again at the beginning of 2021"
+        ],
+        [
+          "Damian Powers",
+          "27",
+          "Ex-General Manager"
+        ],
+        [
+          "Jessica Batten",
+          "34",
+          "Regional Manager",
+          "Split at the wedding"
+        ],
+        [
+          "Mark Cuevas",
+          "24",
+          "Fitness Trainer"
+        ],
+        [
+          "Kelly Chase",
+          "33",
+          "Holistic Health and Empowerment Coach",
+          "Split at the wedding"
+        ],
+        [
+          "Kenny Barnes",
+          "27",
+          "Sales"
+        ],
+        [
+          "Diamond Jack",
+          "28",
+          "Former NBA Dancer",
+          "Split before the wedding"
+        ],
+        [
+          "Carlton Morton",
+          "34",
+          "Social Media Marketer"
+        ],
+        [
+          "Danielle Drouin",
+          "27",
+          "Yoga Instructor",
+          "Split before the wedding"
+        ],
+        [
+          "Rory Newbrough",
+          "28",
+          "Senior Consultant and Content Creator"
+        ],
+        [
+          "Lexie Skipper",
+          "26",
+          "Sales Manager",
+          "Split before the wedding"
+        ],
+        [
+          "Westley Baer",
+          "27",
+          "Sales Manager and Life Coach"
+        ],
+        [
+          "Lauren \"LC\" Chamblin",
+          "26",
+          "Recruiter and Account Executive",
+          "Not engaged"
+        ],
+        [
+          "Alyson Costa",
+          "36",
+          "Pediatric Nurse Client Relations Director"
+        ],
+        [
+          "Andy Rickert",
+          "30",
+          "Welder"
+        ],
+        [
+          "Briana Holmes",
+          "24",
+          "CEO"
+        ],
+        [
+          "Ebony Alexis",
+          "30",
+          "Journalist"
+        ],
+        [
+          "India Bridgeforth",
+          "29",
+          "Project Manager"
+        ],
+        [
+          "Jon Smith",
+          "38",
+          "CEO"
+        ],
+        [
+          "Kay Mitchell",
+          "30",
+          "Administrative Director"
+        ],
+        [
+          "Kenneth Smith",
+          "36",
+          "Master Barber and Shop Owner"
+        ],
+        [
+          "Lillie Williams",
+          "36",
+          "CEO"
+        ],
+        [
+          "Matt Thomas",
+          "28",
+          "Director"
+        ],
+        [
+          "Mikey Cobb",
+          "31",
+          "Business Analyst"
+        ],
+        [
+          "Ryan Martin",
+          "29",
+          "Automotive Sales"
+        ],
+        [
+          "Taylor Lupton",
+          "31",
+          "Creative Director"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 1,
+      "page_title": "Love_Is_Blind_season_1",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_1",
+      "table_index": 3,
+      "preceding_heading": "Episodes",
+      "caption": ".mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap} Love Is Blind season 1 episodes",
+      "headers": [
+        "No. overall",
+        "No. in season",
+        "Title",
+        "Original release date"
+      ],
+      "row_count": 19,
+      "rows": [
+        [
+          "Week 1"
+        ],
+        [
+          "1",
+          "1",
+          "\"Is Love Blind?\"",
+          "February 13, 2020 ( 2020-02-13 )"
+        ],
+        [
+          "2",
+          "2",
+          "\"Will You Marry Me?\"",
+          "February 13, 2020 ( 2020-02-13 )"
+        ],
+        [
+          "3",
+          "3",
+          "\"First Night Together\"",
+          "February 13, 2020 ( 2020-02-13 )"
+        ],
+        [
+          "4",
+          "4",
+          "\"Couples Retreat\"",
+          "February 13, 2020 ( 2020-02-13 )"
+        ],
+        [
+          "5",
+          "5",
+          "\"Last Night in Paradise\"",
+          "February 13, 2020 ( 2020-02-13 )"
+        ],
+        [
+          "Week 2"
+        ],
+        [
+          "6",
+          "6",
+          "\"Moving in Together\"",
+          "February 20, 2020 ( 2020-02-20 )"
+        ],
+        [
+          "7",
+          "7",
+          "\"Meet the Parents\"",
+          "February 20, 2020 ( 2020-02-20 )"
+        ],
+        [
+          "8",
+          "8",
+          "\"Countdown to I Do's\"",
+          "February 20, 2020 ( 2020-02-20 )"
+        ],
+        [
+          "9",
+          "9",
+          "\"Bachelor & Bachelorette Parties\"",
+          "February 20, 2020 ( 2020-02-20 )"
+        ],
+        [
+          "Week 3"
+        ],
+        [
+          "10",
+          "10",
+          "\"The Weddings\"",
+          "February 27, 2020 ( 2020-02-27 )"
+        ],
+        [
+          "Special"
+        ],
+        [
+          "11",
+          "11",
+          "\"The Reunion\"",
+          "March 5, 2020 ( 2020-03-05 )"
+        ],
+        [
+          "After the Altar"
+        ],
+        [
+          "12",
+          "12",
+          "\"Two Years Later\"",
+          "July 28, 2021 ( 2021-07-28 )"
+        ],
+        [
+          "13",
+          "13",
+          "\"Married, Single, and It's Complicated\"",
+          "July 28, 2021 ( 2021-07-28 )"
+        ],
+        [
+          "14",
+          "14",
+          "\"Celebrations and Confrontations\"",
+          "July 28, 2021 ( 2021-07-28 )"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 1,
+      "page_title": "Love_Is_Blind_season_1",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_1",
+      "table_index": 4,
+      "preceding_heading": "References",
+      "caption": null,
+      "headers": [
+        ".mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:\"\"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}} v t e Love Is Blind"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Brazilian series",
+          "1 2 3 4 5 Episodes"
+        ],
+        [
+          "Swedish series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "UK series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "US series",
+          "1 2 3 4 5 6 7 8 9 10 11 Episodes Participants"
+        ],
+        [
+          "Other International versions",
+          "Argentina France Germany Italy Japan Mexico Poland Habibi"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 2,
+      "page_title": "Love_Is_Blind_season_2",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_2",
+      "table_index": 0,
+      "preceding_heading": null,
+      "caption": null,
+      "headers": [
+        "Love Is Blind"
+      ],
+      "row_count": 8,
+      "rows": [
+        [
+          "Season 2"
+        ],
+        [
+          "Presented by",
+          "Nick Lachey Vanessa Lachey"
+        ],
+        [
+          "No. of episodes",
+          "14"
+        ],
+        [
+          "Release"
+        ],
+        [
+          "Original network",
+          "Netflix"
+        ],
+        [
+          "Original release",
+          "February 11 ( 2022-02-11 ) – September 16, 2022 ( 2022-09-16 )"
+        ],
+        [
+          "Season chronology"
+        ],
+        [
+          "← Previous Season 1 Next → Season 3"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 2,
+      "page_title": "Love_Is_Blind_season_2",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_2",
+      "table_index": 1,
+      "preceding_heading": "Season summary",
+      "caption": null,
+      "headers": [
+        "Couples",
+        "Married",
+        "Still together",
+        "Relationship notes"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "Iyanna and Jarrette",
+          "Yes",
+          "No",
+          "Married in June 2021; the couple announced their separation on August 17, 2022 and officially divorced in November 2022. Iyanna was later engaged in 2024 to Alexander Lewis with a wedding planned in January 2026"
+        ],
+        [
+          "Danielle and Nick",
+          "Yes",
+          "No",
+          "Married in June 2021; Danielle filed for divorce from Nick on August 21, 2022. As of February 2025 both are single."
+        ],
+        [
+          "Natalie and Shayne",
+          "No",
+          "No",
+          "Split on their wedding day after Natalie said no (Shayne said yes). As of February 2025 both are still single."
+        ],
+        [
+          "Deepti and Shake",
+          "No",
+          "No",
+          "Split on their wedding day after Deepti said no. It was revealed during After the Altar that she and castmate Kyle Abrams had begun dating but ultimately split in the summer of 2022. As of February 2025 both are single."
+        ],
+        [
+          "Mallory and Salvador",
+          "No",
+          "No",
+          "Split on their wedding day after Sal said no. During the reunion special, it was revealed they went on a date after filming, but that Sal is now dating someone else as of 2025 and as of March 2025 Mallory is engaged."
+        ],
+        [
+          "Shaina and Kyle",
+          "No",
+          "No",
+          "Shaina left during the couple's trip to Cancún , Mexico , and officially ended the relationship after Kyle met her family. During the reunion special, Shaina revealed she is in a relationship. Shaina got married in July 2022 and has a child born in 2024, and they are still married. Kyle married his current partner in 2026 and had a child born that same year."
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 2,
+      "page_title": "Love_Is_Blind_season_2",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_2",
+      "table_index": 2,
+      "preceding_heading": "Participants",
+      "caption": null,
+      "headers": [
+        "Name",
+        "Age",
+        "Occupation",
+        "Relationship Status"
+      ],
+      "row_count": 30,
+      "rows": [
+        [
+          "Iyanna McNeely",
+          "27",
+          "Program Coordinator",
+          "Married, June 2021; Divorced November 2022"
+        ],
+        [
+          "Jarrette Jones",
+          "32",
+          "Project Manager"
+        ],
+        [
+          "Danielle Ruhl",
+          "29",
+          "Associate Director of Marketing",
+          "Married June 2021; Divorced afterwards"
+        ],
+        [
+          "Nick Thompson",
+          "36",
+          "VP of Product Marketing"
+        ],
+        [
+          "Natalie Lee",
+          "29",
+          "Consulting Manager",
+          "Split at the wedding"
+        ],
+        [
+          "Shayne Jansen",
+          "32",
+          "Realtor"
+        ],
+        [
+          "Deepti Vempati",
+          "31",
+          "Information Data Analyst",
+          "Split at the wedding"
+        ],
+        [
+          "Abhishek \"Shake\" Chatterjee",
+          "33",
+          "Veterinarian and House DJ"
+        ],
+        [
+          "Mallory Zapata",
+          "32",
+          "Communications Manager",
+          "Split at the wedding"
+        ],
+        [
+          "Salvador Perez",
+          "31",
+          "Executive Assistant"
+        ],
+        [
+          "Shaina Hurley",
+          "32",
+          "Freelance Hairstylist",
+          "Split before the wedding"
+        ],
+        [
+          "Kyle Abrams",
+          "29",
+          "Glazier"
+        ],
+        [
+          "Caitlin McKee",
+          "31",
+          "Medical Sales Professional",
+          "Split before the wedding"
+        ],
+        [
+          "James \"Joey\" Miller",
+          "30",
+          "Business Strategy Consultant"
+        ],
+        [
+          "Kara Williams",
+          "32",
+          "Client Service Manager",
+          "Split before the wedding"
+        ],
+        [
+          "Jason Beaumont",
+          "31",
+          "Flight Attendant"
+        ],
+        [
+          "Aja Johnson",
+          "28",
+          "Paralegal",
+          "Not engaged"
+        ],
+        [
+          "Brandon McGhee",
+          "36",
+          "Insurance Broker"
+        ],
+        [
+          "Brian Ngo",
+          "32",
+          "Advertising Strategist"
+        ],
+        [
+          "Chassidy Mickale",
+          "34",
+          "Business Owner"
+        ],
+        [
+          "Haseeb Hussain",
+          "28",
+          "Lawyer"
+        ],
+        [
+          "Hope Antoniello",
+          "32",
+          "Sales Manager"
+        ],
+        [
+          "Jeremy Hartwell",
+          "36",
+          "Director and Entrepreneur"
+        ],
+        [
+          "Juhie Faheem",
+          "31",
+          "Clinical Therapist"
+        ],
+        [
+          "Julius Cacho",
+          "39",
+          "Logistics Manager"
+        ],
+        [
+          "Olivia Harris",
+          "29",
+          "Recruitment Partner"
+        ],
+        [
+          "Rocky Smith",
+          "30",
+          "Executive"
+        ],
+        [
+          "Shea'na Grigsby",
+          "36",
+          "Event Partnership Director"
+        ],
+        [
+          "Trisha Frame",
+          "30",
+          "Real Estate Broker"
+        ],
+        [
+          "Vito Salamone",
+          "33",
+          "Pizzeria Owner"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 2,
+      "page_title": "Love_Is_Blind_season_2",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_2",
+      "table_index": 3,
+      "preceding_heading": "Episodes",
+      "caption": ".mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap} Love Is Blind season 2 episodes",
+      "headers": [
+        "No. overall",
+        "No. in season",
+        "Title",
+        "Original release date"
+      ],
+      "row_count": 19,
+      "rows": [
+        [
+          "Week 1"
+        ],
+        [
+          "15",
+          "1",
+          "\"The Pods Are Open\"",
+          "February 11, 2022 ( 2022-02-11 )"
+        ],
+        [
+          "16",
+          "2",
+          "\"Love Triangles\"",
+          "February 11, 2022 ( 2022-02-11 )"
+        ],
+        [
+          "17",
+          "3",
+          "\"Love in Paradise\"",
+          "February 11, 2022 ( 2022-02-11 )"
+        ],
+        [
+          "18",
+          "4",
+          "\"Meet the Other Couples\"",
+          "February 11, 2022 ( 2022-02-11 )"
+        ],
+        [
+          "19",
+          "5",
+          "\"Leaving Paradise\"",
+          "February 11, 2022 ( 2022-02-11 )"
+        ],
+        [
+          "Week 2"
+        ],
+        [
+          "20",
+          "6",
+          "\"Back to Reality\"",
+          "February 18, 2022 ( 2022-02-18 )"
+        ],
+        [
+          "21",
+          "7",
+          "\"A Family Affair\"",
+          "February 18, 2022 ( 2022-02-18 )"
+        ],
+        [
+          "22",
+          "8",
+          "\"Final Adjustments\"",
+          "February 18, 2022 ( 2022-02-18 )"
+        ],
+        [
+          "23",
+          "9",
+          "\"Bachelor & Bachelorette Parties\"",
+          "February 18, 2022 ( 2022-02-18 )"
+        ],
+        [
+          "Week 3"
+        ],
+        [
+          "24",
+          "10",
+          "\"The Weddings\"",
+          "February 25, 2022 ( 2022-02-25 )"
+        ],
+        [
+          "Special"
+        ],
+        [
+          "25",
+          "11",
+          "\"The Reunion\"",
+          "March 4, 2022 ( 2022-03-04 )"
+        ],
+        [
+          "After the Altar"
+        ],
+        [
+          "26",
+          "12",
+          "\"Friends Who Adventure Together, Stay Together\"",
+          "September 16, 2022 ( 2022-09-16 )"
+        ],
+        [
+          "27",
+          "13",
+          "\"It's My Party and I'll Gossip If I Want to\"",
+          "September 16, 2022 ( 2022-09-16 )"
+        ],
+        [
+          "28",
+          "14",
+          "\"The Future Looks Bright\"",
+          "September 16, 2022 ( 2022-09-16 )"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 2,
+      "page_title": "Love_Is_Blind_season_2",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_2",
+      "table_index": 4,
+      "preceding_heading": "References",
+      "caption": null,
+      "headers": [
+        ".mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:\"\"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}} v t e Love Is Blind"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Brazilian series",
+          "1 2 3 4 5 Episodes"
+        ],
+        [
+          "Swedish series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "UK series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "US series",
+          "1 2 3 4 5 6 7 8 9 10 11 Episodes Participants"
+        ],
+        [
+          "Other International versions",
+          "Argentina France Germany Italy Japan Mexico Poland Habibi"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 3,
+      "page_title": "Love_Is_Blind_season_3",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_3",
+      "table_index": 0,
+      "preceding_heading": null,
+      "caption": null,
+      "headers": [
+        "Love Is Blind"
+      ],
+      "row_count": 8,
+      "rows": [
+        [
+          "Season 3"
+        ],
+        [
+          "Presented by",
+          "Nick Lachey Vanessa Lachey"
+        ],
+        [
+          "No. of episodes",
+          "15"
+        ],
+        [
+          "Release"
+        ],
+        [
+          "Original network",
+          "Netflix"
+        ],
+        [
+          "Original release",
+          "October 19, 2022 ( 2022-10-19 ) – February 10, 2023 ( 2023-02-10 )"
+        ],
+        [
+          "Season chronology"
+        ],
+        [
+          "← Previous Season 2 Next → Season 4"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 3,
+      "page_title": "Love_Is_Blind_season_3",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_3",
+      "table_index": 1,
+      "preceding_heading": "Season summary",
+      "caption": null,
+      "headers": [
+        "Couples",
+        "Married",
+        "Still together",
+        "Relationship notes"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Alexa and Brennon",
+          "Yes",
+          "No",
+          "Married in Summer 2021. They announced on January 26, 2024, that they are expecting their first child in summer 2024. Their daughter was born in July. In December 2025, the couple announced they were getting divorced."
+        ],
+        [
+          "Colleen and Matt",
+          "Yes",
+          "No",
+          "Married in Summer 2021. Announced their separation in May 2025."
+        ],
+        [
+          "Zanab and Cole",
+          "No",
+          "No",
+          "Split on their wedding day after Zanab said no. Both are single as of February 2025."
+        ],
+        [
+          "Raven and SK",
+          "No",
+          "No",
+          "SK said no on their wedding day. The couple dated for a while after the show and SK proposed again but they announced their split in November 2022. Both are single as of February 2025."
+        ],
+        [
+          "Nancy and Bartise",
+          "No",
+          "No",
+          "Split on their wedding day after Bartise said no; Nancy said yes. Bartise announced on April 7, 2023, that he is now the father to a baby boy. Both are single as of February 2025."
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 3,
+      "page_title": "Love_Is_Blind_season_3",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_3",
+      "table_index": 2,
+      "preceding_heading": "Participants",
+      "caption": null,
+      "headers": [
+        "Name",
+        "Age",
+        "Occupation",
+        "Relationship Status"
+      ],
+      "row_count": 30,
+      "rows": [
+        [
+          "Alexa Alfia",
+          "29",
+          "Insurance Manager",
+          "Married June 2021; Divorced 2025"
+        ],
+        [
+          "Brennon Lemieux",
+          "32",
+          "Sales Manager"
+        ],
+        [
+          "Colleen Reed",
+          "25",
+          "Ballet Dancer and Digital PR Strategist",
+          "Married June 2021; Separated May 2025"
+        ],
+        [
+          "Matt Bolton",
+          "27",
+          "VP of Aerospace Manufacturing & Co."
+        ],
+        [
+          "Zanab Jaffrey",
+          "31",
+          "Flight Attendant",
+          "Split at the wedding"
+        ],
+        [
+          "Cole Barnett",
+          "26",
+          "Realtor"
+        ],
+        [
+          "Raven Ross",
+          "27",
+          "Pilates Instructor",
+          "Split at the wedding"
+        ],
+        [
+          "Sikiru \"SK\" Alagbada",
+          "34",
+          "Data Engineer"
+        ],
+        [
+          "Nancy Rodriguez",
+          "31",
+          "Speech Pathologist and Real Estate Investor",
+          "Split at the wedding"
+        ],
+        [
+          "Bartise Bowden",
+          "25",
+          "Accountant"
+        ],
+        [
+          "Andrew Liu",
+          "29",
+          "Consultant",
+          "Not engaged"
+        ],
+        [
+          "Anthony LaScalea",
+          "33",
+          "Attorney"
+        ],
+        [
+          "Jess Gumbert",
+          "30",
+          "Senior Event Producer"
+        ],
+        [
+          "Amanda Peterson",
+          "31",
+          "Stylist"
+        ],
+        [
+          "Ashley Randermann",
+          "29",
+          "Chiropractor and Equestrian"
+        ],
+        [
+          "Brannigan Max",
+          "35",
+          "Critical Care Nurse"
+        ],
+        [
+          "Charita Scott",
+          "35",
+          "Makeup Artist"
+        ],
+        [
+          "Chelsey Jordan",
+          "27",
+          "Customer Success Manager"
+        ],
+        [
+          "Dakota Easley",
+          "29",
+          "Aerospace Engineer"
+        ],
+        [
+          "Dale Dalida",
+          "32",
+          "Cybersecurity Student"
+        ],
+        [
+          "DaVonté Black",
+          "29",
+          "Fitness Development Coach"
+        ],
+        [
+          "Julian Torres",
+          "34",
+          "Managing Director of Operations"
+        ],
+        [
+          "Kalekia Adams",
+          "31",
+          "ICU Nurse Practitioner"
+        ],
+        [
+          "Kim Clarke",
+          "30",
+          "Teacher and Coach"
+        ],
+        [
+          "Loren Langenbeck",
+          "36",
+          "Medical Device Representative"
+        ],
+        [
+          "Nash Buehler",
+          "34",
+          "Realtor"
+        ],
+        [
+          "Simmer Bajwa",
+          "27",
+          "Director of Marketing Technology"
+        ],
+        [
+          "Tony Taylor",
+          "34",
+          "Medical Device Sales Representative"
+        ],
+        [
+          "Valerie Truong",
+          "35",
+          "Dermatologist"
+        ],
+        [
+          "Zach Gordon",
+          "29",
+          "Chiropractic Student and Interior Quality Control Manager"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 3,
+      "page_title": "Love_Is_Blind_season_3",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_3",
+      "table_index": 3,
+      "preceding_heading": "Episodes",
+      "caption": ".mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap} Love Is Blind season 1 episodes",
+      "headers": [
+        "No. overall",
+        "No. in season",
+        "Title",
+        "Original release date"
+      ],
+      "row_count": 20,
+      "rows": [
+        [
+          "Week 1"
+        ],
+        [
+          "29",
+          "1",
+          "\"Welcome to Love Is Blind !\"",
+          "October 19, 2022 ( 2022-10-19 )"
+        ],
+        [
+          "30",
+          "2",
+          "\"Love Triangles and Love Triumphs\"",
+          "October 19, 2022 ( 2022-10-19 )"
+        ],
+        [
+          "31",
+          "3",
+          "\"The First Night Together\"",
+          "October 19, 2022 ( 2022-10-19 )"
+        ],
+        [
+          "32",
+          "4",
+          "\"Meet Your Exes\"",
+          "October 19, 2022 ( 2022-10-19 )"
+        ],
+        [
+          "Week 2"
+        ],
+        [
+          "33",
+          "5",
+          "\"Trouble in Paradise\"",
+          "October 26, 2022 ( 2022-10-26 )"
+        ],
+        [
+          "34",
+          "6",
+          "\"Return to Reality\"",
+          "October 26, 2022 ( 2022-10-26 )"
+        ],
+        [
+          "35",
+          "7",
+          "\"Impress the Parents\"",
+          "October 26, 2022 ( 2022-10-26 )"
+        ],
+        [
+          "Week 3"
+        ],
+        [
+          "36",
+          "8",
+          "\"The Perfect Fit\"",
+          "November 2, 2022 ( 2022-11-02 )"
+        ],
+        [
+          "37",
+          "9",
+          "\"The Last Supper\"",
+          "November 2, 2022 ( 2022-11-02 )"
+        ],
+        [
+          "38",
+          "10",
+          "\"Approaching the Altar\"",
+          "November 2, 2022 ( 2022-11-02 )"
+        ],
+        [
+          "Week 4"
+        ],
+        [
+          "39",
+          "11",
+          "\"The Wedding Day\"",
+          "November 9, 2022 ( 2022-11-09 )"
+        ],
+        [
+          "40",
+          "12",
+          "\"The Reunion\"",
+          "November 9, 2022 ( 2022-11-09 )"
+        ],
+        [
+          "After the Altar"
+        ],
+        [
+          "41",
+          "13",
+          "\"Soulmates and Blank Slates\"",
+          "February 10, 2023 ( 2023-02-10 )"
+        ],
+        [
+          "42",
+          "14",
+          "\"The Party Is Just Getting Started\"",
+          "February 10, 2023 ( 2023-02-10 )"
+        ],
+        [
+          "43",
+          "15",
+          "\"A Second Shot at Love?\"",
+          "February 10, 2023 ( 2023-02-10 )"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 3,
+      "page_title": "Love_Is_Blind_season_3",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_3",
+      "table_index": 4,
+      "preceding_heading": "References",
+      "caption": null,
+      "headers": [
+        ".mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:\"\"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}} v t e Love Is Blind"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Brazilian series",
+          "1 2 3 4 5 Episodes"
+        ],
+        [
+          "Swedish series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "UK series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "US series",
+          "1 2 3 4 5 6 7 8 9 10 11 Episodes Participants"
+        ],
+        [
+          "Other International versions",
+          "Argentina France Germany Italy Japan Mexico Poland Habibi"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 4,
+      "page_title": "Love_Is_Blind_season_4",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_4",
+      "table_index": 0,
+      "preceding_heading": null,
+      "caption": null,
+      "headers": [
+        "Love Is Blind"
+      ],
+      "row_count": 8,
+      "rows": [
+        [
+          "Season 4"
+        ],
+        [
+          "Presented by",
+          "Nick Lachey Vanessa Lachey"
+        ],
+        [
+          "No. of episodes",
+          "16"
+        ],
+        [
+          "Release"
+        ],
+        [
+          "Original network",
+          "Netflix"
+        ],
+        [
+          "Original release",
+          "March 24 ( 2023-03-24 ) – September 1, 2023 ( 2023-09-01 )"
+        ],
+        [
+          "Season chronology"
+        ],
+        [
+          "← Previous Season 3 Next → Season 5"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 4,
+      "page_title": "Love_Is_Blind_season_4",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_4",
+      "table_index": 1,
+      "preceding_heading": "Season summary",
+      "caption": null,
+      "headers": [
+        "Couples",
+        "Married",
+        "Still together",
+        "Relationship notes"
+      ],
+      "row_count": 7,
+      "rows": [
+        [
+          "Tiffany and Brett",
+          "Yes",
+          "Yes",
+          "Married in May 2022 and still together as of October 2025."
+        ],
+        [
+          "Zack and Bliss",
+          "Yes",
+          "Yes",
+          "Did not initially get engaged in the pods but later reconnected after Zack and Irina's engagement ended. Got engaged on a boat date in Seattle. Married in May 2022. They announced Bliss was pregnant on November 21, 2023. Their daughter was born on April 26, 2024, they are still together as of October 2025 ."
+        ],
+        [
+          "Chelsea and Kwame",
+          "Yes",
+          "No",
+          "Married in May 2022. The two announced in May 2026 that they are ending their relationship."
+        ],
+        [
+          "Micah and Paul",
+          "No",
+          "No",
+          "Split on their wedding day after Paul said no. They tried dating briefly after the wedding but split permanently shortly after. Paul entered a new relationship in May 2023 but they broke up sometime in 2024. Micah entered a relationship in July 2025."
+        ],
+        [
+          "Jackelina and Marshall",
+          "No",
+          "No",
+          "Jackie broke up with Marshall and went on to have a relationship with Josh Demas from the show; they are no longer together and are both single as of February 2025."
+        ],
+        [
+          "Zack and Irina",
+          "No",
+          "No",
+          "Got engaged in the pods but broke off the engagement in Mexico after Irina said Zack gave her \"the ick\" and that she still had feelings for Paul; meanwhile, Zack expressed feelings for Bliss. Irina is still single as of February 2025."
+        ],
+        [
+          "Josh and Monica",
+          "No",
+          "No",
+          "Got engaged in the pods but broke off the engagement soon after. Their relationship was not telecast. Josh is single and Monica is in a relationship as of February 2025."
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 4,
+      "page_title": "Love_Is_Blind_season_4",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_4",
+      "table_index": 2,
+      "preceding_heading": "Participants",
+      "caption": null,
+      "headers": [
+        "Name",
+        "Age",
+        "Occupation",
+        "Relationship Status"
+      ],
+      "row_count": 30,
+      "rows": [
+        [
+          "Tiffany Pennywell",
+          "37",
+          "Client Lead Recruiter",
+          "Married May 2022"
+        ],
+        [
+          "Brett Brown",
+          "36",
+          "Design Director for Nike"
+        ],
+        [
+          "Bliss Poureetezadi",
+          "33",
+          "Senior Program Manager",
+          "Married May 2022"
+        ],
+        [
+          "Zack Goytowski",
+          "31",
+          "Criminal Defense Attorney"
+        ],
+        [
+          "Chelsea Griffin",
+          "31",
+          "Pediatric Speech–Language Pathologist",
+          "Married May 2022; Announced breakup May 2026"
+        ],
+        [
+          "Kwame Appiah",
+          "33",
+          "Sales Development Manager"
+        ],
+        [
+          "Micah Lussier",
+          "26",
+          "Marketing Manager",
+          "Split at the wedding"
+        ],
+        [
+          "Paul Peden",
+          "29",
+          "Environmental Scientist"
+        ],
+        [
+          "Jackelina Bonds",
+          "27",
+          "Certified Dental Assistant",
+          "Split before the wedding"
+        ],
+        [
+          "Marshall Glaze",
+          "27",
+          "Marketing Manager"
+        ],
+        [
+          "Irina Solomonova",
+          "26",
+          "Business Owner",
+          "Briefly engaged to Zack; split before the wedding"
+        ],
+        [
+          "Wendi Kong",
+          "28",
+          "Aerospace Engineer",
+          "Split before the wedding"
+        ],
+        [
+          "Jimmy Forde",
+          "29",
+          "Technical Product Manager"
+        ],
+        [
+          "Ava Van Jenson",
+          "32",
+          "Communications Specialist",
+          "Split before the wedding"
+        ],
+        [
+          "Joshua “JP” Schultz",
+          "30",
+          "Plant Operations Director"
+        ],
+        [
+          "Monica Rodriguez",
+          "31",
+          "Elementary School Teacher",
+          "Split before the wedding"
+        ],
+        [
+          "Josh Demas",
+          "31",
+          "Project Engineer"
+        ],
+        [
+          "Amber Wilder",
+          "34",
+          "Flight Attendant",
+          "Not engaged"
+        ],
+        [
+          "April King",
+          "29",
+          "Sales and Marketing Coordinator"
+        ],
+        [
+          "Bill Alamshahi",
+          "33",
+          "Real Estate Investor"
+        ],
+        [
+          "Brandie Bowman",
+          "39",
+          "Real Estate Broker"
+        ],
+        [
+          "Chris Clemens",
+          "32",
+          "Technical Recruiter"
+        ],
+        [
+          "J. Conner Fremmerlid",
+          "28",
+          "Operations Manager"
+        ],
+        [
+          "Jack Bonner",
+          "30",
+          "Software Sales"
+        ],
+        [
+          "Juan Johnson",
+          "30",
+          "Mortgage Loan Officer"
+        ],
+        [
+          "Kacia Clark",
+          "31",
+          "Family Support Specialist"
+        ],
+        [
+          "Kendra Patrick",
+          "33",
+          "Social Worker"
+        ],
+        [
+          "Molly McGrew",
+          "32",
+          "Marriage and Family Therapist"
+        ],
+        [
+          "Quincy Sutton",
+          "36",
+          "Gym Owner and Fitness Coach"
+        ],
+        [
+          "Ryland Longoni",
+          "29",
+          "Commercial Insurance and Real Estate"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 4,
+      "page_title": "Love_Is_Blind_season_4",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_4",
+      "table_index": 3,
+      "preceding_heading": "Episodes",
+      "caption": ".mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap} Love Is Blind season 4 episodes",
+      "headers": [
+        "No. overall",
+        "No. in season",
+        "Title",
+        "Original release date"
+      ],
+      "row_count": 22,
+      "rows": [
+        [
+          "Week 1"
+        ],
+        [
+          "44",
+          "1",
+          "\"Welcome to the Pods!\"",
+          "March 24, 2023 ( 2023-03-24 )"
+        ],
+        [
+          "45",
+          "2",
+          "\"Birthday Wishes\"",
+          "March 24, 2023 ( 2023-03-24 )"
+        ],
+        [
+          "46",
+          "3",
+          "\"Is Love Really Blind?\"",
+          "March 24, 2023 ( 2023-03-24 )"
+        ],
+        [
+          "47",
+          "4",
+          "\"Playing with Fire\"",
+          "March 24, 2023 ( 2023-03-24 )"
+        ],
+        [
+          "48",
+          "5",
+          "\"Paradise Lost\"",
+          "March 24, 2023 ( 2023-03-24 )"
+        ],
+        [
+          "Week 2"
+        ],
+        [
+          "49",
+          "6",
+          "\"I Made a Mistake\"",
+          "March 31, 2023 ( 2023-03-31 )"
+        ],
+        [
+          "50",
+          "7",
+          "\"Second Time's the Charm?\"",
+          "March 31, 2023 ( 2023-03-31 )"
+        ],
+        [
+          "51",
+          "8",
+          "\"Pick Me\"",
+          "March 31, 2023 ( 2023-03-31 )"
+        ],
+        [
+          "Week 3"
+        ],
+        [
+          "52",
+          "9",
+          "\"Romeo and Juliet Didn't Work Out\"",
+          "April 7, 2023 ( 2023-04-07 )"
+        ],
+        [
+          "53",
+          "10",
+          "\"Thank You, Next\"",
+          "April 7, 2023 ( 2023-04-07 )"
+        ],
+        [
+          "54",
+          "11",
+          "\"You Are Overpriced\"",
+          "April 7, 2023 ( 2023-04-07 )"
+        ],
+        [
+          "Week 4"
+        ],
+        [
+          "55",
+          "12",
+          "\"Eternal Bliss?\"",
+          "April 14, 2023 ( 2023-04-14 )"
+        ],
+        [
+          "Special"
+        ],
+        [
+          "56",
+          "13",
+          "\"The \"Live\" Reunion\"",
+          "April 16, 2023 ( 2023-04-16 )"
+        ],
+        [
+          "After the Altar"
+        ],
+        [
+          "57",
+          "14",
+          "\"The One Year Anniversary\"",
+          "September 1, 2023 ( 2023-09-01 )"
+        ],
+        [
+          "58",
+          "15",
+          "\"Moving On and Moving In\"",
+          "September 1, 2023 ( 2023-09-01 )"
+        ],
+        [
+          "59",
+          "16",
+          "\"Settling Scores\"",
+          "September 1, 2023 ( 2023-09-01 )"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 4,
+      "page_title": "Love_Is_Blind_season_4",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_4",
+      "table_index": 4,
+      "preceding_heading": "References",
+      "caption": null,
+      "headers": [
+        ".mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:\"\"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}} v t e Love Is Blind"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Brazilian series",
+          "1 2 3 4 5 Episodes"
+        ],
+        [
+          "Swedish series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "UK series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "US series",
+          "1 2 3 4 5 6 7 8 9 10 11 Episodes Participants"
+        ],
+        [
+          "Other International versions",
+          "Argentina France Germany Italy Japan Mexico Poland Habibi"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 5,
+      "page_title": "Love_Is_Blind_season_5",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_5",
+      "table_index": 0,
+      "preceding_heading": null,
+      "caption": null,
+      "headers": [
+        "Love Is Blind"
+      ],
+      "row_count": 8,
+      "rows": [
+        [
+          "Season 5"
+        ],
+        [
+          "Presented by",
+          "Nick Lachey Vanessa Lachey"
+        ],
+        [
+          "No. of episodes",
+          "10"
+        ],
+        [
+          "Release"
+        ],
+        [
+          "Original network",
+          "Netflix"
+        ],
+        [
+          "Original release",
+          "September 22 ( 2023-09-22 ) – October 15, 2023 ( 2023-10-15 )"
+        ],
+        [
+          "Season chronology"
+        ],
+        [
+          "← Previous Season 4 Next → Season 6"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 5,
+      "page_title": "Love_Is_Blind_season_5",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_5",
+      "table_index": 1,
+      "preceding_heading": "Season summary",
+      "caption": "",
+      "headers": [
+        "Couples",
+        "Married",
+        "Still together",
+        "Relationship notes"
+      ],
+      "row_count": 3,
+      "rows": [
+        [
+          "Lydia and Milton",
+          "Yes",
+          "No",
+          "Married in May 2022. Lydia announced their separation in June 2025."
+        ],
+        [
+          "Stacy and Izzy",
+          "No",
+          "No",
+          "Split on their wedding day after Izzy said yes but Stacy said no. Izzy appeared in Season 2 of Perfect Match. He dated someone but is now single as of October 2025, and Stacy was in a relationship with a woman named Pam and then with an unknown man but is single as of October 2025."
+        ],
+        [
+          "Taylor and JP",
+          "No",
+          "No",
+          "Got engaged in the pods but broke up at the end of the Mexico trip. As of October 2025, JP and Taylor are both in relationships."
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 5,
+      "page_title": "Love_Is_Blind_season_5",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_5",
+      "table_index": 2,
+      "preceding_heading": "Participants",
+      "caption": null,
+      "headers": [
+        "Name",
+        "Age",
+        "Occupation",
+        "Relationship Status"
+      ],
+      "row_count": 28,
+      "rows": [
+        [
+          "Lydia Velez Gonzalez",
+          "32",
+          "Geologist",
+          "Married May 2022; Divorced 2025"
+        ],
+        [
+          "James \"Milton\" Johnson IV",
+          "25",
+          "Petroleum Engineer"
+        ],
+        [
+          "Stacy Snyder",
+          "34",
+          "Director of Operations",
+          "Split at the wedding"
+        ],
+        [
+          "Izzy Zapata",
+          "31",
+          "Sales"
+        ],
+        [
+          "Renee Poche",
+          "32",
+          "Veterinarian",
+          "Split at the wedding"
+        ],
+        [
+          "Carter Wall",
+          "30",
+          "Construction"
+        ],
+        [
+          "Taylor Rue",
+          "26",
+          "Teacher",
+          "Split before the wedding"
+        ],
+        [
+          "Jared \"JP\" Pierce",
+          "32",
+          "Firefighter"
+        ],
+        [
+          "Paige Tillman",
+          "32",
+          "Stylist",
+          "Split before the wedding"
+        ],
+        [
+          "Josh Simmons",
+          "32",
+          "Sales Representative"
+        ],
+        [
+          "Aaliyah Cosby",
+          "29",
+          "ICU Travel Nurse",
+          "Not engaged"
+        ],
+        [
+          "Christopher Fox",
+          "28",
+          "Project Manager for Commercial and Retail Development"
+        ],
+        [
+          "Connor Moore",
+          "31",
+          "Geoscientist"
+        ],
+        [
+          "Efrain Batista",
+          "27",
+          "Software Sales"
+        ],
+        [
+          "Enoch Culliver",
+          "27",
+          "Financial Advisor"
+        ],
+        [
+          "Erica Anthony",
+          "27",
+          "Marketing Manager"
+        ],
+        [
+          "Ernesto Solorzano Jr",
+          "32",
+          "Supply Chain Manager"
+        ],
+        [
+          "Estefania Garcia",
+          "30",
+          "Teacher and Dancer"
+        ],
+        [
+          "Jarred Gibson",
+          "34",
+          "University Director"
+        ],
+        [
+          "Johnie Maraist",
+          "32",
+          "Lawyer"
+        ],
+        [
+          "Justice Currey",
+          "28",
+          "Personal Trainer"
+        ],
+        [
+          "Linda Obi",
+          "30",
+          "Talent Acquisition Recruiter"
+        ],
+        [
+          "Maris Prakonekham",
+          "30",
+          "HR Specialist"
+        ],
+        [
+          "Mayra Cardenas",
+          "25",
+          "Minister"
+        ],
+        [
+          "Miriam Amah",
+          "32",
+          "Scientist"
+        ],
+        [
+          "Robert Martinez",
+          "30",
+          "Special Education Teacher"
+        ],
+        [
+          "Shondra",
+          "32",
+          "Flight Attendant"
+        ],
+        [
+          "Uche Okoroha",
+          "34",
+          "Lawyer and Entrepreneur"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 5,
+      "page_title": "Love_Is_Blind_season_5",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_5",
+      "table_index": 3,
+      "preceding_heading": "Episodes",
+      "caption": ".mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap} Love Is Blind season 5 episodes",
+      "headers": [
+        "No. overall",
+        "No. in season",
+        "Title",
+        "Original release date"
+      ],
+      "row_count": 16,
+      "rows": [
+        [
+          "Week 1"
+        ],
+        [
+          "60",
+          "1",
+          "\"So, You're a Recent Cheater?\"",
+          "September 22, 2023 ( 2023-09-22 )"
+        ],
+        [
+          "61",
+          "2",
+          "\"Can I Talk to You for Real?\"",
+          "September 22, 2023 ( 2023-09-22 )"
+        ],
+        [
+          "62",
+          "3",
+          "\"Blindsided\"",
+          "September 22, 2023 ( 2023-09-22 )"
+        ],
+        [
+          "63",
+          "4",
+          "\"She's Gone...?\"",
+          "September 22, 2023 ( 2023-09-22 )"
+        ],
+        [
+          "Week 2"
+        ],
+        [
+          "64",
+          "5",
+          "\"Don't Give Up on Me\"",
+          "September 29, 2023 ( 2023-09-29 )"
+        ],
+        [
+          "65",
+          "6",
+          "\"Going Home\"",
+          "September 29, 2023 ( 2023-09-29 )"
+        ],
+        [
+          "66",
+          "7",
+          "\"First Class Love\"",
+          "September 29, 2023 ( 2023-09-29 )"
+        ],
+        [
+          "Week 3"
+        ],
+        [
+          "67",
+          "8",
+          "\"Love Is a Battlefield\"",
+          "October 6, 2023 ( 2023-10-06 )"
+        ],
+        [
+          "68",
+          "9",
+          "\"Love on the Rocks\"",
+          "October 6, 2023 ( 2023-10-06 )"
+        ],
+        [
+          "Week 4"
+        ],
+        [
+          "69",
+          "10",
+          "\"Big, Big Love\"",
+          "October 13, 2023 ( 2023-10-13 )"
+        ],
+        [
+          "Special"
+        ],
+        [
+          "70",
+          "11",
+          "\"The Reunion\"",
+          "October 15, 2023 ( 2023-10-15 )"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 5,
+      "page_title": "Love_Is_Blind_season_5",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_5",
+      "table_index": 4,
+      "preceding_heading": "References",
+      "caption": null,
+      "headers": [
+        ".mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:\"\"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}} v t e Love Is Blind"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Brazilian series",
+          "1 2 3 4 5 Episodes"
+        ],
+        [
+          "Swedish series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "UK series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "US series",
+          "1 2 3 4 5 6 7 8 9 10 11 Episodes Participants"
+        ],
+        [
+          "Other International versions",
+          "Argentina France Germany Italy Japan Mexico Poland Habibi"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 6,
+      "page_title": "Love_Is_Blind_season_6",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_6",
+      "table_index": 0,
+      "preceding_heading": null,
+      "caption": null,
+      "headers": [
+        "Love Is Blind"
+      ],
+      "row_count": 8,
+      "rows": [
+        [
+          "Season 6"
+        ],
+        [
+          "Presented by",
+          "Nick Lachey Vanessa Lachey"
+        ],
+        [
+          "No. of episodes",
+          "13"
+        ],
+        [
+          "Release"
+        ],
+        [
+          "Original network",
+          "Netflix"
+        ],
+        [
+          "Original release",
+          "February 14 ( 2024-02-14 ) – March 13, 2024 ( 2024-03-13 )"
+        ],
+        [
+          "Season chronology"
+        ],
+        [
+          "← Previous Season 5 Next → Season 7"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 6,
+      "page_title": "Love_Is_Blind_season_6",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_6",
+      "table_index": 1,
+      "preceding_heading": "Season summary",
+      "caption": "",
+      "headers": [
+        "Couples",
+        "Married",
+        "Still together",
+        "Relationship notes"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Amy and Johnny",
+          "Yes",
+          "Yes",
+          "Married on May 10, 2023 and still together as of October 2025."
+        ],
+        [
+          "AD and Clay",
+          "No",
+          "No",
+          "The couple arrived at the altar, only for Amber to say \"I do\" and for Clay to say no. Clay said he is not ready for marriage and vowed to seek therapy on the matter. AD got engaged in March 2025 and is expecting a child with Love is Blind: UK contestant Ollie Sutherland. They married in October 2025."
+        ],
+        [
+          "Chelsea and Jimmy",
+          "No",
+          "No",
+          "The couple ended their engagement after Jimmy confessed that Chelsea betrayed his trust by exposing his past sexual relationship with one of his friends on television. They were both in relationships but are now single as of October 2025."
+        ],
+        [
+          "Laura and Jeramey",
+          "No",
+          "No",
+          "The couple ended their engagement after Jeramey met in secret with fellow castmate Sarah Ann. Jeramey and Sarah Ann continued to date for several months. Sarah Ann confirmed their split in September 2024. Laura is now in a relationship and Jeramey is single as of October 2025."
+        ],
+        [
+          "Brittany and Kenneth",
+          "No",
+          "No",
+          "Kenneth ended their engagement after Brittany said she felt a lack of passion in the relationship outside of the pods. During the reunion, it was revealed that Brittany and Kenneth are now just friends. They are both single as of October 2025."
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 6,
+      "page_title": "Love_Is_Blind_season_6",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_6",
+      "table_index": 2,
+      "preceding_heading": "Participants",
+      "caption": null,
+      "headers": [
+        "Name",
+        "Age",
+        "Occupation",
+        "Relationship Status"
+      ],
+      "row_count": 29,
+      "rows": [
+        [
+          "Amy Cortés",
+          "28",
+          "E-Commerce Specialist",
+          "Married May 2023"
+        ],
+        [
+          "Johnny McIntyre",
+          "28",
+          "Account Executive"
+        ],
+        [
+          "Amber Desiree \"AD\" Smith",
+          "33",
+          "Real Estate Broker",
+          "Split at the wedding"
+        ],
+        [
+          "Clay Gravesande",
+          "31",
+          "Enterprise Sales and Entrepreneur"
+        ],
+        [
+          "Chelsea Blackwell",
+          "31",
+          "Flight Attendant and Event Planner",
+          "Split before the wedding"
+        ],
+        [
+          "Jimmy Presnell",
+          "28",
+          "Software Sales"
+        ],
+        [
+          "Laura Dadisman",
+          "34",
+          "Account Director",
+          "Split before the wedding"
+        ],
+        [
+          "Jeramey Lutinski",
+          "32",
+          "Intralogistics"
+        ],
+        [
+          "Brittany Mills",
+          "25",
+          "Senior Client Partner",
+          "Split before the wedding"
+        ],
+        [
+          "Kenneth Gorham",
+          "26",
+          "Middle School Principal"
+        ],
+        [
+          "Alejandra Toro",
+          "28",
+          "Financial Consultant",
+          "Not engaged"
+        ],
+        [
+          "Amber Grant",
+          "31",
+          "Medical Device Sales"
+        ],
+        [
+          "Amy Cai",
+          "34",
+          "Public Relations Director"
+        ],
+        [
+          "Ariel Gomerez",
+          "32",
+          "Mortgage Broker"
+        ],
+        [
+          "Ashley Wala",
+          "32",
+          "Nurse Practitioner"
+        ],
+        [
+          "Austin Borders",
+          "27",
+          "Software Sales"
+        ],
+        [
+          "Danette Coombs",
+          "33",
+          "Flight Attendant"
+        ],
+        [
+          "Danielle Washington",
+          "30",
+          "Corporate Communications"
+        ],
+        [
+          "Deion Perry",
+          "27",
+          "Software Sales"
+        ],
+        [
+          "Drake Carmody",
+          "32",
+          "Video Producer"
+        ],
+        [
+          "Jamal Stewart",
+          "32",
+          "Store Director"
+        ],
+        [
+          "Jessica Vestal",
+          "29",
+          "Executive Assistant"
+        ],
+        [
+          "Mackenzie Tenold",
+          "25",
+          "Makeup Artist"
+        ],
+        [
+          "Matthew Duliba",
+          "37",
+          "Senior Financial Advisor"
+        ],
+        [
+          "Nolan McNulty",
+          "31",
+          "Management Consultant"
+        ],
+        [
+          "Sarah Bick",
+          "30",
+          "Customer Support Manager"
+        ],
+        [
+          "Sunni Haralalka",
+          "34",
+          "Business Analyst"
+        ],
+        [
+          "Trevor Sova",
+          "31",
+          "Project Manager"
+        ],
+        [
+          "Vince Doa",
+          "35",
+          "Lawyer"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 6,
+      "page_title": "Love_Is_Blind_season_6",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_6",
+      "table_index": 3,
+      "preceding_heading": "Episodes",
+      "caption": ".mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap} Love Is Blind season 6 episodes",
+      "headers": [
+        "No. overall",
+        "No. in season",
+        "Title",
+        "Original release date"
+      ],
+      "row_count": 18,
+      "rows": [
+        [
+          "Week 1"
+        ],
+        [
+          "71",
+          "1",
+          "\"Higher Love\"",
+          "February 14, 2024 ( 2024-02-14 )"
+        ],
+        [
+          "72",
+          "2",
+          "\"The Hunger Games of Love\"",
+          "February 14, 2024 ( 2024-02-14 )"
+        ],
+        [
+          "73",
+          "3",
+          "\"Operation Get My Girl Back\"",
+          "February 14, 2024 ( 2024-02-14 )"
+        ],
+        [
+          "74",
+          "4",
+          "\"The Hardest Decision of My Life\"",
+          "February 14, 2024 ( 2024-02-14 )"
+        ],
+        [
+          "75",
+          "5",
+          "\"She Lied to Me\"",
+          "February 14, 2024 ( 2024-02-14 )"
+        ],
+        [
+          "76",
+          "6",
+          "\"Feeling Uncomfy\"",
+          "February 14, 2024 ( 2024-02-14 )"
+        ],
+        [
+          "Week 2"
+        ],
+        [
+          "77",
+          "7",
+          "\"Silence Speaks Volumes\"",
+          "February 21, 2024 ( 2024-02-21 )"
+        ],
+        [
+          "78",
+          "8",
+          "\"Clinging to Love\"",
+          "February 21, 2024 ( 2024-02-21 )"
+        ],
+        [
+          "79",
+          "9",
+          "\"Secret Rendezvous\"",
+          "February 21, 2024 ( 2024-02-21 )"
+        ],
+        [
+          "Week 3"
+        ],
+        [
+          "80",
+          "10",
+          "\"What Could Have Been\"",
+          "February 28, 2024 ( 2024-02-28 )"
+        ],
+        [
+          "81",
+          "11",
+          "\"Roller Coaster of Love\"",
+          "February 28, 2024 ( 2024-02-28 )"
+        ],
+        [
+          "Week 4"
+        ],
+        [
+          "82",
+          "12",
+          "\"Meet Me at the Altar\"",
+          "March 6, 2024 ( 2024-03-06 )"
+        ],
+        [
+          "Special"
+        ],
+        [
+          "83",
+          "13",
+          "\"The Reunion\"",
+          "March 13, 2024 ( 2024-03-13 )"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 6,
+      "page_title": "Love_Is_Blind_season_6",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_6",
+      "table_index": 4,
+      "preceding_heading": "References",
+      "caption": null,
+      "headers": [
+        ".mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:\"\"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}} v t e Love Is Blind"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Brazilian series",
+          "1 2 3 4 5 Episodes"
+        ],
+        [
+          "Swedish series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "UK series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "US series",
+          "1 2 3 4 5 6 7 8 9 10 11 Episodes Participants"
+        ],
+        [
+          "Other International versions",
+          "Argentina France Germany Italy Japan Mexico Poland Habibi"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 7,
+      "page_title": "Love_Is_Blind_season_7",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_7",
+      "table_index": 0,
+      "preceding_heading": null,
+      "caption": null,
+      "headers": [
+        "Love Is Blind"
+      ],
+      "row_count": 8,
+      "rows": [
+        [
+          "Season 7"
+        ],
+        [
+          "Presented by",
+          "Nick Lachey Vanessa Lachey"
+        ],
+        [
+          "No. of episodes",
+          "13"
+        ],
+        [
+          "Release"
+        ],
+        [
+          "Original network",
+          "Netflix"
+        ],
+        [
+          "Original release",
+          "October 2 ( 2024-10-02 ) – October 30, 2024 ( 2024-10-30 )"
+        ],
+        [
+          "Season chronology"
+        ],
+        [
+          "← Previous Season 6 Next → Season 8"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 7,
+      "page_title": "Love_Is_Blind_season_7",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_7",
+      "table_index": 1,
+      "preceding_heading": "Season summary",
+      "caption": "",
+      "headers": [
+        "Couples",
+        "Married",
+        "Still together",
+        "Relationship notes"
+      ],
+      "row_count": 7,
+      "rows": [
+        [
+          "Taylor and Garrett",
+          "Yes",
+          "Yes",
+          "Married on November 13, 2023 and still together as of July 2026."
+        ],
+        [
+          "Ashley and Tyler",
+          "Yes",
+          "No",
+          "Married in November 2023. Ashley announced their separation and plans to divorce in January 2025; the divorce was finalized in June 2025."
+        ],
+        [
+          "Marissa and Ramses",
+          "No",
+          "No",
+          "Ramses ended the engagement shortly before the wedding after deciding that he was not ready for marriage. Ramses has since stayed single while Marissa is in a new relationship as of October 2025."
+        ],
+        [
+          "Hannah and Nick",
+          "No",
+          "No",
+          "Hannah ended the engagement after deciding that she didn't think Nick was ready for marriage. Both are single as of October 2025."
+        ],
+        [
+          "Alex and Tim",
+          "No",
+          "No",
+          "This couple split shortly after Alex met Tim's family. Tim did not like that Alex took a nap during the visit, and him bringing it up turned into a larger conversation about their communication issues that ended in Tim saying he didn't want to see her again. Both are single as of October 2025."
+        ],
+        [
+          "Monica and Stephen",
+          "No",
+          "No",
+          "This couple ended their engagement shortly after coming back to DC when Monica discovered that Stephen was sending sexual messages to another woman. Despite apologies from Stephen, Monica did not feel like she could continue. Monica is now in a new relationship while Stephen is single as of October 2025."
+        ],
+        [
+          "Brittany and Leo",
+          "No",
+          "No",
+          "Despite getting engaged on camera, Brittany and Leo were not chosen to go on the honeymoon. They took their own vacation to Miami and broke up shortly afterwards. They have stayed close friends, with Leo being single and Brittany being in a new relationship as of October 2025."
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 7,
+      "page_title": "Love_Is_Blind_season_7",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_7",
+      "table_index": 2,
+      "preceding_heading": "Participants",
+      "caption": null,
+      "headers": [
+        "Name",
+        "Age",
+        "Occupation",
+        "Relationship Status"
+      ],
+      "row_count": 29,
+      "rows": [
+        [
+          "Taylor Krause",
+          "30",
+          "Clean Energy Policy Consultant",
+          "Married November 2023"
+        ],
+        [
+          "Garrett Josemans",
+          "33",
+          "Quantum Physicist"
+        ],
+        [
+          "Ashley Adionser",
+          "32",
+          "Marketing Director",
+          "Married November 2023; divorced June 2025"
+        ],
+        [
+          "Tyler Francis",
+          "34",
+          "Account Manager"
+        ],
+        [
+          "Marissa George",
+          "32",
+          "Lawyer",
+          "Split before the wedding"
+        ],
+        [
+          "Ramses Prashad",
+          "35",
+          "Programme Associate at Justice Reform Non-Profit"
+        ],
+        [
+          "Hannah Jiles",
+          "27",
+          "Medical Device Sales",
+          "Split before the wedding"
+        ],
+        [
+          "Nick Dorka",
+          "29",
+          "Real Estate Agent"
+        ],
+        [
+          "Alexandra \"Alex\" Byrd",
+          "33",
+          "Producer",
+          "Split before the wedding"
+        ],
+        [
+          "Tim Godbee",
+          "33",
+          "Web Content Strategist"
+        ],
+        [
+          "Monica Davis",
+          "37",
+          "Sales Executive",
+          "Split before the wedding"
+        ],
+        [
+          "Stephen Richardson",
+          "34",
+          "Electrician"
+        ],
+        [
+          "Brittany Wisniewski",
+          "33",
+          "Esthetician",
+          "Split before the wedding"
+        ],
+        [
+          "Leo Braudy",
+          "31",
+          "Art Dealer"
+        ],
+        [
+          "Bohdan Olinares",
+          "36",
+          "Tech Sales",
+          "Not engaged"
+        ],
+        [
+          "David Romero",
+          "29",
+          "Project Manager"
+        ],
+        [
+          "Jason Drecchio",
+          "30",
+          "Loan Officer"
+        ],
+        [
+          "Nick Pugh",
+          "31",
+          "Commercial Real Estate Brokerage"
+        ],
+        [
+          "Perry Slomnicki",
+          "31",
+          "Realtor"
+        ],
+        [
+          "Raymond Pottebaum",
+          "33",
+          "Consultant"
+        ],
+        [
+          "Tamar Smith",
+          "33",
+          "Video Editor and Animator"
+        ],
+        [
+          "Ally Dawson",
+          "31",
+          "Master Esthetician"
+        ],
+        [
+          "Ashley W",
+          "32",
+          "Health and Wellness Educator"
+        ],
+        [
+          "Dylan Maddox",
+          "30",
+          "Realtor and Artist"
+        ],
+        [
+          "Katie Bollinger",
+          "36",
+          "Sports Marketing Manager"
+        ],
+        [
+          "Morgan Moore",
+          "33",
+          "Sales Team Lead"
+        ],
+        [
+          "Nina Zafar",
+          "32",
+          "Journalist"
+        ],
+        [
+          "Tara Zafar",
+          "29",
+          "Senior Marketing Manager"
+        ],
+        [
+          "Jenny Zamora",
+          "31",
+          "Account Training Coordinator"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 7,
+      "page_title": "Love_Is_Blind_season_7",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_7",
+      "table_index": 3,
+      "preceding_heading": "Episodes",
+      "caption": ".mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap} Love Is Blind season 6 episodes",
+      "headers": [
+        "No. overall",
+        "No. in season",
+        "Title",
+        "Original release date"
+      ],
+      "row_count": 18,
+      "rows": [
+        [
+          "Week 1"
+        ],
+        [
+          "84",
+          "1",
+          "\"No More Situationships\"",
+          "October 2, 2024 ( 2024-10-02 )"
+        ],
+        [
+          "85",
+          "2",
+          "\"Perfect Husband, but...\"",
+          "October 2, 2024 ( 2024-10-02 )"
+        ],
+        [
+          "86",
+          "3",
+          "\"Is It Too Late?\"",
+          "October 2, 2024 ( 2024-10-02 )"
+        ],
+        [
+          "87",
+          "4",
+          "\"The Tables Have Turned\"",
+          "October 2, 2024 ( 2024-10-02 )"
+        ],
+        [
+          "88",
+          "5",
+          "\"What The Duck\"",
+          "October 2, 2024 ( 2024-10-02 )"
+        ],
+        [
+          "89",
+          "6",
+          "\"6 Things I Hate About You\"",
+          "October 2, 2024 ( 2024-10-02 )"
+        ],
+        [
+          "Week 2"
+        ],
+        [
+          "90",
+          "7",
+          "\"Truth Bombs\"",
+          "October 9, 2024 ( 2024-10-09 )"
+        ],
+        [
+          "91",
+          "8",
+          "\"Dirty Laundry\"",
+          "October 9, 2024 ( 2024-10-09 )"
+        ],
+        [
+          "92",
+          "9",
+          "\"Is Love Enough\"",
+          "October 9, 2024 ( 2024-10-09 )"
+        ],
+        [
+          "Week 3"
+        ],
+        [
+          "93",
+          "10",
+          "\"The Text From an Ex\"",
+          "October 16, 2024 ( 2024-10-16 )"
+        ],
+        [
+          "94",
+          "11",
+          "\"The Risk of Falling in Love\"",
+          "October 16, 2024 ( 2024-10-16 )"
+        ],
+        [
+          "Week 4"
+        ],
+        [
+          "95",
+          "12",
+          "\"Leap of Faith\"",
+          "October 23, 2024 ( 2024-10-23 )"
+        ],
+        [
+          "Special"
+        ],
+        [
+          "96",
+          "13",
+          "\"The Reunion\"",
+          "October 30, 2024 ( 2024-10-30 )"
+        ]
+      ]
+    },
+    {
+      "franchise": "LOVE_IS_BLIND",
+      "season": 7,
+      "page_title": "Love_Is_Blind_season_7",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Is_Blind_season_7",
+      "table_index": 4,
+      "preceding_heading": "References",
+      "caption": null,
+      "headers": [
+        ".mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:\"\"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}} v t e Love Is Blind"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Brazilian series",
+          "1 2 3 4 5 Episodes"
+        ],
+        [
+          "Swedish series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "UK series",
+          "1 2 3 Episodes Participants"
+        ],
+        [
+          "US series",
+          "1 2 3 4 5 6 7 8 9 10 11 Episodes Participants"
+        ],
+        [
+          "Other International versions",
+          "Argentina France Germany Italy Japan Mexico Poland Habibi"
+        ]
+      ]
+    },
+    {
+      "franchise": "PERFECT_MATCH",
+      "season": 1,
+      "page_title": "Perfect_Match_season_1",
+      "source_url": "https://en.wikipedia.org/wiki/Perfect_Match_season_1",
+      "table_index": 0,
+      "preceding_heading": null,
+      "caption": null,
+      "headers": [
+        "Perfect Match"
+      ],
+      "row_count": 12,
+      "rows": [
+        [
+          "Season 1"
+        ],
+        [
+          "Hosted by",
+          "Nick Lachey"
+        ],
+        [
+          "No. of contestants",
+          "23"
+        ],
+        [
+          "Winners",
+          ".mw-parser-output .plainlist ol,.mw-parser-output .plainlist ul{line-height:inherit;list-style:none;margin:0;padding:0}.mw-parser-output .plainlist ol li,.mw-parser-output .plainlist ul li{margin-bottom:0} Dom Gabriel Georgia Hassarati"
+        ],
+        [
+          "Location",
+          "Panama City , Panama"
+        ],
+        [
+          "No. of episodes",
+          "12"
+        ],
+        [
+          "Release"
+        ],
+        [
+          "Original network",
+          "Netflix"
+        ],
+        [
+          "Original release",
+          "February 14 ( 2023-02-14 ) – February 28, 2023 ( 2023-02-28 )"
+        ],
+        [
+          "Season chronology"
+        ],
+        [
+          "Next → Season 2"
+        ],
+        [
+          "List of episodes"
+        ]
+      ]
+    },
+    {
+      "franchise": "PERFECT_MATCH",
+      "season": 1,
+      "page_title": "Perfect_Match_season_1",
+      "source_url": "https://en.wikipedia.org/wiki/Perfect_Match_season_1",
+      "table_index": 1,
+      "preceding_heading": "Contestants",
+      "caption": null,
+      "headers": [
+        "Cast member",
+        "Age",
+        "Original series",
+        "Entered",
+        "Exited",
+        "Status"
+      ],
+      "row_count": 27,
+      "rows": [
+        [
+          "Dom Gabriel",
+          "30",
+          "The Mole 6",
+          "Episode 1",
+          "Episode 12",
+          "Winner"
+        ],
+        [
+          "Georgia Hassarati",
+          "26",
+          "Too Hot to Handle 3",
+          "Episode 3",
+          "Episode 12",
+          "Winner"
+        ],
+        [
+          "Bartise Bowden",
+          "27",
+          "Love Is Blind 3",
+          "Episode 5",
+          "Episode 7",
+          "Finalist"
+        ],
+        [
+          "Episode 9",
+          "Episode 12"
+        ],
+        [
+          "Chloe Veitch",
+          "24",
+          "Too Hot to Handle 1",
+          "Episode 6",
+          "Episode 12",
+          "Finalist"
+        ],
+        [
+          "Izzy Fairthorne",
+          "22",
+          "Too Hot to Handle 3",
+          "Episode 3",
+          "Episode 6",
+          "Finalist"
+        ],
+        [
+          "Episode 11",
+          "Episode 12"
+        ],
+        [
+          "Joey Sasso",
+          "29",
+          "The Circle 1",
+          "Episode 1",
+          "Episode 12",
+          "Finalist"
+        ],
+        [
+          "Kariselle Snow",
+          "27",
+          "Sexy Beasts",
+          "Episode 1",
+          "Episode 12",
+          "Finalist"
+        ],
+        [
+          "Lauren \"LC\" Chamblin",
+          "31",
+          "Love Is Blind 1",
+          "Episode 10",
+          "Episode 12",
+          "Finalist"
+        ],
+        [
+          "Nick Uhlenhuth",
+          "29",
+          "The Circle 3",
+          "Episode 1",
+          "Episode 5",
+          "Finalist"
+        ],
+        [
+          "Episode 10",
+          "Episode 12"
+        ],
+        [
+          "Shayne Jansen",
+          "33",
+          "Love Is Blind 2",
+          "Episode 1",
+          "Episode 7",
+          "Finalist"
+        ],
+        [
+          "Episode 9",
+          "Episode 12"
+        ],
+        [
+          "Abbey Humphreys",
+          "27",
+          "Twentysomethings: Austin",
+          "Episode 8",
+          "Episode 12",
+          "Eliminated"
+        ],
+        [
+          "Damian Powers",
+          "31",
+          "Love Is Blind 1",
+          "Episode 5",
+          "Episode 11",
+          "Eliminated"
+        ],
+        [
+          "Francesca Farago",
+          "30",
+          "Too Hot to Handle 1",
+          "Episode 1",
+          "Episode 11",
+          "Eliminated"
+        ],
+        [
+          "Diamond Jack",
+          "31",
+          "Love Is Blind 1",
+          "Episode 8",
+          "Episode 9",
+          "Eliminated"
+        ],
+        [
+          "Ines Tazi",
+          "26",
+          "The Circle France",
+          "Episode 1",
+          "Episode 9",
+          "Eliminated"
+        ],
+        [
+          "Mitchell Eason",
+          "23",
+          "The Circle 2",
+          "Episode 7",
+          "Episode 9",
+          "Eliminated"
+        ],
+        [
+          "Will Richardson",
+          "30",
+          "The Mole 6",
+          "Episode 7",
+          "Episode 9",
+          "Eliminated"
+        ],
+        [
+          "Colony Reeves",
+          "31",
+          "Selling Tampa",
+          "Episode 6",
+          "Episode 6",
+          "Eliminated"
+        ],
+        [
+          "Chase DeMoor",
+          "26",
+          "Too Hot to Handle 2",
+          "Episode 1",
+          "Episode 5",
+          "Eliminated"
+        ],
+        [
+          "Savannah Palacio",
+          "26",
+          "The Circle 2",
+          "Episode 1",
+          "Episode 4",
+          "Eliminated"
+        ],
+        [
+          "Anne-Sophie Petit-Frere",
+          "28",
+          "Selling Tampa",
+          "Episode 1",
+          "Episode 4",
+          "Eliminated"
+        ],
+        [
+          "Calvin Crooks",
+          "32",
+          "The Circle 3",
+          "Episode 1",
+          "Episode 2",
+          "Eliminated"
+        ],
+        [
+          "Zay Wilson",
+          "27",
+          "The Ultimatum: Marry or Move On 1",
+          "Episode 1",
+          "Episode 2",
+          "Eliminated"
+        ]
+      ]
+    },
+    {
+      "franchise": "PERFECT_MATCH",
+      "season": 1,
+      "page_title": "Perfect_Match_season_1",
+      "source_url": "https://en.wikipedia.org/wiki/Perfect_Match_season_1",
+      "table_index": 2,
+      "preceding_heading": "Relationship status",
+      "caption": null,
+      "headers": [
+        "Relationships",
+        "Still together?",
+        "Notes"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Dom Gabriel and Georgia Hassarati",
+          "No",
+          "Gabriel and Hassarati split soon after filming. As such, they never took their \"Perfect Match\" honeymoon trip."
+        ],
+        [
+          "Bartise Bowden and Izzy Fairthorne",
+          "No",
+          "Bowden and Fairthorne split soon after filming."
+        ],
+        [
+          "Chloe Veitch and Shayne Jansen",
+          "No",
+          "Veitch and Jansen split after the show."
+        ],
+        [
+          "Joey Sasso and Kariselle Snow",
+          "No",
+          "Sasso and Snow got engaged in the finale. The couple soon split after the show."
+        ],
+        [
+          "LC Chamblin and Nick Uhlenhuth",
+          "No",
+          "Chamblin and Uhlenhuth split after the show."
+        ]
+      ]
+    },
+    {
+      "franchise": "PERFECT_MATCH",
+      "season": 1,
+      "page_title": "Perfect_Match_season_1",
+      "source_url": "https://en.wikipedia.org/wiki/Perfect_Match_season_1",
+      "table_index": 3,
+      "preceding_heading": "Matching progress",
+      "caption": null,
+      "headers": [
+        "Episodes",
+        "1/2",
+        "2/3",
+        "4/5",
+        "5/6",
+        "6/7",
+        "7/8",
+        "8/9",
+        "10",
+        "11/12",
+        "Final"
+      ],
+      "row_count": 27,
+      "rows": [
+        [
+          "Compatibility Challenge Winners",
+          "(None)",
+          "Savannah & Nick",
+          "Anne-Sophie & Chase",
+          "Francesca & Dom",
+          "Kariselle & Joey",
+          "Francesca & Damian",
+          "Ines & Will",
+          "Chloe & Mitchell",
+          "Kariselle & Joey",
+          "(None)"
+        ],
+        [
+          "The Boardroom Singles",
+          "Calvin Chase Damien Will",
+          "Chloe Daimond Georgia Izzy",
+          "Bartise Damien Mitchell Will",
+          "Abbey Chloe Colony LC",
+          "Mitchell Nick Will Zay",
+          "Abbey Anne-Sophie Diamond LC",
+          "Bartise Calvin Shayne Zay",
+          "Chase Colony LC Nick"
+        ],
+        [
+          "Dom",
+          "Francesca",
+          "Francesca",
+          "Francesca",
+          "Georgia",
+          "Georgia",
+          "Georgia",
+          "Georgia",
+          "Georgia",
+          "Georgia",
+          "Georgia",
+          "Winners"
+        ],
+        [
+          "Georgia",
+          "Not in Villa",
+          "Chase",
+          "Dom",
+          "Dom",
+          "Dom",
+          "Dom",
+          "Dom",
+          "Dom",
+          "Dom"
+        ],
+        [
+          "Bartise",
+          "Not in Villa",
+          "Izzy",
+          "Ines",
+          "Unmatched",
+          "Eliminated (Episode 7)",
+          "Abbey",
+          "Abbey",
+          "Izzy",
+          "Finalists"
+        ],
+        [
+          "Izzy",
+          "Not in Villa",
+          "Shayne",
+          "Bartise",
+          "Unmatched",
+          "Eliminated (Episode 6)",
+          "Bartise"
+        ],
+        [
+          "Chloe",
+          "Not in Villa",
+          "Shayne",
+          "Mitchell",
+          "Mitchell",
+          "Shayne",
+          "Unmatched",
+          "Shayne",
+          "Finalists"
+        ],
+        [
+          "Shayne",
+          "Ines",
+          "Ines",
+          "Izzy",
+          "Ines",
+          "Chloe",
+          "Unmatched",
+          "Eliminated (Episode 7)",
+          "Chloe",
+          "Unmatched",
+          "Chloe"
+        ],
+        [
+          "Joey",
+          "Kariselle",
+          "Kariselle",
+          "Kariselle",
+          "Kariselle",
+          "Kariselle",
+          "Kariselle",
+          "Kariselle",
+          "Kariselle",
+          "Kariselle",
+          "Kariselle",
+          "Finalists"
+        ],
+        [
+          "Kariselle",
+          "Joey",
+          "Joey",
+          "Joey",
+          "Joey",
+          "Joey",
+          "Joey",
+          "Joey",
+          "Joey",
+          "Joey",
+          "Joey"
+        ],
+        [
+          "LC",
+          "Not in Villa",
+          "Nick",
+          "Nick",
+          "Finalists"
+        ],
+        [
+          "Nick",
+          "Savannah",
+          "Savannah",
+          "Ines",
+          "Unmatched",
+          "Eliminated (Episode 5)",
+          "LC",
+          "LC"
+        ],
+        [
+          "Abbey",
+          "Not in Villa",
+          "Francesca",
+          "Bartise",
+          "Bartise",
+          "Unmatched",
+          "Eliminated (Episode 12)"
+        ],
+        [
+          "Francesca",
+          "Dom",
+          "Dom",
+          "Dom",
+          "Damian",
+          "Damian",
+          "Damian",
+          "Abbey",
+          "Damian",
+          "Damian",
+          "Unmatched",
+          "Eliminated (Episode 11)"
+        ],
+        [
+          "Damian",
+          "Not in Villa",
+          "Francesca",
+          "Francesca",
+          "Francesca",
+          "Ines",
+          "Francesca",
+          "Francesca",
+          "Unmatched",
+          "Eliminated (Episode 11)"
+        ],
+        [
+          "Ines",
+          "Shayne",
+          "Shayne",
+          "Nick",
+          "Shayne",
+          "Bartise",
+          "Will",
+          "Damian",
+          "Unmatched",
+          "Eliminated (Episode 9)"
+        ],
+        [
+          "Will",
+          "Not in Villa",
+          "Ines",
+          "Diamond",
+          "Unmatched",
+          "Eliminated (Episode 9)"
+        ],
+        [
+          "Mitchell",
+          "Not in Villa",
+          "Chloe",
+          "Chloe",
+          "Unmatched",
+          "Eliminated (Episode 9)"
+        ],
+        [
+          "Diamond",
+          "Not in Villa",
+          "Will",
+          "Unmatched",
+          "Eliminated (Episode 9)"
+        ],
+        [
+          "Colony",
+          "Not in Villa",
+          "Unmatched",
+          "Eliminated (Episode 6)"
+        ],
+        [
+          "Chase",
+          "Not in Villa",
+          "Anne-Sophie",
+          "Georgia",
+          "Unmatched",
+          "Eliminated (Episode 5)"
+        ],
+        [
+          "Savannah",
+          "Nick",
+          "Nick",
+          "Unmatched",
+          "Eliminated (Episode 4)"
+        ],
+        [
+          "Anne-Sophie",
+          "Zay",
+          "Chase",
+          "Unmatched",
+          "Eliminated (Episode 4)"
+        ],
+        [
+          "Calvin",
+          "Not in Villa",
+          "Unmatched",
+          "Eliminated (Episode 2)"
+        ],
+        [
+          "Zay",
+          "Anne-Sophie",
+          "Unmatched",
+          "Eliminated (Episode 2)"
+        ],
+        [
+          "Eliminated",
+          "(None)",
+          "Calvin, Zay Failed to match",
+          "Anne-Sophie, Savannah Failed to match",
+          "Chase, Nick Failed to match",
+          "Colony, Izzy Failed to match",
+          "Bartise, Shayne Failed to match",
+          "(None)",
+          "Diamond, Ines, Mitchell, Will Failed to match",
+          "(None)",
+          "Abbey, Damian, Francesca Failed to match",
+          "Dom & Georgia Most votes to win"
+        ],
+        [
+          "Bariste & Izzy, Chloe & Shayne, Joey & Kariselle, LC & Nick Fewest votes to win"
+        ]
+      ]
+    },
+    {
+      "franchise": "PERFECT_MATCH",
+      "season": 1,
+      "page_title": "Perfect_Match_season_1",
+      "source_url": "https://en.wikipedia.org/wiki/Perfect_Match_season_1",
+      "table_index": 4,
+      "preceding_heading": "Episodes",
+      "caption": null,
+      "headers": [
+        "No. overall",
+        "No. in season",
+        "Title",
+        "Original release date"
+      ],
+      "row_count": 12,
+      "rows": [
+        [
+          "1",
+          "1",
+          "\"Love is the End Game\"",
+          "February 14, 2023 ( 2023-02-14 )"
+        ],
+        [
+          "2",
+          "2",
+          "\"It's About the Chase\"",
+          "February 14, 2023 ( 2023-02-14 )"
+        ],
+        [
+          "3",
+          "3",
+          "\"Strike a Match\"",
+          "February 14, 2023 ( 2023-02-14 )"
+        ],
+        [
+          "4",
+          "4",
+          "\"Unfinished Business\"",
+          "February 14, 2023 ( 2023-02-14 )"
+        ],
+        [
+          "5",
+          "5",
+          "\"Blind-Sided\"",
+          "February 21, 2023 ( 2023-02-21 )"
+        ],
+        [
+          "6",
+          "6",
+          "\"Love is Savage\"",
+          "February 21, 2023 ( 2023-02-21 )"
+        ],
+        [
+          "7",
+          "7",
+          "\"Circling Back\"",
+          "February 21, 2023 ( 2023-02-21 )"
+        ],
+        [
+          "8",
+          "8",
+          "\"Mixes and Matches\"",
+          "February 21, 2023 ( 2023-02-21 )"
+        ],
+        [
+          "9",
+          "9",
+          "\"Love It or Leave It\"",
+          "February 28, 2023 ( 2023-02-28 )"
+        ],
+        [
+          "10",
+          "10",
+          "\"Making Waves\"",
+          "February 28, 2023 ( 2023-02-28 )"
+        ],
+        [
+          "11",
+          "11",
+          "\"Back in the Mix\"",
+          "February 28, 2023 ( 2023-02-28 )"
+        ],
+        [
+          "12",
+          "12",
+          "\"Game, Set, Perfect Match\"",
+          "February 28, 2023 ( 2023-02-28 )"
+        ]
+      ]
+    },
+    {
+      "franchise": "PERFECT_MATCH",
+      "season": 2,
+      "page_title": "Perfect_Match_season_2",
+      "source_url": "https://en.wikipedia.org/wiki/Perfect_Match_season_2",
+      "table_index": 0,
+      "preceding_heading": null,
+      "caption": null,
+      "headers": [
+        "Perfect Match"
+      ],
+      "row_count": 12,
+      "rows": [
+        [
+          "Season 2"
+        ],
+        [
+          "Hosted by",
+          "Nick Lachey"
+        ],
+        [
+          "No. of contestants",
+          "22"
+        ],
+        [
+          "Winners",
+          ".mw-parser-output .plainlist ol,.mw-parser-output .plainlist ul{line-height:inherit;list-style:none;margin:0;padding:0}.mw-parser-output .plainlist ol li,.mw-parser-output .plainlist ul li{margin-bottom:0} Christine Obanor Nigel Jones"
+        ],
+        [
+          "Location",
+          "Tulum , Mexico"
+        ],
+        [
+          "No. of episodes",
+          "10"
+        ],
+        [
+          "Release"
+        ],
+        [
+          "Original network",
+          "Netflix"
+        ],
+        [
+          "Original release",
+          "June 7 ( 2024-06-07 ) – June 21, 2024 ( 2024-06-21 )"
+        ],
+        [
+          "Season chronology"
+        ],
+        [
+          "← Previous Season 1 Next → Season 3"
+        ],
+        [
+          "List of episodes"
+        ]
+      ]
+    },
+    {
+      "franchise": "PERFECT_MATCH",
+      "season": 2,
+      "page_title": "Perfect_Match_season_2",
+      "source_url": "https://en.wikipedia.org/wiki/Perfect_Match_season_2",
+      "table_index": 1,
+      "preceding_heading": "Contestants",
+      "caption": null,
+      "headers": [
+        "Cast member",
+        "Age",
+        "Original series",
+        "Entered",
+        "Exited",
+        "Status"
+      ],
+      "row_count": 26,
+      "rows": [
+        [
+          "Christine Obanor",
+          "27",
+          "Too Hot to Handle 5",
+          "Episode 9",
+          "Episode 10",
+          "Winner"
+        ],
+        [
+          "Nigel Jones",
+          "30",
+          "Too Hot to Handle 4",
+          "Episode 7",
+          "Episode 7",
+          "Winner"
+        ],
+        [
+          "Episode 10",
+          "Episode 10"
+        ],
+        [
+          "Alara Taneri",
+          "24",
+          "Dated and Related",
+          "Episode 3",
+          "Episode 10",
+          "Finalist"
+        ],
+        [
+          "Bryton Constantin",
+          "23",
+          "Squid Game: The Challenge",
+          "Episode 1",
+          "Episode 2",
+          "Finalist"
+        ],
+        [
+          "Episode 9",
+          "Episode 10"
+        ],
+        [
+          "Chris Hahn",
+          "28",
+          "Dated and Related",
+          "Episode 2",
+          "Episode 10",
+          "Finalist"
+        ],
+        [
+          "Elys Hutchinson",
+          "24",
+          "Too Hot to Handle 5",
+          "Episode 1",
+          "Episode 10",
+          "Finalist"
+        ],
+        [
+          "Kaz Bishop",
+          "31",
+          "Dated and Related",
+          "Episode 1",
+          "Episode 10",
+          "Finalist"
+        ],
+        [
+          "Micah Lussier",
+          "28",
+          "Love Is Blind 4",
+          "Episode 1",
+          "Episode 10",
+          "Finalist"
+        ],
+        [
+          "Stevan Ditter",
+          "29",
+          "Too Hot to Handle 3",
+          "Episode 1",
+          "Episode 10",
+          "Finalist"
+        ],
+        [
+          "Tolú Ekundare",
+          "26",
+          "The Trust: A Game of Greed",
+          "Episode 1",
+          "Episode 10",
+          "Finalist"
+        ],
+        [
+          "Izzy Zapata",
+          "32",
+          "Love Is Blind 5",
+          "Episode 1",
+          "Episode 2",
+          "Eliminated"
+        ],
+        [
+          "Episode 9",
+          "Episode 10"
+        ],
+        [
+          "Jessica Vestal",
+          "29",
+          "Love Is Blind 6",
+          "Episode 3",
+          "Episode 9",
+          "Eliminated"
+        ],
+        [
+          "Episode 10",
+          "Episode 10"
+        ],
+        [
+          "Harry Jowsey",
+          "27",
+          "Too Hot to Handle 1",
+          "Episode 1",
+          "Episode 9",
+          "Eliminated"
+        ],
+        [
+          "Justin Assada",
+          "26",
+          "Surviving Paradise",
+          "Episode 5",
+          "Episode 9",
+          "Eliminated"
+        ],
+        [
+          "Brittan Byrd",
+          "23",
+          "Too Hot to Handle 4",
+          "Episode 7",
+          "Episode 7",
+          "Eliminated"
+        ],
+        [
+          "Holly Scarfone",
+          "25",
+          "Too Hot to Handle 3",
+          "Episode 6",
+          "Episode 7",
+          "Eliminated"
+        ],
+        [
+          "Melinda Melrose",
+          "31",
+          "Too Hot to Handle 2",
+          "Episode 6",
+          "Episode 7",
+          "Eliminated"
+        ],
+        [
+          "Dom Gabriel",
+          "29",
+          "The Mole 6",
+          "Episode 2",
+          "Episode 5",
+          "Eliminated"
+        ],
+        [
+          "Jake Cunningham",
+          "29",
+          "The Ultimatum: Marry or Move On 1",
+          "Episode 5",
+          "Episode 5",
+          "Eliminated"
+        ],
+        [
+          "Dominique Defoe",
+          "24",
+          "Too Hot to Handle 4",
+          "Episode 1",
+          "Episode 4",
+          "Eliminated"
+        ],
+        [
+          "Xanthi Perdikomatis",
+          "25",
+          "The Circle 5",
+          "Episode 1",
+          "Episode 4",
+          "Eliminated"
+        ],
+        [
+          "Trevor Sova",
+          "31",
+          "Love Is Blind 6",
+          "— .mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap} N/a"
+        ]
+      ]
+    },
+    {
+      "franchise": "PERFECT_MATCH",
+      "season": 2,
+      "page_title": "Perfect_Match_season_2",
+      "source_url": "https://en.wikipedia.org/wiki/Perfect_Match_season_2",
+      "table_index": 2,
+      "preceding_heading": "Relationship status",
+      "caption": null,
+      "headers": [
+        "Relationships",
+        "Still together?",
+        "Notes"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "Christine Obanor and Nigel Jones",
+          "No",
+          "Obanor and Jones dated for 9 months after the show finished filming."
+        ],
+        [
+          "Alara Taneri and Stevan Ditter",
+          "No",
+          "Taneri and Ditter split after filming."
+        ],
+        [
+          "Bryton Constantin and Elys Hutchinson",
+          "No",
+          "Constantin and Hutchinson split after filming."
+        ],
+        [
+          "Chris Hahn and Tolú Ekundare",
+          "No",
+          "Hahn and Ekundare split after filming."
+        ],
+        [
+          "Harry Jowsey and Jessica Vestal",
+          "No",
+          "Jowsey and Vestal split after filming."
+        ],
+        [
+          "Kaz Bishop and Micah Lussier",
+          "No",
+          "Bishop and Lussier split after filming."
+        ]
+      ]
+    },
+    {
+      "franchise": "PERFECT_MATCH",
+      "season": 2,
+      "page_title": "Perfect_Match_season_2",
+      "source_url": "https://en.wikipedia.org/wiki/Perfect_Match_season_2",
+      "table_index": 3,
+      "preceding_heading": "Matching progress",
+      "caption": null,
+      "headers": [
+        "Episodes",
+        "1/2",
+        "2/3",
+        "4/5",
+        "6",
+        "7",
+        "8/9",
+        "10",
+        "Final"
+      ],
+      "row_count": 26,
+      "rows": [
+        [
+          "Compatibility Challenge Winners",
+          "(None)",
+          "Elys & Harry",
+          "Kaz & Micah",
+          "Dom & Tolú",
+          "Alara & Stevan",
+          "Kaz & Micah",
+          "(None)",
+          "Chris & Tolú",
+          "(None)"
+        ],
+        [
+          "The Boardroom Singles",
+          "Chris Dom Justin Nigel",
+          "Alara Holly Jessica Melinda",
+          "Jake Justin Nigel Trevor",
+          "Brittan Christine Holly Melinda",
+          "Brittan Christine Nigel Trevor",
+          "Brittan Jessica Nigel Trevor"
+        ],
+        [
+          "Christine",
+          "Not in Villa",
+          "Kaz",
+          "Nigel",
+          "Winners"
+        ],
+        [
+          "Nigel",
+          "Not in Villa",
+          "Unmatched",
+          "Eliminated (Episode 7)",
+          "Christine"
+        ],
+        [
+          "Alara",
+          "Not in Villa",
+          "Stevan",
+          "Stevan",
+          "Stevan",
+          "Stevan",
+          "Stevan",
+          "Stevan",
+          "Finalists"
+        ],
+        [
+          "Stevan",
+          "Micah",
+          "Xanthi",
+          "Alara",
+          "Alara",
+          "Alara",
+          "Alara",
+          "Alara",
+          "Alara"
+        ],
+        [
+          "Bryton",
+          "Dominique",
+          "Unmatched",
+          "Eliminated (Episode 2)",
+          "Elys",
+          "Elys",
+          "Finalists"
+        ],
+        [
+          "Elys",
+          "Harry",
+          "Harry",
+          "Chris",
+          "Justin",
+          "Justin",
+          "Justin",
+          "Bryton",
+          "Bryton"
+        ],
+        [
+          "Chris",
+          "Not in Villa",
+          "Dominique",
+          "Elys",
+          "Tolú",
+          "Tolú",
+          "Tolú",
+          "Tolú",
+          "Tolú",
+          "Finalists"
+        ],
+        [
+          "Tolú",
+          "Izzy",
+          "Dom",
+          "Dom",
+          "Chris",
+          "Chris",
+          "Chris",
+          "Chris",
+          "Chris"
+        ],
+        [
+          "Kaz",
+          "Xanthi",
+          "Micah",
+          "Micah",
+          "Micah",
+          "Micah",
+          "Micah",
+          "Christine",
+          "Micah",
+          "Finalists"
+        ],
+        [
+          "Micah",
+          "Stevan",
+          "Kaz",
+          "Kaz",
+          "Kaz",
+          "Kaz",
+          "Kaz",
+          "Izzy",
+          "Kaz"
+        ],
+        [
+          "Izzy",
+          "Tolú",
+          "Unmatched",
+          "Eliminated (Episode 2)",
+          "Micah",
+          "Jessica",
+          "Eliminated (Episode 10)"
+        ],
+        [
+          "Jessica",
+          "Not in Villa",
+          "Harry",
+          "Harry",
+          "Harry",
+          "Harry",
+          "Unmatched",
+          "Izzy",
+          "Eliminated (Episode 10)"
+        ],
+        [
+          "Harry",
+          "Elys",
+          "Elys",
+          "Jessica",
+          "Jessica",
+          "Jessica",
+          "Jessica",
+          "Unmatched",
+          "Eliminated (Episode 9)"
+        ],
+        [
+          "Justin",
+          "Not in Villa",
+          "Elys",
+          "Elys",
+          "Elys",
+          "Unmatched",
+          "Eliminated (Episode 9)"
+        ],
+        [
+          "Brittan",
+          "Not in Villa",
+          "Unmatched",
+          "Eliminated (Episode 7)"
+        ],
+        [
+          "Holly",
+          "Not in Villa",
+          "Unmatched",
+          "Eliminated (Episode 7)"
+        ],
+        [
+          "Melinda",
+          "Not in Villa",
+          "Unmatched",
+          "Eliminated (Episode 7)"
+        ],
+        [
+          "Dom",
+          "Not in Villa",
+          "Tolú",
+          "Tolú",
+          "Unmatched",
+          "Eliminated (Episode 5)"
+        ],
+        [
+          "Jake",
+          "Not in Villa",
+          "Unmatched",
+          "Eliminated (Episode 5)"
+        ],
+        [
+          "Dominique",
+          "Bryton",
+          "Chris",
+          "Unmatched",
+          "Eliminated (Episode 4)"
+        ],
+        [
+          "Xanthi",
+          "Kaz",
+          "Stevan",
+          "Unmatched",
+          "Eliminated (Episode 4)"
+        ],
+        [
+          "Trevor",
+          "Not in Villa"
+        ],
+        [
+          "Eliminated",
+          "(None)",
+          "Bryton, Izzy Failed to match",
+          "Dominique, Xanthi Failed to match",
+          "Dom, Jake Failed to match",
+          "Holly, Melinda Failed to match",
+          "Brittan, Nigel Failed to match",
+          "Justin, Jessica, Harry Failed to match",
+          "Izzy, Jessica Unmatched by choice",
+          "Christine & Nigel Most votes to win"
+        ],
+        [
+          "Alara & Stevan, Bryton & Elys, Chris & Tolú, Kaz & Micah fewest votes to win"
+        ]
+      ]
+    },
+    {
+      "franchise": "PERFECT_MATCH",
+      "season": 2,
+      "page_title": "Perfect_Match_season_2",
+      "source_url": "https://en.wikipedia.org/wiki/Perfect_Match_season_2",
+      "table_index": 4,
+      "preceding_heading": "Episodes",
+      "caption": null,
+      "headers": [
+        "No. overall",
+        "No. in season",
+        "Title",
+        "Original release date"
+      ],
+      "row_count": 10,
+      "rows": [
+        [
+          "13",
+          "1",
+          "\"Ready, Set, Match\"",
+          "June 7, 2024 ( 2024-06-07 )"
+        ],
+        [
+          "14",
+          "2",
+          "\"Kiss and Tell\"",
+          "June 7, 2024 ( 2024-06-07 )"
+        ],
+        [
+          "15",
+          "3",
+          "\"Chaos Theory\"",
+          "June 7, 2024 ( 2024-06-07 )"
+        ],
+        [
+          "16",
+          "4",
+          "\"Truth Bombs\"",
+          "June 7, 2024 ( 2024-06-07 )"
+        ],
+        [
+          "17",
+          "5",
+          "\"Shakeups & Breakups\"",
+          "June 7, 2024 ( 2024-06-07 )"
+        ],
+        [
+          "18",
+          "6",
+          "\"Seeing Eye to Eye\"",
+          "June 7, 2024 ( 2024-06-07 )"
+        ],
+        [
+          "19",
+          "7",
+          "\"Love Is Blindfolded\"",
+          "June 14, 2024 ( 2024-06-14 )"
+        ],
+        [
+          "20",
+          "8",
+          "\"He Said, She Said\"",
+          "June 14, 2024 ( 2024-06-14 )"
+        ],
+        [
+          "21",
+          "9",
+          "\"To Tell the Truth\"",
+          "June 14, 2024 ( 2024-06-14 )"
+        ],
+        [
+          "22",
+          "10",
+          "\"Perfectly Ever After\"",
+          "June 21, 2024 ( 2024-06-21 )"
+        ]
+      ]
+    }
+  ]
+}

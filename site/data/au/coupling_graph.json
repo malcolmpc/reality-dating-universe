@@ -1,0 +1,292 @@
+{
+  "max_observed_day": 19,
+  "pair_ceremonies": [
+    {
+      "islander_a": "Oli",
+      "islander_b": "Phoebe",
+      "ceremony_count": 6
+    },
+    {
+      "islander_a": "Amanda",
+      "islander_b": "Jordan",
+      "ceremony_count": 4
+    },
+    {
+      "islander_a": "Ava",
+      "islander_b": "Keanu",
+      "ceremony_count": 4
+    },
+    {
+      "islander_a": "Jack",
+      "islander_b": "Sammi",
+      "ceremony_count": 4
+    },
+    {
+      "islander_a": "Alyssa",
+      "islander_b": "Jared",
+      "ceremony_count": 4
+    },
+    {
+      "islander_a": "Amanda",
+      "islander_b": "Keanu",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Amanda",
+      "islander_b": "Oli",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Adz",
+      "islander_b": "Amanda",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Jack",
+      "islander_b": "Nat",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Jarrar",
+      "islander_b": "Phoebe",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Heidi",
+      "islander_b": "Keanu",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Layla",
+      "islander_b": "Oli",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Jordan",
+      "islander_b": "Layla",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Layla",
+      "islander_b": "Zel",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Jared",
+      "islander_b": "Layla",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Nat",
+      "islander_b": "Reiss",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Lachie",
+      "islander_b": "Nat",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Jai",
+      "islander_b": "Nat",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Phoebe",
+      "islander_b": "Zel",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Lachie",
+      "islander_b": "Shawnee",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Lachie",
+      "islander_b": "Sammi",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Kylie",
+      "islander_b": "Lachie",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Mackaela",
+      "islander_b": "Reiss",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Ava",
+      "islander_b": "Jordan",
+      "ceremony_count": 1
+    },
+    {
+      "islander_a": "Jordan",
+      "islander_b": "Nat",
+      "ceremony_count": 1
+    },
+    {
+      "islander_a": "Jordan",
+      "islander_b": "Oli",
+      "ceremony_count": 1
+    },
+    {
+      "islander_a": "Jordan",
+      "islander_b": "Phoebe",
+      "ceremony_count": 1
+    },
+    {
+      "islander_a": "Jordan",
+      "islander_b": "Sammi",
+      "ceremony_count": 1
+    }
+  ],
+  "partner_transitions": [
+    {
+      "from_partner": "Oli",
+      "to_partner": "Jordan",
+      "switch_count": 3
+    },
+    {
+      "from_partner": "Layla",
+      "to_partner": "Amanda",
+      "switch_count": 2
+    },
+    {
+      "from_partner": "Keanu",
+      "to_partner": "Oli",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Jordan",
+      "to_partner": "Adz",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Keanu",
+      "to_partner": "Jordan",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Jordan",
+      "to_partner": "Keanu",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Nat",
+      "to_partner": "Sammi",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Amanda",
+      "to_partner": "Ava",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Ava",
+      "to_partner": "Heidi",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Jordan",
+      "to_partner": "Zel",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Zel",
+      "to_partner": "Jared",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Jack",
+      "to_partner": "Jordan",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Jordan",
+      "to_partner": "Reiss",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Reiss",
+      "to_partner": "Lachie",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Lachie",
+      "to_partner": "Jai",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Amanda",
+      "to_partner": "Phoebe",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Phoebe",
+      "to_partner": "Jordan",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Jordan",
+      "to_partner": "Phoebe",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Jarrar",
+      "to_partner": "Zel",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Zel",
+      "to_partner": "Oli",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Jordan",
+      "to_partner": "Oli",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Phoebe",
+      "to_partner": "Layla",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Lachie",
+      "to_partner": "Jordan",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Jordan",
+      "to_partner": "Jack",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Layla",
+      "to_partner": "Alyssa",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Nat",
+      "to_partner": "Mackaela",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Shawnee",
+      "to_partner": "Sammi",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Sammi",
+      "to_partner": "Kylie",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Kylie",
+      "to_partner": "Nat",
+      "switch_count": 1
+    }
+  ]
+}

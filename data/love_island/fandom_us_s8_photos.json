@@ -1,0 +1,274 @@
+[
+  {
+    "islander_id": 3,
+    "short_name": "Aniya",
+    "full_name": "Aniya Harvey",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/1/1b/USA_S8_Aniya_Harvey.jpg",
+    "local_path": "site/assets/islanders/us/s8_aniya.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 35,
+    "short_name": "Beatriz",
+    "full_name": "Beatriz Hatz",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/7/7b/USA_S8_Beatriz_Hatz.jpg",
+    "local_path": "site/assets/islanders/us/s8_beatriz.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 1,
+    "short_name": "Bryce",
+    "full_name": "Bryce Alakai",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/2/26/USA_S8_Bryce_Dettloff.jpg",
+    "local_path": "site/assets/islanders/us/s8_bryce.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 12,
+    "short_name": "KC",
+    "full_name": "KC Chandler",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/5/5e/USA_S8_KC_Chandler.jpg",
+    "local_path": "site/assets/islanders/us/s8_kc.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 11,
+    "short_name": "Kenzie",
+    "full_name": "Kenzie Annis",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/1/18/USA_S8_Kenzie_Annis.jpg",
+    "local_path": "site/assets/islanders/us/s8_kenzie.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 6,
+    "short_name": "Melanie",
+    "full_name": "Melanie Moreno",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/8/85/USA_S8_Melanie_Moreno.jpg",
+    "local_path": "site/assets/islanders/us/s8_melanie.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 36,
+    "short_name": "Sean",
+    "full_name": "Sean Reifel",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/8/85/USA_S8_Sean_Reifel.jpg",
+    "local_path": "site/assets/islanders/us/s8_sean.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 7,
+    "short_name": "Sincere",
+    "full_name": "Sincere Rhea",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/c/c5/USA_S8_Sincere_Rhea.jpg",
+    "local_path": "site/assets/islanders/us/s8_sincere.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 2,
+    "short_name": "Trinity",
+    "full_name": "Trinity Tatum",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/f/fd/USA_S8_Trinity_Tatum.jpg",
+    "local_path": "site/assets/islanders/us/s8_trinity.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 9,
+    "short_name": "Zach",
+    "full_name": "Zach Georgiou",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/f/f8/USA_S8_Zach_Georgiou.jpg",
+    "local_path": "site/assets/islanders/us/s8_zach.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 33,
+    "short_name": "Gabriel",
+    "full_name": "Gabriel Vasconcelos",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/a/a5/USA_S8_Gabriel_Vasconcelos.jpg",
+    "local_path": "site/assets/islanders/us/s8_gabriel.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 8,
+    "short_name": "Kayda",
+    "full_name": "Kayda Bosse",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/2/20/USA_S8_Kayda_Bosse.jpg",
+    "local_path": "site/assets/islanders/us/s8_kayda.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 14,
+    "short_name": "Corbin",
+    "full_name": "Corbin Mims",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/f/f4/USA_S8_Corbin_Mims.jpg",
+    "local_path": "site/assets/islanders/us/s8_corbin.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 16,
+    "short_name": "Caleb",
+    "full_name": "Caleb McDaniel",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/3/34/USA_S8_Caleb_McDaniel.jpg",
+    "local_path": "site/assets/islanders/us/s8_caleb.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 21,
+    "short_name": "Jen",
+    "full_name": "Jen Terry",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/4/47/USA_S8_Jen_Terry.jpg",
+    "local_path": "site/assets/islanders/us/s8_jen.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 34,
+    "short_name": "Sol",
+    "full_name": "Sol Dean",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/d/d4/USA_S8_Sol_Dean.jpg",
+    "local_path": "site/assets/islanders/us/s8_sol.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 26,
+    "short_name": "Alannah",
+    "full_name": "Alannah Keyser",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/1/1e/USA_S8_Alannah_Keyser.jpg",
+    "local_path": "site/assets/islanders/us/s8_alannah.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 19,
+    "short_name": "Amora",
+    "full_name": "Amora Robinson",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/2/27/USA_S8_Amora_Robinson.jpg",
+    "local_path": "site/assets/islanders/us/s8_amora.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 17,
+    "short_name": "Jaiden",
+    "full_name": "Jaiden Bacciocco",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/6/67/USA_S8_Jaiden_Bacciocco.jpg",
+    "local_path": "site/assets/islanders/us/s8_jaiden.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 15,
+    "short_name": "Parmida",
+    "full_name": "Parmida Keshani",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/9/92/USA_S8_Parmida_Keshani.jpg",
+    "local_path": "site/assets/islanders/us/s8_parmida.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 25,
+    "short_name": "Sydney",
+    "full_name": "Sydney Eugene",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/5/53/USA_S8_Sydney_Eugene.jpg",
+    "local_path": "site/assets/islanders/us/s8_sydney.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 13,
+    "short_name": "Tierra",
+    "full_name": "Tierra Davis",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/2/2d/USA_S8_Tierra_Davis.jpg",
+    "local_path": "site/assets/islanders/us/s8_tierra.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 5,
+    "short_name": "Carl",
+    "full_name": "Carl Schmidt",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/7/78/USA_S8_Carl_Schmidt.jpg",
+    "local_path": "site/assets/islanders/us/s8_carl.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 27,
+    "short_name": "Chandlar",
+    "full_name": "Chandlar Wilson",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/c/cd/USA_S8_Chandlar_Wilson.jpg",
+    "local_path": "site/assets/islanders/us/s8_chandlar.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 22,
+    "short_name": "Chay",
+    "full_name": "Chay Nehra",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/3/3d/USA_S8_Chay_Nehra.jpg",
+    "local_path": "site/assets/islanders/us/s8_chay.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 23,
+    "short_name": "Corey",
+    "full_name": "Corey Sawyer Jr.",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/f/f3/USA_S8_Corey_Sawyer_Jr.jpg",
+    "local_path": "site/assets/islanders/us/s8_corey.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 10,
+    "short_name": "Dylan",
+    "full_name": "Dylan Wrona",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/8/85/USA_S8_Dylan_Wrona.jpg",
+    "local_path": "site/assets/islanders/us/s8_dylan.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 20,
+    "short_name": "Gal",
+    "full_name": "Gal Tshnieder",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/4/4b/USA_S8_Gal_Tshnieder.jpg",
+    "local_path": "site/assets/islanders/us/s8_gal.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 28,
+    "short_name": "Keyon",
+    "full_name": "Keyon Harry",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/4/42/USA_S8_Keyon_Harry.jpg",
+    "local_path": "site/assets/islanders/us/s8_keyon.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 29,
+    "short_name": "Kyle",
+    "full_name": "Kyle Greene",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/9/91/USA_S8_Kyle_Greene.jpg",
+    "local_path": "site/assets/islanders/us/s8_kyle.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 24,
+    "short_name": "Ronnie",
+    "full_name": "Ronnie Gunter",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/5/5e/USA_S8_Ronnie_Gunter.jpg",
+    "local_path": "site/assets/islanders/us/s8_ronnie.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 30,
+    "short_name": "Ryan",
+    "full_name": "Ryan Ten Hulscher",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/b/b4/USA_S8_Ryan_Hulscher.jpg",
+    "local_path": "site/assets/islanders/us/s8_ryan.jpg",
+    "source": "pageimage"
+  },
+  {
+    "islander_id": 31,
+    "short_name": "Tino",
+    "full_name": "Tino Ellis",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/5/5e/USA_S8_Tino_Ellis.jpg",
+    "local_path": "site/assets/islanders/us/s8_tino.jpg",
+    "source": "gallery"
+  },
+  {
+    "islander_id": 32,
+    "short_name": "Trae",
+    "full_name": "Trae Taylor",
+    "photo_url": "https://static.wikia.nocookie.net/loveisland/images/5/51/USA_S8_Trae_Taylor.jpg",
+    "local_path": "site/assets/islanders/us/s8_trae.jpg",
+    "source": "gallery"
+  }
+]

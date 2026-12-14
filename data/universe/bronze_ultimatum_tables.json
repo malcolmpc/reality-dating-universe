@@ -1,0 +1,812 @@
+{
+  "medallion_layer": "bronze",
+  "source_name": "wikipedia_ultimatum_tables",
+  "show_key": "the_ultimatum",
+  "captured_at_utc": "2026-12-10T19:20:43.023655+00:00",
+  "table_count": 18,
+  "tables": [
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 1,
+      "table_role": "contestants",
+      "table_index": 0,
+      "preceding_heading": "Contestants",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Issuing ultimatum",
+        "Age",
+        "Partner",
+        "Age"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "April Marie",
+          "23",
+          "Jake Cunningham",
+          "26"
+        ],
+        [
+          "Colby Kissinger",
+          "25",
+          "Madlyn Ballatori",
+          "24"
+        ],
+        [
+          "Rae Williams",
+          "24",
+          "Zay Wilson",
+          "25"
+        ],
+        [
+          "Shanique Imari",
+          "24",
+          "Randall Griffen",
+          "26"
+        ],
+        [
+          "Alexis Maloney",
+          "25",
+          "Hunter Parr",
+          "28"
+        ],
+        [
+          "Nate Ruggles",
+          "30",
+          "Lauren Pounds",
+          "29"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 2,
+      "table_role": "contestants",
+      "table_index": 1,
+      "preceding_heading": "Contestants",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Issuing ultimatum",
+        "Age",
+        "Partner",
+        "Age"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Antonio Mattei",
+          "30",
+          "Roxanne Kaiser",
+          "31"
+        ],
+        [
+          "Lisa Horne",
+          "32",
+          "Brian Okoye",
+          "29"
+        ],
+        [
+          "Ryann McCracken",
+          "24",
+          "James Morris",
+          "24"
+        ],
+        [
+          "Trey Brunson",
+          "29",
+          "Riah Nyree",
+          "25"
+        ],
+        [
+          "Kat Shelton",
+          "28",
+          "Alex Chapman",
+          "32"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 3,
+      "table_role": "contestants",
+      "table_index": 2,
+      "preceding_heading": "Contestants",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Issuing ultimatum",
+        "Age",
+        "Partner",
+        "Age"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "Mariah",
+          "24",
+          "Caleb",
+          "29"
+        ],
+        [
+          "Zaina",
+          "32",
+          "J.R.",
+          "33"
+        ],
+        [
+          "Nick",
+          "38",
+          "Sandy",
+          "27"
+        ],
+        [
+          "Scotty",
+          "30",
+          "Aria",
+          "25"
+        ],
+        [
+          "Vanessa",
+          "30",
+          "Dave",
+          "34"
+        ],
+        [
+          "Chanel",
+          "27",
+          "Micah",
+          "28"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 4,
+      "table_role": "contestants",
+      "table_index": 3,
+      "preceding_heading": "Contestants",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Issuing ultimatum",
+        "Age",
+        "Partner",
+        "Age"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "Blake",
+          "26",
+          "Hayley",
+          "23"
+        ],
+        [
+          "Ashley",
+          "26",
+          "Killian",
+          "29"
+        ],
+        [
+          "Casey",
+          "34",
+          "David",
+          "33"
+        ],
+        [
+          "Luke",
+          "30",
+          "Monica",
+          "28"
+        ],
+        [
+          "Jessica Grace",
+          "35",
+          "Edris",
+          "39"
+        ],
+        [
+          "Alex",
+          "23",
+          "Jebin",
+          "23"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 1,
+      "table_role": "trial_marriages",
+      "table_index": 4,
+      "preceding_heading": "Season 1",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Contestants",
+        "Result"
+      ],
+      "row_count": 4,
+      "rows": [
+        [
+          "Jake and Rae",
+          "Relationship"
+        ],
+        [
+          "Colby and April",
+          "Split"
+        ],
+        [
+          "Zay and Shanique",
+          "Split"
+        ],
+        [
+          "Randall and Madlyn",
+          "Split"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 1,
+      "table_role": "original_couples",
+      "table_index": 5,
+      "preceding_heading": "Season 1",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Original couple",
+        "Result",
+        "Status"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "April and Jake",
+          "Split",
+          "Split"
+        ],
+        [
+          "Colby and Madlyn",
+          "Married",
+          "Married"
+        ],
+        [
+          "Rae and Zay",
+          "Split",
+          "Split"
+        ],
+        [
+          "Shanique and Randall",
+          "Engaged",
+          "Married"
+        ],
+        [
+          "Alexis and Hunter",
+          "Engaged",
+          "Married"
+        ],
+        [
+          "Nate and Lauren",
+          "Engaged",
+          "Married"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 2,
+      "table_role": "trial_marriages",
+      "table_index": 6,
+      "preceding_heading": "Season 2",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Contestants",
+        "Result"
+      ],
+      "row_count": 4,
+      "rows": [
+        [
+          "Antonio and Kat",
+          "Split"
+        ],
+        [
+          "James and Riah",
+          "Split"
+        ],
+        [
+          "Trey and Ryann",
+          "Split"
+        ],
+        [
+          "Alex and Roxanne",
+          "Split"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 2,
+      "table_role": "original_couples",
+      "table_index": 7,
+      "preceding_heading": "Season 2",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Original couple",
+        "Result",
+        "Status"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Antonio and Roxanne",
+          "Engaged",
+          "Married"
+        ],
+        [
+          "Lisa and Brian",
+          "Relationship",
+          "Engaged"
+        ],
+        [
+          "Ryann and James",
+          "Engaged",
+          "Married"
+        ],
+        [
+          "Trey and Riah",
+          "Engaged",
+          "Married"
+        ],
+        [
+          "Kat and Alex",
+          "Engaged",
+          "Married"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 3,
+      "table_role": "trial_marriages",
+      "table_index": 8,
+      "preceding_heading": "Season 3",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Contestants",
+        "Result"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "Mariah and Micah",
+          "Split"
+        ],
+        [
+          "Chanel and Dave",
+          "Split"
+        ],
+        [
+          "Vanessa and Nick",
+          "Split"
+        ],
+        [
+          "Sandy and J.R.",
+          "Split"
+        ],
+        [
+          "Zaina and Scotty",
+          "Split"
+        ],
+        [
+          "Aria and Caleb",
+          "Split"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 3,
+      "table_role": "original_couples",
+      "table_index": 9,
+      "preceding_heading": "Season 3",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Original couple",
+        "Result",
+        "Status"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "Mariah and Caleb",
+          "Engaged",
+          "Split"
+        ],
+        [
+          "Zaina and J.R.",
+          "Split",
+          "Split"
+        ],
+        [
+          "Sandy and Nick",
+          "Split",
+          "Split"
+        ],
+        [
+          "Aria and Scotty",
+          "Engaged",
+          "Split"
+        ],
+        [
+          "Vanessa and Dave",
+          "Relationship",
+          "Engaged"
+        ],
+        [
+          "Chanel and Micah",
+          "Relationship",
+          "Engaged"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 4,
+      "table_role": "trial_marriages",
+      "table_index": 10,
+      "preceding_heading": "Season 4",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Contestants",
+        "Result"
+      ],
+      "row_count": 4,
+      "rows": [
+        [
+          "Hayley and Killian",
+          "Split"
+        ],
+        [
+          "Ashley and Blake",
+          "Split"
+        ],
+        [
+          "Casey and Luke",
+          "Split"
+        ],
+        [
+          "Monica and David",
+          "Split"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "US",
+      "season": 4,
+      "table_role": "original_couples",
+      "table_index": 11,
+      "preceding_heading": "Season 4",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Marry_or_Move_On",
+      "headers": [
+        "Original couple",
+        "Result",
+        "Status"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "Hayley and Blake",
+          "Engaged",
+          "Split"
+        ],
+        [
+          "Ashley and Killian",
+          "Engaged",
+          "Split"
+        ],
+        [
+          "Casey and David",
+          "Engaged",
+          "Married"
+        ],
+        [
+          "Monica and Luke",
+          "Engaged",
+          "Engaged"
+        ],
+        [
+          "Jessica Grace and Edris",
+          "Engaged",
+          "Split"
+        ],
+        [
+          "Alex and Jebin",
+          "Removed",
+          "Split"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "Queer Love",
+      "season": 1,
+      "table_role": "contestants",
+      "table_index": 0,
+      "preceding_heading": "Contestants",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Queer_Love",
+      "headers": [
+        "Issuing ultimatum",
+        "Age",
+        "Partner",
+        "Age"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Xander Boger",
+          "30",
+          "Vanessa Papa",
+          "30"
+        ],
+        [
+          "Lexi Goldberg",
+          "25",
+          "Raelyn Cheung-Sutton",
+          "27"
+        ],
+        [
+          "Yoly Rojas",
+          "34",
+          "Mal Wright",
+          "36"
+        ],
+        [
+          "Mildred Bustillo",
+          "33",
+          "Tiff Der",
+          "32"
+        ],
+        [
+          "Sam Mark",
+          "31",
+          "Aussie Chau",
+          "42"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "Queer Love",
+      "season": 2,
+      "table_role": "contestants",
+      "table_index": 1,
+      "preceding_heading": "Contestants",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Queer_Love",
+      "headers": [
+        "Issuing ultimatum",
+        "Age",
+        "Partner",
+        "Age"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "Britney Thompson",
+          "27",
+          "AJ Blount",
+          "28"
+        ],
+        [
+          "Haley Drexler",
+          "29",
+          "Pilar Dizon",
+          "29"
+        ],
+        [
+          "Kyle Neal",
+          "30",
+          "Bridget Matloff",
+          "28"
+        ],
+        [
+          "Marie Robertson",
+          "27",
+          "Mel Vitale",
+          "27"
+        ],
+        [
+          "Dayna Mathews",
+          "25",
+          "Magan Mourad",
+          "27"
+        ],
+        [
+          "Ashley Johnson",
+          "30",
+          "Marita Prodger",
+          "25"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "Queer Love",
+      "season": 1,
+      "table_role": "trial_marriages",
+      "table_index": 2,
+      "preceding_heading": "Season 1",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Queer_Love",
+      "headers": [
+        "Contestants",
+        "Result"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Xander and Yoly",
+          "Split"
+        ],
+        [
+          "Lexi and Mal",
+          "Split"
+        ],
+        [
+          "Raelyn and Vanessa",
+          "Split"
+        ],
+        [
+          "Mildred and Aussie",
+          "Split"
+        ],
+        [
+          "Sam and Tiff",
+          "Split"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "Queer Love",
+      "season": 1,
+      "table_role": "original_couples",
+      "table_index": 3,
+      "preceding_heading": "Season 1",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Queer_Love",
+      "headers": [
+        "Original couple",
+        "Result",
+        "Status"
+      ],
+      "row_count": 5,
+      "rows": [
+        [
+          "Xander and Vanessa",
+          "Split",
+          "Split"
+        ],
+        [
+          "Lexi and Raelyn",
+          "Engaged",
+          "Split"
+        ],
+        [
+          "Yoly and Mal",
+          "Engaged",
+          "Split"
+        ],
+        [
+          "Mildred and Tiff",
+          "Engaged",
+          "Split"
+        ],
+        [
+          "Sam and Aussie",
+          "Engaged",
+          "Engaged"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "Queer Love",
+      "season": 2,
+      "table_role": "trial_marriages",
+      "table_index": 4,
+      "preceding_heading": "Season 2",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Queer_Love",
+      "headers": [
+        "Contestants",
+        "Result"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "Britney and Marita",
+          "Split"
+        ],
+        [
+          "Haley and Magan",
+          "Split"
+        ],
+        [
+          "Kyle and Pilar",
+          "Split"
+        ],
+        [
+          "Marie and AJ",
+          "Split"
+        ],
+        [
+          "Dayna and Mel",
+          "Split"
+        ],
+        [
+          "Ashley and Bridget",
+          "Split"
+        ]
+      ]
+    },
+    {
+      "franchise": "THE_ULTIMATUM",
+      "edition": "Queer Love",
+      "season": 2,
+      "table_role": "original_couples",
+      "table_index": 5,
+      "preceding_heading": "Season 2",
+      "source_url": "https://en.wikipedia.org/wiki/The_Ultimatum:_Queer_Love",
+      "headers": [
+        "Original couple",
+        "Result",
+        "Status after Reunion",
+        "Status Now (July 2026)"
+      ],
+      "row_count": 6,
+      "rows": [
+        [
+          "Britney and AJ",
+          "Engaged",
+          "Engaged",
+          "Engaged"
+        ],
+        [
+          "Haley and Pilar",
+          "Engaged",
+          "Engaged",
+          "Married"
+        ],
+        [
+          "Kyle and Bridget",
+          "Engaged",
+          "Engaged",
+          "Engaged"
+        ],
+        [
+          "Marie and Mel",
+          "Engaged",
+          "Split",
+          "Split"
+        ],
+        [
+          "Dayna and Magan",
+          "Engaged",
+          "Engaged",
+          "Engaged"
+        ],
+        [
+          "Ashley and Marita",
+          "Split",
+          "Split",
+          "Split"
+        ]
+      ]
+    }
+  ]
+}

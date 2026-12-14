@@ -1,0 +1,44 @@
+# Virtual environments & Python build/cache artifacts
+.venv/
+venv/
+env/
+**/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# SQLite database files & journals
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Local QA triage exports & scratch review files
+gold_qa_review_queue.json
+photo_flags_report.csv
+review_queue.json
+flagged_for_review.json
+*.bak
+*.tmp
+
+# Cached portrait assets (keep manifests/code clean; re-fetched or hosted on R2/assets)
+site/assets/universe/
+site/assets/islanders/
+
+# Environment variables, credentials & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

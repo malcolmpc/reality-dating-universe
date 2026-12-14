@@ -1,0 +1,2182 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gold Profile &amp; Photo QA Workbench</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          colors: {
+            canvas: '#0b0e14',
+            panel: '#111622',
+            surface: '#161d2e',
+            elevated: '#1d263b',
+            rim: '#263149',
+            accent: '#38bdf8',
+            accentSoft: 'rgba(56, 189, 248, 0.14)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Custom scrollbar styling for dense QA triage panels */
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b0e14;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #263149;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #354466;
+    }
+    .checkerboard {
+      background-color: #0e131f;
+      background-image:
+        linear-gradient(45deg, #161e30 25%, transparent 25%),
+        linear-gradient(-45deg, #161e30 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #161e30 75%),
+        linear-gradient(-45deg, transparent 75%, #161e30 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+    }
+  </style>
+</head>
+<body class="bg-canvas text-slate-100 font-sans antialiased selection:bg-sky-500/30 selection:text-sky-200 min-h-screen flex flex-col overflow-x-hidden">
+  <!-- Top Workbench Header -->
+  <header class="sticky top-0 z-30 bg-panel/95 backdrop-blur border-b border-rim px-4 py-3">
+    <div class="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-base sm:text-lg font-semibold tracking-tight text-white truncate">
+              Gold Profile &amp; Photo QA Workbench
+            </h1>
+            <span id="datasetSourceBadge" class="font-mono text-[11px] px-2 py-0.5 rounded-full bg-elevated text-sky-300 border border-rim">
+              Sample Gold Dataset
+            </span>
+          </div>
+          <p class="text-xs text-slate-400 truncate">
+            Reality Dating Universe · Automated Anomaly Detection, Portrait Diagnostics &amp; Fast Triage
+          </p>
+        </div>
+      </div>
+
+      <!-- Summary Counters & Dataset / Export Actions -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <div class="hidden xl:flex items-center gap-2 mr-2 text-xs font-mono">
+          <span class="px-2.5 py-1 rounded-lg bg-surface border border-rim text-slate-300">
+            Profiles: <strong id="statTotal" class="text-white">0</strong>
+          </span>
+          <span class="px-2.5 py-1 rounded-lg bg-rose-500/10 border border-rose-500/30 text-rose-300">
+            Flagged: <strong id="statFlagged" class="text-rose-200">0</strong>
+          </span>
+          <span class="px-2.5 py-1 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-300">
+            For Fix: <strong id="statForFix" class="text-amber-200">0</strong>
+          </span>
+          <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-300">
+            Approved: <strong id="statApproved" class="text-emerald-200">0</strong>
+          </span>
+        </div>
+
+        <button
+          id="openLoadModalBtn"
+          type="button"
+          class="px-3 py-2 rounded-xl text-xs font-medium bg-surface hover:bg-elevated text-slate-100 border border-rim transition flex items-center gap-1.5"
+        >
+          <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+          </svg>
+          Load cast.json
+        </button>
+
+        <button
+          id="exportJsonBtn"
+          type="button"
+          class="px-3 py-2 rounded-xl text-xs font-medium bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold transition flex items-center gap-1.5"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          Export Queue JSON
+        </button>
+
+        <button
+          id="exportCsvBtn"
+          type="button"
+          class="px-3 py-2 rounded-xl text-xs font-medium bg-surface hover:bg-elevated text-slate-200 border border-rim transition flex items-center gap-1.5"
+        >
+          <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          Photo CSV
+        </button>
+
+        <button
+          id="resetTriageBtn"
+          type="button"
+          title="Clear saved triage decisions for this dataset"
+          class="px-2.5 py-2 rounded-xl text-xs font-medium bg-surface hover:bg-rose-950/50 text-slate-400 hover:text-rose-200 border border-rim hover:border-rose-500/40 transition"
+        >
+          Reset Triage
+        </button>
+      </div>
+    </div>
+
+    <!-- Compact Mobile / Tablet Stats Strip -->
+    <div class="max-w-[1600px] mx-auto flex xl:hidden items-center gap-2 mt-2.5 pt-2.5 border-t border-rim/70 text-[11px] font-mono overflow-x-auto">
+      <span class="px-2 py-0.5 rounded-md bg-surface border border-rim text-slate-300 shrink-0">
+        Total: <strong id="statTotalSm" class="text-white">0</strong>
+      </span>
+      <span class="px-2 py-0.5 rounded-md bg-rose-500/10 border border-rose-500/30 text-rose-300 shrink-0">
+        Flagged: <strong id="statFlaggedSm" class="text-rose-200">0</strong>
+      </span>
+      <span class="px-2 py-0.5 rounded-md bg-amber-500/10 border border-amber-500/30 text-amber-300 shrink-0">
+        For Fix: <strong id="statForFixSm" class="text-amber-200">0</strong>
+      </span>
+      <span class="px-2 py-0.5 rounded-md bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 shrink-0">
+        Approved: <strong id="statApprovedSm" class="text-emerald-200">0</strong>
+      </span>
+    </div>
+  </header>
+
+  <!-- Inline Status Banner (replaces alert/confirm) -->
+  <div id="statusBanner" class="hidden max-w-[1600px] w-full mx-auto px-4 pt-3">
+    <div id="statusBannerInner" class="rounded-xl px-4 py-2.5 text-xs flex items-center justify-between gap-3 border bg-sky-500/10 border-sky-500/30 text-sky-200">
+      <span id="statusBannerText">Ready.</span>
+      <button id="dismissBannerBtn" type="button" class="text-slate-400 hover:text-white font-mono text-xs px-1.5">✕</button>
+    </div>
+  </div>
+
+  <!-- Main Triage Workspace -->
+  <main class="flex-1 max-w-[1600px] w-full mx-auto p-4 grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+    <!-- Left Column: Filters & Queue of Profiles (5 cols on lg) -->
+    <section class="lg:col-span-5 xl:col-span-4 bg-panel border border-rim rounded-2xl flex flex-col overflow-hidden shadow-xl">
+      <!-- Filter Controls -->
+      <div class="p-3.5 border-b border-rim space-y-2.5 bg-surface/60">
+        <div class="flex items-center justify-between gap-2">
+          <div class="relative flex-1">
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search name, person_id, occupation, hometown..."
+              class="w-full bg-canvas border border-rim focus:border-sky-400 rounded-xl pl-8 pr-3 py-2 text-xs text-slate-100 placeholder-slate-500 outline-none transition"
+            />
+            <svg class="w-4 h-4 text-slate-500 absolute left-2.5 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+            </svg>
+          </div>
+
+          <!-- Only Flagged vs All Profiles Toggle -->
+          <div class="inline-flex rounded-xl bg-canvas p-0.5 border border-rim shrink-0" role="group" aria-label="Queue scope toggle">
+            <button
+              id="modeFlaggedBtn"
+              type="button"
+              class="px-2.5 py-1.5 rounded-lg text-[11px] font-medium bg-sky-500/20 text-sky-300 border border-sky-400/30 transition"
+            >
+              Only Flagged
+            </button>
+            <button
+              id="modeAllBtn"
+              type="button"
+              class="px-2.5 py-1.5 rounded-lg text-[11px] font-medium text-slate-400 hover:text-slate-200 border border-transparent transition"
+            >
+              All Profiles
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-2">
+          <select id="severityFilter" aria-label="Filter by severity" class="bg-canvas border border-rim rounded-xl px-2.5 py-1.5 text-xs text-slate-200 outline-none focus:border-sky-400">
+            <option value="ALL">All Severities</option>
+            <option value="high">High Severity</option>
+            <option value="medium">Medium Severity</option>
+            <option value="low">Low Severity</option>
+          </select>
+
+          <select id="triageFilter" aria-label="Filter by triage status" class="bg-canvas border border-rim rounded-xl px-2.5 py-1.5 text-xs text-slate-200 outline-none focus:border-sky-400">
+            <option value="ALL">All Triage States</option>
+            <option value="pending">Pending</option>
+            <option value="flagged_for_fix">Flagged for Fix</option>
+            <option value="approved">Approved / Dismissed</option>
+          </select>
+
+          <select id="franchiseFilter" aria-label="Filter by franchise" class="bg-canvas border border-rim rounded-xl px-2.5 py-1.5 text-xs text-slate-200 outline-none focus:border-sky-400">
+            <option value="ALL">All Franchises</option>
+          </select>
+
+          <select id="flagTypeFilter" aria-label="Filter by flag type" class="bg-canvas border border-rim rounded-xl px-2.5 py-1.5 text-xs text-slate-200 outline-none focus:border-sky-400">
+            <option value="ALL">All Flag Types</option>
+          </select>
+        </div>
+
+        <div class="flex items-center justify-between text-[11px] text-slate-400 pt-0.5">
+          <span id="queueCountLabel" class="font-mono">Showing 0 profiles</span>
+          <button id="clearFiltersBtn" type="button" class="text-sky-400 hover:text-sky-300 underline underline-offset-2">
+            Clear filters
+          </button>
+        </div>
+      </div>
+
+      <!-- Queue List -->
+      <div id="queueList" class="divide-y divide-rim/70 max-h-[calc(100vh-250px)] overflow-y-auto">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- Right Column: Profile & Photo Inspection Stage (7 cols on lg) -->
+    <section class="lg:col-span-7 xl:col-span-8 space-y-4">
+      <!-- Top Triage Bar & Step Controls -->
+      <div class="bg-panel border border-rim rounded-2xl p-3.5 flex flex-wrap items-center justify-between gap-3 shadow-lg">
+        <div class="flex items-center gap-2">
+          <button
+            id="prevProfileBtn"
+            type="button"
+            class="px-3 py-2 rounded-xl text-xs font-medium bg-surface hover:bg-elevated text-slate-200 border border-rim disabled:opacity-40 disabled:pointer-events-none transition flex items-center gap-1"
+          >
+            <span>←</span> Prev <kbd class="hidden sm:inline font-mono text-[10px] px-1 py-0.5 rounded bg-canvas text-slate-400 border border-rim">K / ←</kbd>
+          </button>
+          <button
+            id="nextProfileBtn"
+            type="button"
+            class="px-3 py-2 rounded-xl text-xs font-medium bg-surface hover:bg-elevated text-slate-200 border border-rim disabled:opacity-40 disabled:pointer-events-none transition flex items-center gap-1"
+          >
+            Next <span>→</span> <kbd class="hidden sm:inline font-mono text-[10px] px-1 py-0.5 rounded bg-canvas text-slate-400 border border-rim">J / →</kbd>
+          </button>
+          <span id="positionIndicator" class="font-mono text-xs text-slate-400 ml-1">0 / 0</span>
+        </div>
+
+        <div class="flex items-center gap-2 flex-wrap">
+          <button
+            id="approveBtn"
+            type="button"
+            class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/40 transition flex items-center gap-1.5"
+          >
+            <span>✓</span> Approve / Dismiss <kbd class="font-mono text-[10px] px-1 py-0.5 rounded bg-canvas/80 text-emerald-200 border border-emerald-500/30">A</kbd>
+          </button>
+          <button
+            id="flagFixBtn"
+            type="button"
+            class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/40 transition flex items-center gap-1.5"
+          >
+            <span>⚑</span> Flag for Fix <kbd class="font-mono text-[10px] px-1 py-0.5 rounded bg-canvas/80 text-amber-200 border border-amber-500/30">F</kbd>
+          </button>
+        </div>
+      </div>
+
+      <!-- Empty Selection State -->
+      <div id="emptyStageState" class="hidden bg-panel border border-rim rounded-2xl p-10 text-center space-y-2">
+        <p class="text-sm font-medium text-slate-200">No profiles match the current filters.</p>
+        <p class="text-xs text-slate-400">Try clearing a filter, switching to "All Profiles", or loading a different <code>cast.json</code> file.</p>
+      </div>
+
+      <!-- Active Profile Stage -->
+      <div id="activeStage" class="space-y-4">
+        <!-- Identity Hero & Active Flags -->
+        <div class="bg-panel border border-rim rounded-2xl p-4 sm:p-5 space-y-4 shadow-xl">
+          <div class="flex flex-wrap items-start justify-between gap-4">
+            <div class="space-y-1 min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h2 id="heroName" class="text-xl sm:text-2xl font-bold text-white tracking-tight">—</h2>
+                <span id="heroShortName" class="text-xs font-mono px-2 py-0.5 rounded-md bg-elevated text-slate-300 border border-rim"></span>
+                <span id="heroTriageBadge" class="text-xs font-mono px-2.5 py-0.5 rounded-full border"></span>
+              </div>
+              <div class="flex items-center gap-2 text-xs font-mono text-slate-400 flex-wrap">
+                <span>id: <strong id="heroPersonId" class="text-slate-200 font-medium"></strong></span>
+                <span>·</span>
+                <span>origin: <strong id="heroOrigin" class="text-sky-300 font-medium"></strong></span>
+                <span id="heroCrossoverBadge" class="hidden px-2 py-0.5 rounded-full bg-purple-500/15 text-purple-300 border border-purple-500/30 text-[11px]">
+                  CROSSOVER
+                </span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2 font-mono text-xs">
+              <div class="px-3 py-1.5 rounded-xl bg-surface border border-rim text-center">
+                <div class="text-[10px] uppercase text-slate-400">Apps</div>
+                <div id="metricApps" class="text-sm font-semibold text-white">0</div>
+              </div>
+              <div class="px-3 py-1.5 rounded-xl bg-surface border border-rim text-center">
+                <div class="text-[10px] uppercase text-slate-400">Shows</div>
+                <div id="metricShows" class="text-sm font-semibold text-white">0</div>
+              </div>
+              <div class="px-3 py-1.5 rounded-xl bg-surface border border-rim text-center">
+                <div class="text-[10px] uppercase text-slate-400">Flags</div>
+                <div id="metricFlags" class="text-sm font-semibold text-rose-300">0</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Flagged Anomalies List -->
+          <div>
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2">
+              Detected Profile &amp; Photo Anomalies
+            </div>
+            <div id="anomalyChipsContainer" class="flex flex-col gap-2">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo Inspection & Diagnostics Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+          <!-- Portrait Preview (5 cols on md) -->
+          <div class="md:col-span-5 bg-panel border border-rim rounded-2xl p-4 flex flex-col justify-between gap-3 shadow-lg">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Portrait Preview</span>
+              <span id="photoLoadStatusBadge" class="font-mono text-[11px] px-2 py-0.5 rounded-full border">Checking…</span>
+            </div>
+
+            <div class="relative w-full aspect-[4/5] rounded-xl checkerboard border border-rim overflow-hidden flex items-center justify-center">
+              <img
+                id="portraitImg"
+                alt="Contestant portrait preview"
+                class="w-full h-full object-cover hidden"
+              />
+              <div id="portraitFallback" class="flex flex-col items-center justify-center p-6 text-center space-y-2">
+                <div id="portraitInitials" class="w-16 h-16 rounded-2xl bg-elevated border border-rim flex items-center justify-center text-xl font-bold text-sky-300 font-mono">
+                  ??
+                </div>
+                <p id="portraitFallbackReason" class="text-xs text-slate-400 max-w-[220px]">
+                  No valid portrait loaded.
+                </p>
+              </div>
+            </div>
+
+            <div class="text-[11px] font-mono text-slate-400 break-all bg-canvas/90 border border-rim rounded-xl p-2.5">
+              <span class="text-slate-500">photo_url:</span>
+              <span id="photoUrlDisplay" class="text-slate-200 select-all">null</span>
+            </div>
+          </div>
+
+          <!-- Photo Diagnostics & Quick Photo Actions (7 cols on md) -->
+          <div class="md:col-span-7 bg-panel border border-rim rounded-2xl p-4 flex flex-col justify-between gap-4 shadow-lg">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <h3 class="text-sm font-semibold text-white">Photo Diagnostics Card</h3>
+                <span id="photoCollisionBadge" class="font-mono text-[11px] px-2 py-0.5 rounded-full border"></span>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs font-mono">
+                <div class="bg-surface border border-rim rounded-xl p-2.5">
+                  <div class="text-[10px] uppercase text-slate-400">Natural Size</div>
+                  <div id="diagDimensions" class="text-slate-100 font-semibold mt-0.5">—</div>
+                </div>
+                <div class="bg-surface border border-rim rounded-xl p-2.5">
+                  <div class="text-[10px] uppercase text-slate-400">Aspect Ratio</div>
+                  <div id="diagAspect" class="text-slate-100 font-semibold mt-0.5">—</div>
+                </div>
+                <div class="bg-surface border border-rim rounded-xl p-2.5">
+                  <div class="text-[10px] uppercase text-slate-400">Shared URLs</div>
+                  <div id="diagSharedCount" class="text-slate-100 font-semibold mt-0.5">0</div>
+                </div>
+              </div>
+
+              <div id="diagCollisionList" class="hidden bg-rose-950/30 border border-rose-500/30 rounded-xl p-2.5 text-xs">
+                <div class="font-medium text-rose-300 mb-1">Shared photo_url detected across profiles:</div>
+                <ul id="diagCollisionProfiles" class="font-mono text-[11px] text-rose-200/90 space-y-0.5"></ul>
+              </div>
+
+              <div id="diagMetaSummary" class="bg-surface/70 border border-rim rounded-xl p-2.5 text-xs text-slate-300 space-y-1">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <!-- Quick Photo Verdict Buttons -->
+            <div class="pt-3 border-t border-rim space-y-2">
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                Quick Photo Triage Verdict
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  data-photo-verdict="WRONG_PERSON"
+                  class="photo-verdict-btn px-3 py-2 rounded-xl text-xs font-medium bg-rose-500/10 hover:bg-rose-500/20 text-rose-200 border border-rose-500/35 transition text-left"
+                >
+                  🎭 Wrong Person / Misattributed
+                </button>
+                <button
+                  type="button"
+                  data-photo-verdict="BROKEN_OR_MISSING"
+                  class="photo-verdict-btn px-3 py-2 rounded-xl text-xs font-medium bg-rose-500/10 hover:bg-rose-500/20 text-rose-200 border border-rose-500/35 transition text-left"
+                >
+                  🔌 Broken / Missing Image
+                </button>
+                <button
+                  type="button"
+                  data-photo-verdict="LOW_RES_OR_CROP"
+                  class="photo-verdict-btn px-3 py-2 rounded-xl text-xs font-medium bg-amber-500/10 hover:bg-amber-500/20 text-amber-200 border border-amber-500/35 transition text-left"
+                >
+                  📐 Low-Res / Bad Crop
+                </button>
+                <button
+                  type="button"
+                  data-photo-verdict="LOOKS_GOOD"
+                  class="photo-verdict-btn px-3 py-2 rounded-xl text-xs font-medium bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-200 border border-emerald-500/35 transition text-left"
+                >
+                  ✅ Photo Looks Good
+                </button>
+              </div>
+              <div class="flex items-center justify-between text-[11px] text-slate-400 font-mono pt-1">
+                <span>Saved verdict: <strong id="currentPhotoVerdict" class="text-slate-200">NONE</strong></span>
+                <button id="clearPhotoVerdictBtn" type="button" class="text-slate-400 hover:text-slate-200 underline">
+                  Clear verdict
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio & Attributes Inspector -->
+        <div class="bg-panel border border-rim rounded-2xl p-4 sm:p-5 space-y-4 shadow-lg">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <h3 class="text-sm font-semibold text-white">Profile Bio &amp; Attributes Inspector</h3>
+            <button
+              id="toggleRawJsonBtn"
+              type="button"
+              class="px-2.5 py-1 rounded-lg text-xs font-mono bg-surface hover:bg-elevated text-sky-300 border border-rim transition"
+            >
+              Show Raw JSON
+            </button>
+          </div>
+
+          <div id="bioFieldsGrid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 text-xs">
+            <!-- Populated dynamically -->
+          </div>
+
+          <div id="rawJsonPanel" class="hidden">
+            <pre id="rawJsonCode" class="bg-canvas border border-rim rounded-xl p-3.5 text-[11px] font-mono text-sky-100 overflow-x-auto max-h-80"></pre>
+          </div>
+        </div>
+
+        <!-- Appearances & Crossover Links Inspector -->
+        <div class="bg-panel border border-rim rounded-2xl p-4 sm:p-5 space-y-3 shadow-lg">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-semibold text-white">Appearances &amp; Crossover Links</h3>
+            <span id="appearancesCountBadge" class="font-mono text-xs text-slate-400">0 appearances</span>
+          </div>
+          <div id="appearancesList" class="space-y-2.5">
+            <!-- Populated dynamically -->
+          </div>
+          <div id="crossoverLinksSection" class="hidden pt-3 border-t border-rim space-y-2">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-purple-300">
+              Crossover Links
+            </div>
+            <div id="crossoverLinksList" class="flex flex-wrap gap-2 text-xs font-mono"></div>
+          </div>
+        </div>
+
+        <!-- Triage Notes Box -->
+        <div class="bg-panel border border-rim rounded-2xl p-4 sm:p-5 space-y-2.5 shadow-lg">
+          <div class="flex items-center justify-between">
+            <label for="triageNoteInput" class="text-xs font-semibold uppercase tracking-wider text-slate-400">
+              Triage Notes (Persisted Automatically)
+            </label>
+            <span id="noteSavedIndicator" class="text-[11px] font-mono text-emerald-400 opacity-0 transition-opacity">
+              Saved to localStorage
+            </span>
+          </div>
+          <textarea
+            id="triageNoteInput"
+            rows="2"
+            placeholder="Add fix instructions, alias mapping note, scraper column bug, or photo replacement note..."
+            class="w-full bg-canvas border border-rim focus:border-sky-400 rounded-xl p-3 text-xs text-slate-100 placeholder-slate-500 outline-none transition"
+          ></textarea>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Keyboard Shortcut Legend -->
+  <footer class="border-t border-rim bg-panel/80 px-4 py-2.5 text-[11px] text-slate-400">
+    <div class="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-2 font-mono">
+      <div class="flex items-center gap-3 flex-wrap">
+        <span><kbd class="px-1.5 py-0.5 rounded bg-canvas border border-rim text-slate-200">J</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-canvas border border-rim text-slate-200">→</kbd> Next</span>
+        <span><kbd class="px-1.5 py-0.5 rounded bg-canvas border border-rim text-slate-200">K</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-canvas border border-rim text-slate-200">←</kbd> Prev</span>
+        <span><kbd class="px-1.5 py-0.5 rounded bg-canvas border border-rim text-slate-200">A</kbd> Approve</span>
+        <span><kbd class="px-1.5 py-0.5 rounded bg-canvas border border-rim text-slate-200">F</kbd> Flag for Fix</span>
+      </div>
+      <span>Local-first QA · Zero external image fetches required</span>
+    </div>
+  </footer>
+
+  <!-- Load cast.json Modal -->
+  <div id="loadModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-panel border border-rim rounded-2xl max-w-2xl w-full p-5 space-y-4 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-rim pb-3">
+        <div>
+          <h2 class="text-base font-semibold text-white">Load Gold cast.json Dataset</h2>
+          <p class="text-xs text-slate-400">Upload your <code>site/data/universe/cast.json</code> file, paste JSON array/object, or reload the built-in sample.</p>
+        </div>
+        <button id="closeLoadModalBtn" type="button" class="text-slate-400 hover:text-white px-2 py-1 rounded-lg hover:bg-elevated">✕</button>
+      </div>
+
+      <div class="space-y-3">
+        <div>
+          <label class="block text-xs font-medium text-slate-300 mb-1.5">Upload JSON File</label>
+          <input
+            id="jsonFileInput"
+            type="file"
+            accept=".json,application/json"
+            class="block w-full text-xs text-slate-300 file:mr-3 file:py-2 file:px-3 file:rounded-xl file:border file:border-rim file:text-xs file:font-medium file:bg-elevated file:text-sky-300 hover:file:bg-slate-700 cursor-pointer bg-canvas border border-rim rounded-xl p-1.5"
+          />
+        </div>
+
+        <div>
+          <label for="jsonPasteTextarea" class="block text-xs font-medium text-slate-300 mb-1.5">
+            Or Paste JSON (array of profiles or object with <code>cast</code> / <code>profiles</code> / <code>records</code>)
+          </label>
+          <textarea
+            id="jsonPasteTextarea"
+            rows="7"
+            placeholder='[{"person_id": "cameron-hamilton", "full_name": "Cameron Hamilton", ...}]'
+            class="w-full bg-canvas border border-rim focus:border-sky-400 rounded-xl p-3 text-xs font-mono text-slate-100 placeholder-slate-600 outline-none"
+          ></textarea>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-rim">
+        <button
+          id="loadSampleBtn"
+          type="button"
+          class="px-3 py-2 rounded-xl text-xs font-medium bg-surface hover:bg-elevated text-slate-300 border border-rim transition"
+        >
+          Restore Sample Dataset
+        </button>
+        <div class="flex items-center gap-2">
+          <button
+            id="cancelLoadModalBtn"
+            type="button"
+            class="px-3.5 py-2 rounded-xl text-xs font-medium bg-surface hover:bg-elevated text-slate-300 border border-rim transition"
+          >
+            Cancel
+          </button>
+          <button
+            id="applyPastedJsonBtn"
+            type="button"
+            class="px-4 py-2 rounded-xl text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 transition"
+          >
+            Load Pasted JSON
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * Reality Dating Universe — Gold Profile & Photo QA Workbench
+     * Self-contained client-side QA & triage tool with automated rule checks,
+     * live image dimension/collision diagnostics, localStorage persistence,
+     * and JSON/CSV export.
+     */
+
+    const STORAGE_KEY = "ru_gold_qa_triage_v1";
+
+    // Realistic sample profiles spanning franchises and intentionally seeded QA anomalies
+    const SAMPLE_CAST = [
+      {
+        person_id: "lauren-chamblin",
+        full_name: "Lauren Chamblin & Cameron Hamilton",
+        short_name: "Lauren",
+        origin_franchise: "LOVE_IS_BLIND",
+        latest_age: 29,
+        hometown: "Atlanta, GA",
+        occupation: "Content Creator",
+        height_raw: null,
+        weight_raw: null,
+        photo_url: "assets/universe/lauren-chamblin.jpg",
+        photo_meta: { width: 640, height: 800 },
+        metrics: { appearance_count: 1, franchise_count: 1, is_crossover: false },
+        appearances: [
+          {
+            franchise: "LOVE_IS_BLIND",
+            edition: "US",
+            season: 1,
+            role_or_wave: "Pod Cast",
+            outcome_status: "Married",
+            source_name: "wikipedia_love_is_blind_us_participants"
+          }
+        ],
+        crossover_links: []
+      },
+      {
+        person_id: "harry-jowsey",
+        full_name: "Harry Jowsey",
+        short_name: "Harry",
+        origin_franchise: "TOO_HOT_TO_HANDLE",
+        latest_age: 26,
+        hometown: null,
+        occupation: null,
+        height_raw: null,
+        weight_raw: null,
+        photo_url: "assets/universe/shared-collision-portrait.jpg",
+        photo_meta: { width: 120, height: 120 },
+        metrics: { appearance_count: 2, franchise_count: 2, is_crossover: true },
+        appearances: [
+          {
+            franchise: "TOO_HOT_TO_HANDLE",
+            edition: "US",
+            season: 1,
+            role_or_wave: "Original",
+            outcome_status: "Runner-up",
+            source_name: "wikipedia_thth_cast"
+          },
+          {
+            franchise: "PERFECT_MATCH",
+            edition: "US",
+            season: 1,
+            role_or_wave: "Origin: Too Hot to Handle S1",
+            outcome_status: "Matched (Split)",
+            source_name: "wikipedia_perfect_match"
+          }
+        ],
+        crossover_links: [
+          { from_franchise: "TOO_HOT_TO_HANDLE", from_season: 1, to_franchise: "PERFECT_MATCH", to_season: 1 }
+        ]
+      },
+      {
+        person_id: "francesca-farago",
+        full_name: "Francesca Farago",
+        short_name: "Francesca",
+        origin_franchise: "TOO_HOT_TO_HANDLE",
+        latest_age: 204,
+        hometown: "Vancouver, Canada",
+        occupation: "Model & Entrepreneur",
+        height_raw: null,
+        weight_raw: null,
+        photo_url: "assets/universe/shared-collision-portrait.jpg",
+        photo_meta: { width: 120, height: 120 },
+        metrics: { appearance_count: 2, franchise_count: 2, is_crossover: true },
+        appearances: [
+          {
+            franchise: "TOO_HOT_TO_HANDLE",
+            edition: "US",
+            season: 1,
+            role_or_wave: "Original",
+            outcome_status: "Runner-up",
+            source_name: "wikipedia_thth_cast"
+          },
+          {
+            franchise: "PERFECT_MATCH",
+            edition: "US",
+            season: 1,
+            role_or_wave: "Origin: Too Hot to Handle S1",
+            outcome_status: "Eliminated",
+            source_name: "wikipedia_perfect_match"
+          }
+        ],
+        crossover_links: [
+          { from_franchise: "TOO_HOT_TO_HANDLE", from_season: 1, to_franchise: "PERFECT_MATCH", to_season: 1 }
+        ]
+      },
+      {
+        person_id: "leah-kateb",
+        full_name: "Leah Kateb",
+        short_name: "Leah",
+        origin_franchise: "LOVE_ISLAND_US",
+        latest_age: 24,
+        hometown: "Los Angeles, CA",
+        occupation: "Student",
+        height_raw: null,
+        weight_raw: null,
+        photo_url: "assets/islanders/leah-kateb.webp",
+        photo_meta: { width: 900, height: 1125 },
+        metrics: { appearance_count: 1, franchise_count: 1, is_crossover: false },
+        appearances: [
+          {
+            franchise: "Love Island (US)",
+            edition: "US",
+            season: 6,
+            role_or_wave: "Original",
+            outcome_status: "Runner-up",
+            source_name: "love_island_sqlite"
+          }
+        ],
+        crossover_links: []
+      },
+      {
+        person_id: "kady-mcdermott",
+        full_name: "Kady",
+        short_name: "TotallyDifferentAlias",
+        origin_franchise: "LOVE_ISLAND_UK",
+        latest_age: null,
+        hometown: "Dumped on Day 19 after recoupling ceremony",
+        occupation: "27 years old · Stevenage",
+        height_raw: null,
+        weight_raw: null,
+        photo_url: null,
+        photo_meta: null,
+        metrics: { appearance_count: 1, franchise_count: 1, is_crossover: true },
+        appearances: [
+          {
+            franchise: "LOVE_ISLAND_UK",
+            edition: "UK",
+            season: 2,
+            role_or_wave: null,
+            outcome_status: null,
+            source_name: "love_island_sqlite"
+          }
+        ],
+        crossover_links: []
+      },
+      {
+        person_id: "kaci-campbell",
+        full_name: "Kaci Campbell",
+        short_name: "Kaci",
+        origin_franchise: "TEMPTATION_ISLAND",
+        latest_age: null,
+        hometown: "San Diego, CA",
+        occupation: "Fitness Trainer",
+        height_raw: null,
+        weight_raw: null,
+        photo_url: "https://invalid.local.example/missing-portrait-404.jpg",
+        photo_meta: { width: 1400, height: 350 },
+        metrics: { appearance_count: 1, franchise_count: 1, is_crossover: false },
+        appearances: [
+          {
+            franchise: "TEMPTATION_ISLAND",
+            edition: "US",
+            season: 1,
+            role_or_wave: "Couple",
+            outcome_status: "Single",
+            source_name: "wikipedia_temptation_island"
+          }
+        ],
+        crossover_links: []
+      },
+      {
+        person_id: "mildred-akuchie",
+        full_name: "Mildred Akuchie",
+        short_name: "Mildred",
+        origin_franchise: "THE_ULTIMATUM",
+        latest_age: 28,
+        hometown: "Chicago, IL",
+        occupation: "Marketing Manager",
+        height_raw: null,
+        weight_raw: null,
+        photo_url: "assets/universe/mildred-akuchie.jpg",
+        photo_meta: { width: 720, height: 900 },
+        metrics: { appearance_count: 1, franchise_count: 1, is_crossover: false },
+        appearances: [
+          {
+            franchise: "THE_ULTIMATUM",
+            edition: "US",
+            season: 1,
+            role_or_wave: "Original Couple (partner: Dan)",
+            outcome_status: "Split",
+            source_name: "wikipedia_ultimatum"
+          }
+        ],
+        crossover_links: []
+      },
+      {
+        person_id: "oli-uk-lib",
+        full_name: "Oli Luckett",
+        short_name: "Oli",
+        origin_franchise: "LOVE_IS_BLIND:_UK",
+        latest_age: 32,
+        hometown: "London, UK",
+        occupation: "Account Director",
+        height_raw: null,
+        weight_raw: null,
+        photo_url: "assets/universe/oli-luckett.jpg",
+        photo_meta: { width: 600, height: 750 },
+        metrics: { appearance_count: 1, franchise_count: 1, is_crossover: false },
+        appearances: [
+          {
+            franchise: "LOVE_IS_BLIND:_UK",
+            edition: "UK",
+            season: 1,
+            role_or_wave: "Pod Cast",
+            outcome_status: "Single at Finale",
+            source_name: "wikipedia_lib_uk"
+          }
+        ],
+        crossover_links: []
+      }
+    ];
+
+    // Application state
+    const state = {
+      datasetName: "Sample Gold Dataset",
+      profiles: [],
+      auditedProfiles: [],
+      photoUrlMap: new Map(), // photo_url -> array of { person_id, full_name }
+      runtimeImageStats: new Map(), // person_id -> { status, width, height, aspectRatio, errorMsg }
+      triageMap: {}, // person_id -> { status: 'pending'|'flagged_for_fix'|'approved', note: '', photoVerdict: null, updatedAt: '' }
+      filters: {
+        search: "",
+        onlyFlagged: true,
+        severity: "ALL",
+        triage: "ALL",
+        franchise: "ALL",
+        flagType: "ALL",
+      },
+      selectedPersonId: null,
+      showRawJson: false,
+    };
+
+    // DOM references
+    const els = {
+      datasetSourceBadge: document.getElementById("datasetSourceBadge"),
+      statTotal: document.getElementById("statTotal"),
+      statFlagged: document.getElementById("statFlagged"),
+      statForFix: document.getElementById("statForFix"),
+      statApproved: document.getElementById("statApproved"),
+      statTotalSm: document.getElementById("statTotalSm"),
+      statFlaggedSm: document.getElementById("statFlaggedSm"),
+      statForFixSm: document.getElementById("statForFixSm"),
+      statApprovedSm: document.getElementById("statApprovedSm"),
+      statusBanner: document.getElementById("statusBanner"),
+      statusBannerInner: document.getElementById("statusBannerInner"),
+      statusBannerText: document.getElementById("statusBannerText"),
+      dismissBannerBtn: document.getElementById("dismissBannerBtn"),
+      searchInput: document.getElementById("searchInput"),
+      modeFlaggedBtn: document.getElementById("modeFlaggedBtn"),
+      modeAllBtn: document.getElementById("modeAllBtn"),
+      severityFilter: document.getElementById("severityFilter"),
+      triageFilter: document.getElementById("triageFilter"),
+      franchiseFilter: document.getElementById("franchiseFilter"),
+      flagTypeFilter: document.getElementById("flagTypeFilter"),
+      clearFiltersBtn: document.getElementById("clearFiltersBtn"),
+      queueCountLabel: document.getElementById("queueCountLabel"),
+      queueList: document.getElementById("queueList"),
+      prevProfileBtn: document.getElementById("prevProfileBtn"),
+      nextProfileBtn: document.getElementById("nextProfileBtn"),
+      positionIndicator: document.getElementById("positionIndicator"),
+      approveBtn: document.getElementById("approveBtn"),
+      flagFixBtn: document.getElementById("flagFixBtn"),
+      emptyStageState: document.getElementById("emptyStageState"),
+      activeStage: document.getElementById("activeStage"),
+      heroName: document.getElementById("heroName"),
+      heroShortName: document.getElementById("heroShortName"),
+      heroTriageBadge: document.getElementById("heroTriageBadge"),
+      heroPersonId: document.getElementById("heroPersonId"),
+      heroOrigin: document.getElementById("heroOrigin"),
+      heroCrossoverBadge: document.getElementById("heroCrossoverBadge"),
+      metricApps: document.getElementById("metricApps"),
+      metricShows: document.getElementById("metricShows"),
+      metricFlags: document.getElementById("metricFlags"),
+      anomalyChipsContainer: document.getElementById("anomalyChipsContainer"),
+      photoLoadStatusBadge: document.getElementById("photoLoadStatusBadge"),
+      portraitImg: document.getElementById("portraitImg"),
+      portraitFallback: document.getElementById("portraitFallback"),
+      portraitInitials: document.getElementById("portraitInitials"),
+      portraitFallbackReason: document.getElementById("portraitFallbackReason"),
+      photoUrlDisplay: document.getElementById("photoUrlDisplay"),
+      photoCollisionBadge: document.getElementById("photoCollisionBadge"),
+      diagDimensions: document.getElementById("diagDimensions"),
+      diagAspect: document.getElementById("diagAspect"),
+      diagSharedCount: document.getElementById("diagSharedCount"),
+      diagCollisionList: document.getElementById("diagCollisionList"),
+      diagCollisionProfiles: document.getElementById("diagCollisionProfiles"),
+      diagMetaSummary: document.getElementById("diagMetaSummary"),
+      currentPhotoVerdict: document.getElementById("currentPhotoVerdict"),
+      clearPhotoVerdictBtn: document.getElementById("clearPhotoVerdictBtn"),
+      toggleRawJsonBtn: document.getElementById("toggleRawJsonBtn"),
+      bioFieldsGrid: document.getElementById("bioFieldsGrid"),
+      rawJsonPanel: document.getElementById("rawJsonPanel"),
+      rawJsonCode: document.getElementById("rawJsonCode"),
+      appearancesCountBadge: document.getElementById("appearancesCountBadge"),
+      appearancesList: document.getElementById("appearancesList"),
+      crossoverLinksSection: document.getElementById("crossoverLinksSection"),
+      crossoverLinksList: document.getElementById("crossoverLinksList"),
+      triageNoteInput: document.getElementById("triageNoteInput"),
+      noteSavedIndicator: document.getElementById("noteSavedIndicator"),
+      openLoadModalBtn: document.getElementById("openLoadModalBtn"),
+      closeLoadModalBtn: document.getElementById("closeLoadModalBtn"),
+      cancelLoadModalBtn: document.getElementById("cancelLoadModalBtn"),
+      loadModal: document.getElementById("loadModal"),
+      jsonFileInput: document.getElementById("jsonFileInput"),
+      jsonPasteTextarea: document.getElementById("jsonPasteTextarea"),
+      applyPastedJsonBtn: document.getElementById("applyPastedJsonBtn"),
+      loadSampleBtn: document.getElementById("loadSampleBtn"),
+      exportJsonBtn: document.getElementById("exportJsonBtn"),
+      exportCsvBtn: document.getElementById("exportCsvBtn"),
+      resetTriageBtn: document.getElementById("resetTriageBtn"),
+    };
+
+    function showBanner(message, tone = "info") {
+      els.statusBanner.classList.remove("hidden");
+      els.statusBannerText.textContent = message;
+      const tones = {
+        info: "bg-sky-500/10 border-sky-500/30 text-sky-200",
+        success: "bg-emerald-500/10 border-emerald-500/30 text-emerald-200",
+        warn: "bg-amber-500/10 border-amber-500/30 text-amber-200",
+        error: "bg-rose-500/10 border-rose-500/30 text-rose-200",
+      };
+      els.statusBannerInner.className = `rounded-xl px-4 py-2.5 text-xs flex items-center justify-between gap-3 border ${tones[tone] || tones.info}`;
+    }
+
+    function loadTriageStorage() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === "object") {
+            state.triageMap = parsed;
+          }
+        }
+      } catch (err) {
+        console.warn("Failed to read triage map from localStorage:", err);
+      }
+    }
+
+    function saveTriageStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.triageMap));
+      } catch (err) {
+        console.warn("Failed to save triage map to localStorage:", err);
+      }
+    }
+
+    function getTriageEntry(personId) {
+      return state.triageMap[personId] || {
+        status: "pending",
+        note: "",
+        photoVerdict: null,
+        updatedAt: null,
+      };
+    }
+
+    function setTriageStatus(personId, status) {
+      if (!personId) return;
+      const current = getTriageEntry(personId);
+      state.triageMap[personId] = {
+        ...current,
+        status,
+        updatedAt: new Date().toISOString(),
+      };
+      saveTriageStorage();
+      updateHeaderStats();
+      renderQueue();
+      renderHeroTriageBadge();
+    }
+
+    function setPhotoVerdict(personId, verdict) {
+      if (!personId) return;
+      const current = getTriageEntry(personId);
+      const nextStatus = verdict && verdict !== "LOOKS_GOOD" ? "flagged_for_fix" : current.status;
+      state.triageMap[personId] = {
+        ...current,
+        photoVerdict: verdict,
+        status: nextStatus,
+        updatedAt: new Date().toISOString(),
+      };
+      saveTriageStorage();
+      updateHeaderStats();
+      renderQueue();
+      renderHeroTriageBadge();
+      renderPhotoVerdictState();
+    }
+
+    function setTriageNote(personId, noteText) {
+      if (!personId) return;
+      const current = getTriageEntry(personId);
+      state.triageMap[personId] = {
+        ...current,
+        note: noteText,
+        updatedAt: new Date().toISOString(),
+      };
+      saveTriageStorage();
+      els.noteSavedIndicator.style.opacity = "1";
+      clearTimeout(setTriageNote._timer);
+      setTriageNote._timer = setTimeout(() => {
+        els.noteSavedIndicator.style.opacity = "0";
+      }, 1200);
+    }
+
+    /**
+     * Build photo_url -> list of profiles map to detect shared/duplicate portraits.
+     */
+    function buildPhotoCollisionIndex(profiles) {
+      const map = new Map();
+      for (const p of profiles) {
+        const url = typeof p.photo_url === "string" ? p.photo_url.trim() : "";
+        if (!url) continue;
+        if (!map.has(url)) map.set(url, []);
+        map.get(url).push({
+          person_id: p.person_id || "(missing-id)",
+          full_name: p.full_name || "(unnamed)",
+        });
+      }
+      return map;
+    }
+
+    /**
+     * Automated Anomaly & Photo Flagging Engine
+     * Evaluates a Gold profile and returns an array of flag objects:
+     * { code, label, severity: 'high'|'medium'|'low', detail, category: 'photo'|'identity'|'bio'|'appearance'|'graph' }
+     */
+    function runAnomalyEngine(person, photoUrlMap, runtimeImgStat) {
+      const flags = [];
+      const addFlag = (code, label, severity, detail, category = "bio") => {
+        flags.push({ code, label, severity, detail, category });
+      };
+
+      const pid = typeof person.person_id === "string" ? person.person_id.trim() : "";
+      const fullName = typeof person.full_name === "string" ? person.full_name.trim() : "";
+      const shortName = typeof person.short_name === "string" ? person.short_name.trim() : "";
+      const origin = typeof person.origin_franchise === "string" ? person.origin_franchise.trim() : "";
+      const appearances = Array.isArray(person.appearances) ? person.appearances : [];
+      const crossoverLinks = Array.isArray(person.crossover_links) ? person.crossover_links : [];
+      const metrics = person.metrics && typeof person.metrics === "object" ? person.metrics : {};
+
+      // 1. Photo checks: missing, broken, bad dimensions/aspect, or shared collision
+      const photoUrl = typeof person.photo_url === "string" ? person.photo_url.trim() : "";
+      const meta = person.photo_meta && typeof person.photo_meta === "object" ? person.photo_meta : null;
+      const w = runtimeImgStat?.width || (meta && Number(meta.width)) || null;
+      const h = runtimeImgStat?.height || (meta && Number(meta.height)) || null;
+
+      if (!photoUrl) {
+        addFlag("MISSING_PHOTO", "Missing photo_url", "high", "No portrait photo_url present on profile.", "photo");
+      } else {
+        if (runtimeImgStat?.status === "error") {
+          addFlag(
+            "BROKEN_PHOTO",
+            "Broken / Unreachable Photo",
+            "high",
+            `Image failed to load (${runtimeImgStat.errorMsg || "load error"}) for ${photoUrl}.`,
+            "photo"
+          );
+        } else if (!runtimeImgStat && !meta) {
+          addFlag(
+            "UNVERIFIED_PHOTO_META",
+            "Missing Photo Dimensions",
+            "low",
+            "No photo_meta dimensions available and image not yet verified in browser.",
+            "photo"
+          );
+        }
+
+        if (w && h) {
+          if (w < 200 || h < 200) {
+            addFlag(
+              "LOW_RES_PHOTO",
+              "Tiny / Low-Res Portrait",
+              "medium",
+              `Portrait resolution is ${w}x${h}px (< 200px on an axis).`,
+              "photo"
+            );
+          }
+          const ratio = w / h;
+          if (ratio < 0.45 || ratio > 2.2) {
+            addFlag(
+              "WEIRD_ASPECT_RATIO",
+              "Unusual Aspect Ratio",
+              "medium",
+              `Aspect ratio is ${ratio.toFixed(2)} (${w}x${h}px) — possible banner/crop mismatch.`,
+              "photo"
+            );
+          }
+        }
+
+        const sharedWith = (photoUrlMap.get(photoUrl) || []).filter((item) => item.person_id !== pid);
+        if (sharedWith.length > 0) {
+          const names = sharedWith.map((s) => `${s.full_name} [${s.person_id}]`).join(", ");
+          addFlag(
+            "SHARED_PHOTO_URL",
+            "Shared photo_url Collision",
+            "high",
+            `Same photo_url used by ${sharedWith.length} other profile(s): ${names}.`,
+            "photo"
+          );
+        }
+      }
+
+      // 2. Name & ID anomalies
+      if (!pid || !fullName) {
+        addFlag("MISSING_IDENTITY", "Missing person_id or full_name", "high", "Core identifier or display name is empty.", "identity");
+      } else {
+        const expectedSlug = fullName.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+        if (expectedSlug && pid !== expectedSlug && !pid.includes(expectedSlug.split("-")[0])) {
+          addFlag(
+            "ID_NAME_MISMATCH",
+            "person_id / Name Mismatch",
+            "low",
+            `person_id "${pid}" differs notably from slugified full_name "${expectedSlug}".`,
+            "identity"
+          );
+        }
+      }
+
+      if (fullName) {
+        if (/[&/]|\band\b|\(|\)/i.test(fullName)) {
+          addFlag(
+            "UNSPLIT_COUPLE_OR_NOTE",
+            "Unsplit Pair or Note in Name",
+            "high",
+            `full_name "${fullName}" contains '&', 'and', '/', or parentheses — check for unsplit couple or parenthetical note.`,
+            "identity"
+          );
+        } else if (!/\s+/.test(fullName)) {
+          addFlag(
+            "SINGLE_WORD_NAME",
+            "Single-Word full_name",
+            "low",
+            `full_name "${fullName}" has only one token — verify mononym vs. truncated name.`,
+            "identity"
+          );
+        }
+      }
+
+      if (fullName && shortName) {
+        const fnLower = fullName.toLowerCase();
+        const snLower = shortName.toLowerCase();
+        if (!fnLower.includes(snLower) && !snLower.includes(fnLower.split(" ")[0])) {
+          addFlag(
+            "SHORT_NAME_MISMATCH",
+            "short_name Mismatch",
+            "medium",
+            `short_name "${shortName}" does not appear in full_name "${fullName}".`,
+            "identity"
+          );
+        }
+      }
+
+      // 3. Age & Bio anomalies
+      const age = person.latest_age;
+      if (age === null || age === undefined || age === "") {
+        addFlag("MISSING_AGE", "Missing latest_age", "medium", "latest_age is null/missing.", "bio");
+      } else if (typeof age !== "number" || Number.isNaN(age) || age < 18 || age > 55) {
+        addFlag(
+          "OUT_OF_RANGE_AGE",
+          "Out-of-Range latest_age",
+          "high",
+          `latest_age (${String(age)}) falls outside expected 18–55 reality cast range.`,
+          "bio"
+        );
+      }
+
+      const hometown = typeof person.hometown === "string" ? person.hometown.trim() : "";
+      const occupation = typeof person.occupation === "string" ? person.occupation.trim() : "";
+
+      if (hometown && (hometown.length > 55 || /\b(dumped|eliminated|married|episode|day \d+|recoupling)\b/i.test(hometown))) {
+        addFlag(
+          "SUSPICIOUS_HOMETOWN",
+          "Suspicious Hometown Value",
+          "medium",
+          `hometown "${hometown}" looks like a sentence or outcome/episode note.`,
+          "bio"
+        );
+      }
+
+      if (occupation && (occupation.length > 65 || /\b\d{2}\s*(years old|yo)\b/i.test(occupation) || /\b(dumped|eliminated|finale)\b/i.test(occupation))) {
+        addFlag(
+          "SUSPICIOUS_OCCUPATION",
+          "Suspicious Occupation Value",
+          "medium",
+          `occupation "${occupation}" may contain age, location, or outcome text.`,
+          "bio"
+        );
+      }
+
+      // 4. Appearance & Franchise anomalies
+      if (appearances.length === 0) {
+        addFlag("NO_APPEARANCES", "Zero Appearances", "high", "Profile has no entries in appearances array.", "appearance");
+      }
+
+      const normFranchise = (val) =>
+        String(val || "")
+          .toUpperCase()
+          .replace(/[^A-Z0-9]+/g, "_")
+          .replace(/^_|_$/g, "");
+
+      const seenSeasons = new Set();
+      appearances.forEach((app, idx) => {
+        const fr = typeof app.franchise === "string" ? app.franchise.trim() : "";
+        const sea = app.season;
+        const role = typeof app.role_or_wave === "string" ? app.role_or_wave.trim() : "";
+        const outcome = typeof app.outcome_status === "string" ? app.outcome_status.trim() : "";
+
+        if (!outcome) {
+          addFlag(
+            "MISSING_OUTCOME_STATUS",
+            "Missing outcome_status",
+            "medium",
+            `Appearance #${idx + 1} (${fr || "unknown"} S${sea ?? "?"}) is missing outcome_status.`,
+            "appearance"
+          );
+        }
+        if (!role) {
+          addFlag(
+            "MISSING_ROLE_OR_WAVE",
+            "Missing role_or_wave",
+            "low",
+            `Appearance #${idx + 1} (${fr || "unknown"} S${sea ?? "?"}) is missing role_or_wave.`,
+            "appearance"
+          );
+        }
+        if (typeof sea !== "number" || sea < 1 || sea > 25) {
+          addFlag(
+            "SUSPICIOUS_SEASON",
+            "Unusual Season Number",
+            "medium",
+            `Appearance #${idx + 1} has season=${String(sea)}.`,
+            "appearance"
+          );
+        }
+
+        const key = `${normFranchise(fr)}::${sea}`;
+        if (seenSeasons.has(key)) {
+          addFlag(
+            "DUPLICATE_SEASON_APP",
+            "Duplicate Franchise + Season",
+            "medium",
+            `Multiple appearances found for ${fr} Season ${sea}.`,
+            "appearance"
+          );
+        }
+        seenSeasons.add(key);
+
+        // Detect inconsistent label styling (e.g., "Love Island (US)" vs "LOVE_ISLAND_US", or "LOVE_IS_BLIND:_UK")
+        if (fr && (/\(|\)|:/.test(fr) || /[a-z]/.test(fr))) {
+          addFlag(
+            "FRANCHISE_LABEL_VARIANT",
+            "Franchise Label Variant",
+            "low",
+            `Franchise label "${fr}" uses mixed case or punctuation variant.`,
+            "appearance"
+          );
+        }
+      });
+
+      if (origin && appearances.length > 0) {
+        const firstFr = appearances[0].franchise || "";
+        if (normFranchise(origin) !== normFranchise(firstFr)) {
+          addFlag(
+            "ORIGIN_APPEARANCE_MISMATCH",
+            "origin_franchise vs First Appearance",
+            "medium",
+            `origin_franchise "${origin}" does not match first appearance "${firstFr}".`,
+            "appearance"
+          );
+        }
+      }
+
+      if (origin && (/\(|\)|:/.test(origin) || /[a-z]/.test(origin))) {
+        addFlag(
+          "ORIGIN_LABEL_VARIANT",
+          "Origin Label Variant",
+          "low",
+          `origin_franchise "${origin}" uses non-canonical casing or punctuation.`,
+          "appearance"
+        );
+      }
+
+      // 5. Graph & Crossover anomalies
+      const distinctFranchises = new Set(appearances.map((a) => normFranchise(a.franchise)).filter(Boolean));
+      const isCrossover = Boolean(metrics.is_crossover);
+      const appCountMetric = typeof metrics.appearance_count === "number" ? metrics.appearance_count : null;
+      const frCountMetric = typeof metrics.franchise_count === "number" ? metrics.franchise_count : null;
+
+      if (isCrossover && distinctFranchises.size < 2 && crossoverLinks.length === 0) {
+        addFlag(
+          "ORPHAN_CROSSOVER_FLAG",
+          "is_crossover True Without Links/Shows",
+          "medium",
+          "metrics.is_crossover is true, but profile has < 2 distinct franchises and 0 crossover_links.",
+          "graph"
+        );
+      }
+      if (!isCrossover && (distinctFranchises.size >= 2 || crossoverLinks.length > 0)) {
+        addFlag(
+          "MISSED_CROSSOVER_FLAG",
+          "Multi-Show/Link With is_crossover False",
+          "medium",
+          "Profile shows 2+ franchises or crossover_links, but metrics.is_crossover is false.",
+          "graph"
+        );
+      }
+      if (appCountMetric !== null && appCountMetric !== appearances.length) {
+        addFlag(
+          "APP_COUNT_MISMATCH",
+          "appearance_count Mismatch",
+          "low",
+          `metrics.appearance_count (${appCountMetric}) != appearances.length (${appearances.length}).`,
+          "graph"
+        );
+      }
+      if (frCountMetric !== null && frCountMetric !== distinctFranchises.size) {
+        addFlag(
+          "FRANCHISE_COUNT_MISMATCH",
+          "franchise_count Mismatch",
+          "low",
+          `metrics.franchise_count (${frCountMetric}) != distinct franchises (${distinctFranchises.size}).`,
+          "graph"
+        );
+      }
+
+      // Highest severity on profile
+      const rank = { high: 3, medium: 2, low: 1 };
+      let maxSeverity = null;
+      for (const f of flags) {
+        if (!maxSeverity || rank[f.severity] > rank[maxSeverity]) {
+          maxSeverity = f.severity;
+        }
+      }
+
+      return {
+        person,
+        flags,
+        maxSeverity,
+        distinctFranchises,
+      };
+    }
+
+    function recomputeAllAudits() {
+      state.photoUrlMap = buildPhotoCollisionIndex(state.profiles);
+      state.auditedProfiles = state.profiles.map((p) => {
+        const runtimeStat = state.runtimeImageStats.get(p.person_id) || null;
+        return runAnomalyEngine(p, state.photoUrlMap, runtimeStat);
+      });
+    }
+
+    function populateFilterDropdowns() {
+      const franchises = new Set();
+      const flagTypes = new Map(); // code -> label
+
+      for (const item of state.auditedProfiles) {
+        const p = item.person;
+        if (p.origin_franchise) franchises.add(p.origin_franchise);
+        for (const a of p.appearances || []) {
+          if (a.franchise) franchises.add(a.franchise);
+        }
+        for (const f of item.flags) {
+          flagTypes.set(f.code, f.label);
+        }
+      }
+
+      const prevFr = state.filters.franchise;
+      els.franchiseFilter.innerHTML = `<option value="ALL">All Franchises</option>`;
+      [...franchises].sort().forEach((fr) => {
+        const opt = document.createElement("option");
+        opt.value = fr;
+        opt.textContent = fr;
+        els.franchiseFilter.appendChild(opt);
+      });
+      els.franchiseFilter.value = [...franchises].includes(prevFr) ? prevFr : "ALL";
+      state.filters.franchise = els.franchiseFilter.value;
+
+      const prevFlag = state.filters.flagType;
+      els.flagTypeFilter.innerHTML = `<option value="ALL">All Flag Types</option>`;
+      [...flagTypes.entries()]
+        .sort((a, b) => a[1].localeCompare(b[1]))
+        .forEach(([code, label]) => {
+          const opt = document.createElement("option");
+          opt.value = code;
+          opt.textContent = label;
+          els.flagTypeFilter.appendChild(opt);
+        });
+      els.flagTypeFilter.value = flagTypes.has(prevFlag) ? prevFlag : "ALL";
+      state.filters.flagType = els.flagTypeFilter.value;
+    }
+
+    function getFilteredProfiles() {
+      const q = state.filters.search.trim().toLowerCase();
+      return state.auditedProfiles.filter((item) => {
+        const p = item.person;
+        const pid = String(p.person_id || "");
+        const triage = getTriageEntry(pid);
+
+        if (state.filters.onlyFlagged && item.flags.length === 0) return false;
+        if (state.filters.severity !== "ALL" && item.maxSeverity !== state.filters.severity) return false;
+        if (state.filters.triage !== "ALL" && triage.status !== state.filters.triage) return false;
+        if (state.filters.flagType !== "ALL" && !item.flags.some((f) => f.code === state.filters.flagType)) return false;
+
+        if (state.filters.franchise !== "ALL") {
+          const matchesOrigin = p.origin_franchise === state.filters.franchise;
+          const matchesApp = (p.appearances || []).some((a) => a.franchise === state.filters.franchise);
+          if (!matchesOrigin && !matchesApp) return false;
+        }
+
+        if (q) {
+          const haystack = [
+            pid,
+            p.full_name,
+            p.short_name,
+            p.origin_franchise,
+            p.hometown,
+            p.occupation,
+            ...(p.appearances || []).map((a) => `${a.franchise || ""} ${a.outcome_status || ""} ${a.role_or_wave || ""}`),
+          ]
+            .filter(Boolean)
+            .join(" ")
+            .toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+
+        return true;
+      });
+    }
+
+    function updateHeaderStats() {
+      const total = state.auditedProfiles.length;
+      let flagged = 0;
+      let forFix = 0;
+      let approved = 0;
+
+      for (const item of state.auditedProfiles) {
+        if (item.flags.length > 0) flagged += 1;
+        const t = getTriageEntry(item.person.person_id);
+        if (t.status === "flagged_for_fix") forFix += 1;
+        if (t.status === "approved") approved += 1;
+      }
+
+      els.statTotal.textContent = total;
+      els.statFlagged.textContent = flagged;
+      els.statForFix.textContent = forFix;
+      els.statApproved.textContent = approved;
+
+      els.statTotalSm.textContent = total;
+      els.statFlaggedSm.textContent = flagged;
+      els.statForFixSm.textContent = forFix;
+      els.statApprovedSm.textContent = approved;
+    }
+
+    function severityBadgeClasses(sev) {
+      if (sev === "high") return "bg-rose-500/15 text-rose-300 border-rose-500/40";
+      if (sev === "medium") return "bg-amber-500/15 text-amber-300 border-amber-500/40";
+      return "bg-sky-500/15 text-sky-300 border-sky-500/40";
+    }
+
+    function triageBadgeClasses(status) {
+      if (status === "approved") return "bg-emerald-500/15 text-emerald-300 border-emerald-500/40";
+      if (status === "flagged_for_fix") return "bg-amber-500/15 text-amber-300 border-amber-500/40";
+      return "bg-slate-700/40 text-slate-300 border-slate-600/60";
+    }
+
+    function formatTriageLabel(status) {
+      if (status === "approved") return "APPROVED";
+      if (status === "flagged_for_fix") return "FLAGGED FOR FIX";
+      return "PENDING";
+    }
+
+    function renderQueue() {
+      const filtered = getFilteredProfiles();
+      els.queueCountLabel.textContent = `Showing ${filtered.length} of ${state.auditedProfiles.length} profiles`;
+
+      // Ensure selectedPersonId points to a visible profile if possible
+      if (filtered.length > 0 && !filtered.some((x) => x.person.person_id === state.selectedPersonId)) {
+        state.selectedPersonId = filtered[0].person.person_id;
+      } else if (filtered.length === 0) {
+        state.selectedPersonId = null;
+      }
+
+      els.queueList.innerHTML = "";
+      if (filtered.length === 0) {
+        els.queueList.innerHTML = `
+          <div class="p-8 text-center text-xs text-slate-400">
+            No profiles match these filter criteria.
+          </div>
+        `;
+        renderActiveStage(null, filtered);
+        return;
+      }
+
+      filtered.forEach((item) => {
+        const p = item.person;
+        const pid = p.person_id;
+        const isSelected = pid === state.selectedPersonId;
+        const triage = getTriageEntry(pid);
+
+        const row = document.createElement("button");
+        row.type = "button";
+        row.className = `w-full text-left p-3.5 transition flex items-start justify-between gap-3 ${
+          isSelected
+            ? "bg-sky-500/12 border-l-4 border-l-sky-400"
+            : "hover:bg-surface/80 border-l-4 border-l-transparent"
+        }`;
+        row.addEventListener("click", () => {
+          state.selectedPersonId = pid;
+          renderQueue();
+        });
+
+        const chipsHtml = item.flags
+          .slice(0, 3)
+          .map(
+            (f) =>
+              `<span class="inline-block font-mono text-[10px] px-1.5 py-0.5 rounded border ${severityBadgeClasses(f.severity)}">${escapeHtml(f.label)}</span>`
+          )
+          .join(" ");
+
+        const extraFlagCount = item.flags.length > 3 ? `<span class="font-mono text-[10px] text-slate-400">+${item.flags.length - 3}</span>` : "";
+
+        row.innerHTML = `
+          <div class="min-w-0 space-y-1.5">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="font-semibold text-xs sm:text-sm text-white truncate">${escapeHtml(p.full_name || "(Unnamed)")}</span>
+              <span class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-elevated text-slate-300 border border-rim">${escapeHtml(p.origin_franchise || "NO_ORIGIN")}</span>
+            </div>
+            <div class="font-mono text-[11px] text-slate-400 truncate">${escapeHtml(pid || "no-id")}</div>
+            <div class="flex items-center gap-1 flex-wrap">
+              ${chipsHtml}
+              ${extraFlagCount}
+              ${item.flags.length === 0 ? `<span class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30">Clean</span>` : ""}
+            </div>
+          </div>
+          <div class="flex flex-col items-end gap-1 shrink-0">
+            <span class="font-mono text-[10px] px-2 py-0.5 rounded-full border ${triageBadgeClasses(triage.status)}">
+              ${formatTriageLabel(triage.status)}
+            </span>
+            ${triage.photoVerdict ? `<span class="font-mono text-[10px] text-sky-300">📷 ${escapeHtml(triage.photoVerdict)}</span>` : ""}
+            ${triage.note ? `<span class="font-mono text-[10px] text-amber-300">📝 Note</span>` : ""}
+          </div>
+        `;
+
+        els.queueList.appendChild(row);
+      });
+
+      const currentItem = filtered.find((x) => x.person.person_id === state.selectedPersonId) || null;
+      renderActiveStage(currentItem, filtered);
+    }
+
+    function renderHeroTriageBadge() {
+      const pid = state.selectedPersonId;
+      if (!pid) return;
+      const triage = getTriageEntry(pid);
+      els.heroTriageBadge.className = `text-xs font-mono px-2.5 py-0.5 rounded-full border ${triageBadgeClasses(triage.status)}`;
+      els.heroTriageBadge.textContent = formatTriageLabel(triage.status);
+    }
+
+    function renderPhotoVerdictState() {
+      const pid = state.selectedPersonId;
+      if (!pid) return;
+      const triage = getTriageEntry(pid);
+      els.currentPhotoVerdict.textContent = triage.photoVerdict || "NONE";
+    }
+
+    function getInitials(name) {
+      const parts = String(name || "")
+        .replace(/[^a-zA-Z0-9\s]/g, " ")
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean);
+      if (parts.length === 0) return "??";
+      if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+      return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+    }
+
+    function loadPortraitWithDiagnostics(person) {
+      const pid = person.person_id;
+      const url = typeof person.photo_url === "string" ? person.photo_url.trim() : "";
+      const meta = person.photo_meta && typeof person.photo_meta === "object" ? person.photo_meta : null;
+
+      els.photoUrlDisplay.textContent = url || "null";
+      els.portraitInitials.textContent = getInitials(person.full_name);
+
+      // Shared URL collision info
+      const sharedList = url ? (state.photoUrlMap.get(url) || []).filter((x) => x.person_id !== pid) : [];
+      els.diagSharedCount.textContent = sharedList.length;
+
+      if (sharedList.length > 0) {
+        els.photoCollisionBadge.className = "font-mono text-[11px] px-2 py-0.5 rounded-full border bg-rose-500/15 text-rose-300 border-rose-500/40";
+        els.photoCollisionBadge.textContent = `Shared by ${sharedList.length}`;
+        els.diagCollisionList.classList.remove("hidden");
+        els.diagCollisionProfiles.innerHTML = sharedList
+          .map((s) => `<li>• ${escapeHtml(s.full_name)} <span class="text-rose-400">(${escapeHtml(s.person_id)})</span></li>`)
+          .join("");
+      } else {
+        els.photoCollisionBadge.className = "font-mono text-[11px] px-2 py-0.5 rounded-full border bg-emerald-500/15 text-emerald-300 border-emerald-500/40";
+        els.photoCollisionBadge.textContent = url ? "Unique URL" : "No URL";
+        els.diagCollisionList.classList.add("hidden");
+        els.diagCollisionProfiles.innerHTML = "";
+      }
+
+      // Helper to update dimensions UI
+      const updateDimsUi = (w, h, sourceLabel) => {
+        if (w && h) {
+          els.diagDimensions.textContent = `${w} × ${h}px`;
+          const ratio = w / h;
+          const orient = ratio > 1.15 ? "Landscape" : ratio < 0.85 ? "Portrait" : "Square";
+          els.diagAspect.textContent = `${ratio.toFixed(2)}:1 (${orient})`;
+          els.diagMetaSummary.innerHTML = `
+            <div>Dimensions sourced from <span class="font-mono text-sky-300">${escapeHtml(sourceLabel)}</span>.</div>
+            ${w < 200 || h < 200 ? `<div class="text-amber-300">⚠ Low resolution (&lt; 200px) may look pixelated in cards.</div>` : ""}
+            ${ratio < 0.45 || ratio > 2.2 ? `<div class="text-amber-300">⚠ Extreme aspect ratio (${ratio.toFixed(2)}) may indicate wrong crop or banner image.</div>` : ""}
+          `;
+        } else {
+          els.diagDimensions.textContent = "Unknown";
+          els.diagAspect.textContent = "—";
+          els.diagMetaSummary.innerHTML = `
+            <div class="text-slate-400">No natural image dimensions available (missing <code>photo_meta</code> and image not loaded).</div>
+          `;
+        }
+      };
+
+      if (!url) {
+        els.portraitImg.classList.add("hidden");
+        els.portraitFallback.classList.remove("hidden");
+        els.portraitFallbackReason.textContent = "Profile has no photo_url set.";
+        els.photoLoadStatusBadge.className = "font-mono text-[11px] px-2 py-0.5 rounded-full border bg-rose-500/15 text-rose-300 border-rose-500/40";
+        els.photoLoadStatusBadge.textContent = "Missing URL";
+        updateDimsUi(meta?.width || null, meta?.height || null, "photo_meta");
+        return;
+      }
+
+      // Show loading state while attempting browser image load
+      els.portraitImg.classList.add("hidden");
+      els.portraitFallback.classList.remove("hidden");
+      els.portraitFallbackReason.textContent = "Checking image load & dimensions...";
+      els.photoLoadStatusBadge.className = "font-mono text-[11px] px-2 py-0.5 rounded-full border bg-sky-500/15 text-sky-300 border-sky-500/40";
+      els.photoLoadStatusBadge.textContent = "Verifying…";
+
+      const cached = state.runtimeImageStats.get(pid);
+      if (cached && cached.url === url) {
+        applyRuntimeImageResult(pid, cached, meta, updateDimsUi);
+        return;
+      }
+
+      const probe = new Image();
+      probe.onload = () => {
+        if (state.selectedPersonId !== pid && !state.runtimeImageStats.has(pid)) {
+          // Still record result
+        }
+        const stat = {
+          url,
+          status: "loaded",
+          width: probe.naturalWidth,
+          height: probe.naturalHeight,
+          errorMsg: null,
+        };
+        state.runtimeImageStats.set(pid, stat);
+        if (state.selectedPersonId === pid) {
+          applyRuntimeImageResult(pid, stat, meta, updateDimsUi);
+        }
+      };
+      probe.onerror = () => {
+        const stat = {
+          url,
+          status: "error",
+          width: meta?.width || null,
+          height: meta?.height || null,
+          errorMsg: "Failed to load image (404 / network / local path)",
+        };
+        state.runtimeImageStats.set(pid, stat);
+        if (state.selectedPersonId === pid) {
+          applyRuntimeImageResult(pid, stat, meta, updateDimsUi);
+        }
+      };
+      probe.src = url;
+    }
+
+    function applyRuntimeImageResult(pid, stat, meta, updateDimsUi) {
+      if (stat.status === "loaded") {
+        els.portraitImg.src = stat.url;
+        els.portraitImg.classList.remove("hidden");
+        els.portraitFallback.classList.add("hidden");
+        els.photoLoadStatusBadge.className = "font-mono text-[11px] px-2 py-0.5 rounded-full border bg-emerald-500/15 text-emerald-300 border-emerald-500/40";
+        els.photoLoadStatusBadge.textContent = "Loaded";
+        updateDimsUi(stat.width, stat.height, "Browser Natural Image");
+      } else {
+        els.portraitImg.classList.add("hidden");
+        els.portraitFallback.classList.remove("hidden");
+        els.portraitFallbackReason.textContent = `Could not load "${stat.url}". Showing initials fallback.`;
+        els.photoLoadStatusBadge.className = "font-mono text-[11px] px-2 py-0.5 rounded-full border bg-rose-500/15 text-rose-300 border-rose-500/40";
+        els.photoLoadStatusBadge.textContent = "Broken / Unloaded";
+        updateDimsUi(meta?.width || null, meta?.height || null, meta ? "photo_meta fallback" : "none");
+      }
+    }
+
+    function renderActiveStage(item, filteredList) {
+      const idx = item ? filteredList.findIndex((x) => x.person.person_id === item.person.person_id) : -1;
+      els.prevProfileBtn.disabled = idx <= 0;
+      els.nextProfileBtn.disabled = idx < 0 || idx >= filteredList.length - 1;
+      els.positionIndicator.textContent = filteredList.length > 0 ? `${idx + 1} / ${filteredList.length}` : "0 / 0";
+
+      if (!item) {
+        els.emptyStageState.classList.remove("hidden");
+        els.activeStage.classList.add("hidden");
+        return;
+      }
+
+      els.emptyStageState.classList.add("hidden");
+      els.activeStage.classList.remove("hidden");
+
+      const p = item.person;
+      const metrics = p.metrics || {};
+      const triage = getTriageEntry(p.person_id);
+
+      els.heroName.textContent = p.full_name || "(Unnamed)";
+      els.heroShortName.textContent = p.short_name ? `short: ${p.short_name}` : "short: null";
+      els.heroPersonId.textContent = p.person_id || "—";
+      els.heroOrigin.textContent = p.origin_franchise || "—";
+      renderHeroTriageBadge();
+      renderPhotoVerdictState();
+
+      if (metrics.is_crossover || item.distinctFranchises.size >= 2) {
+        els.heroCrossoverBadge.classList.remove("hidden");
+      } else {
+        els.heroCrossoverBadge.classList.add("hidden");
+      }
+
+      els.metricApps.textContent = metrics.appearance_count ?? (p.appearances ? p.appearances.length : 0);
+      els.metricShows.textContent = metrics.franchise_count ?? item.distinctFranchises.size;
+      els.metricFlags.textContent = item.flags.length;
+
+      // Render anomaly chips
+      els.anomalyChipsContainer.innerHTML = "";
+      if (item.flags.length === 0) {
+        els.anomalyChipsContainer.innerHTML = `
+          <div class="rounded-xl bg-emerald-500/10 border border-emerald-500/30 px-3.5 py-2.5 text-xs text-emerald-200 flex items-center gap-2">
+            <span>✓</span>
+            <span>No automated anomalies detected for this profile.</span>
+          </div>
+        `;
+      } else {
+        item.flags.forEach((f) => {
+          const card = document.createElement("div");
+          card.className = `rounded-xl border px-3.5 py-2.5 text-xs flex flex-col sm:flex-row sm:items-center justify-between gap-2 ${severityBadgeClasses(f.severity)}`;
+          card.innerHTML = `
+            <div class="space-y-0.5">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="font-mono text-[10px] uppercase px-1.5 py-0.5 rounded bg-canvas/70 border border-current/30">${escapeHtml(f.severity)}</span>
+                <span class="font-semibold">${escapeHtml(f.label)}</span>
+                <span class="font-mono text-[10px] opacity-75">(${escapeHtml(f.code)})</span>
+              </div>
+              <p class="text-[11px] opacity-90">${escapeHtml(f.detail)}</p>
+            </div>
+          `;
+          els.anomalyChipsContainer.appendChild(card);
+        });
+      }
+
+      // Render Bio Fields
+      const bioEntries = [
+        { label: "latest_age", value: p.latest_age ?? "null", warn: p.latest_age == null || p.latest_age < 18 || p.latest_age > 55 },
+        { label: "hometown", value: p.hometown ?? "null", warn: !p.hometown },
+        { label: "occupation", value: p.occupation ?? "null", warn: !p.occupation },
+        { label: "origin_franchise", value: p.origin_franchise ?? "null", warn: !p.origin_franchise },
+        { label: "height_raw", value: p.height_raw ?? "null", warn: false },
+        { label: "weight_raw", value: p.weight_raw ?? "null", warn: false },
+        { label: "short_name", value: p.short_name ?? "null", warn: !p.short_name },
+        { label: "is_crossover", value: String(Boolean(metrics.is_crossover)), warn: false },
+      ];
+
+      els.bioFieldsGrid.innerHTML = bioEntries
+        .map(
+          (b) => `
+          <div class="bg-surface border ${b.warn ? "border-amber-500/35" : "border-rim"} rounded-xl p-3">
+            <div class="font-mono text-[10px] uppercase text-slate-400">${escapeHtml(b.label)}</div>
+            <div class="font-mono text-xs mt-1 break-words ${b.value === "null" ? "text-slate-500 italic" : "text-slate-100"}">${escapeHtml(String(b.value))}</div>
+          </div>
+        `
+        )
+        .join("");
+
+      // Raw JSON panel
+      els.rawJsonCode.textContent = JSON.stringify(p, null, 2);
+
+      // Appearances list
+      const apps = Array.isArray(p.appearances) ? p.appearances : [];
+      els.appearancesCountBadge.textContent = `${apps.length} appearance${apps.length === 1 ? "" : "s"}`;
+      if (apps.length === 0) {
+        els.appearancesList.innerHTML = `<div class="text-xs text-slate-400 italic">No appearances recorded.</div>`;
+      } else {
+        els.appearancesList.innerHTML = apps
+          .map(
+            (a, i) => `
+            <div class="bg-surface border border-rim rounded-xl p-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div class="space-y-0.5">
+                <div class="font-mono font-semibold text-sky-300">
+                  #${i + 1} · ${escapeHtml(a.franchise || "UNKNOWN_SHOW")} ${a.edition ? `<span class="text-slate-400">(${escapeHtml(a.edition)})</span>` : ""} · Season ${escapeHtml(String(a.season ?? "?"))}
+                </div>
+                <div class="text-slate-300">
+                  Role/Wave: <span class="font-mono text-[11px] ${a.role_or_wave ? "text-slate-100" : "text-amber-300"}">${escapeHtml(a.role_or_wave || "MISSING")}</span>
+                </div>
+              </div>
+              <div class="text-right space-y-0.5">
+                <div class="font-mono text-[11px] px-2 py-0.5 rounded-md inline-block border ${
+                  a.outcome_status
+                    ? "bg-elevated text-slate-200 border-rim"
+                    : "bg-rose-500/15 text-rose-300 border-rose-500/40"
+                }">
+                  ${escapeHtml(a.outcome_status || "MISSING OUTCOME")}
+                </div>
+                <div class="font-mono text-[10px] text-slate-500">${escapeHtml(a.source_name || "unknown_source")}</div>
+              </div>
+            </div>
+          `
+          )
+          .join("");
+      }
+
+      // Crossover links
+      const links = Array.isArray(p.crossover_links) ? p.crossover_links : [];
+      if (links.length > 0) {
+        els.crossoverLinksSection.classList.remove("hidden");
+        els.crossoverLinksList.innerHTML = links
+          .map(
+            (l) => `
+            <span class="px-2.5 py-1 rounded-lg bg-purple-500/10 border border-purple-500/30 text-purple-200">
+              ${escapeHtml(l.from_franchise || "?")} S${escapeHtml(String(l.from_season ?? "?"))} → ${escapeHtml(l.to_franchise || "?")} S${escapeHtml(String(l.to_season ?? "?"))}
+            </span>
+          `
+          )
+          .join("");
+      } else {
+        els.crossoverLinksSection.classList.add("hidden");
+        els.crossoverLinksList.innerHTML = "";
+      }
+
+      // Note input
+      els.triageNoteInput.value = triage.note || "";
+
+      // Photo diagnostics
+      loadPortraitWithDiagnostics(p);
+    }
+
+    function stepSelection(delta) {
+      const filtered = getFilteredProfiles();
+      if (filtered.length === 0) return;
+      const idx = filtered.findIndex((x) => x.person.person_id === state.selectedPersonId);
+      const nextIdx = idx < 0 ? 0 : Math.min(filtered.length - 1, Math.max(0, idx + delta));
+      state.selectedPersonId = filtered[nextIdx].person.person_id;
+      renderQueue();
+    }
+
+    function parseCastJsonInput(rawText, label) {
+      const parsed = JSON.parse(rawText);
+      let list = null;
+      if (Array.isArray(parsed)) {
+        list = parsed;
+      } else if (parsed && typeof parsed === "object") {
+        for (const key of ["cast", "profiles", "records", "people", "data"]) {
+          if (Array.isArray(parsed[key])) {
+            list = parsed[key];
+            break;
+          }
+        }
+      }
+      if (!Array.isArray(list)) {
+        throw new Error("Expected a JSON array of contestant profiles or an object containing a cast/profiles/records array.");
+      }
+      state.profiles = list;
+      state.datasetName = label;
+      state.runtimeImageStats.clear();
+      els.datasetSourceBadge.textContent = label;
+      recomputeAllAudits();
+      populateFilterDropdowns();
+      updateHeaderStats();
+      state.selectedPersonId = null;
+      renderQueue();
+      showBanner(`Loaded ${list.length} profiles from "${label}".`, "success");
+    }
+
+    function exportReviewQueueJson() {
+      const items = state.auditedProfiles.map((item) => {
+        const p = item.person;
+        const triage = getTriageEntry(p.person_id);
+        return {
+          person_id: p.person_id,
+          full_name: p.full_name,
+          origin_franchise: p.origin_franchise,
+          photo_url: p.photo_url || null,
+          triage_status: triage.status,
+          photo_verdict: triage.photoVerdict,
+          triage_note: triage.note,
+          updated_at: triage.updatedAt,
+          max_severity: item.maxSeverity,
+          flags: item.flags,
+        };
+      });
+
+      const payload = {
+        exported_at_utc: new Date().toISOString(),
+        dataset_name: state.datasetName,
+        total_profiles: items.length,
+        items,
+      };
+      downloadFile(JSON.stringify(payload, null, 2), "gold_qa_review_queue.json", "application/json");
+      showBanner("Exported gold_qa_review_queue.json", "success");
+    }
+
+    function exportPhotoFlagsCsv() {
+      const headers = [
+        "person_id",
+        "full_name",
+        "origin_franchise",
+        "photo_url",
+        "triage_status",
+        "photo_verdict",
+        "shared_with_count",
+        "flag_codes",
+        "flag_severities",
+        "triage_note",
+      ];
+
+      const rows = state.auditedProfiles.map((item) => {
+        const p = item.person;
+        const url = typeof p.photo_url === "string" ? p.photo_url.trim() : "";
+        const sharedCount = url ? Math.max(0, (state.photoUrlMap.get(url) || []).length - 1) : 0;
+        const triage = getTriageEntry(p.person_id);
+        const codes = item.flags.map((f) => f.code).join("|");
+        const sevs = item.flags.map((f) => f.severity).join("|");
+
+        return [
+          p.person_id || "",
+          p.full_name || "",
+          p.origin_franchise || "",
+          url,
+          triage.status,
+          triage.photoVerdict || "",
+          sharedCount,
+          codes,
+          sevs,
+          triage.note || "",
+        ]
+          .map(csvCell)
+          .join(",");
+      });
+
+      const csvContent = [headers.join(","), ...rows].join("\n");
+      downloadFile(csvContent, "photo_flags_report.csv", "text/csv;charset=utf-8;");
+      showBanner("Exported photo_flags_report.csv", "success");
+    }
+
+    function csvCell(val) {
+      const s = String(val ?? "").replace(/"/g, '""');
+      return `"${s}"`;
+    }
+
+    function downloadFile(content, filename, mimeType) {
+      const blob = new Blob([content], { type: mimeType });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function setOnlyFlaggedMode(onlyFlagged) {
+      state.filters.onlyFlagged = onlyFlagged;
+      if (onlyFlagged) {
+        els.modeFlaggedBtn.className = "px-2.5 py-1.5 rounded-lg text-[11px] font-medium bg-sky-500/20 text-sky-300 border border-sky-400/30 transition";
+        els.modeAllBtn.className = "px-2.5 py-1.5 rounded-lg text-[11px] font-medium text-slate-400 hover:text-slate-200 border border-transparent transition";
+      } else {
+        els.modeAllBtn.className = "px-2.5 py-1.5 rounded-lg text-[11px] font-medium bg-sky-500/20 text-sky-300 border border-sky-400/30 transition";
+        els.modeFlaggedBtn.className = "px-2.5 py-1.5 rounded-lg text-[11px] font-medium text-slate-400 hover:text-slate-200 border border-transparent transition";
+      }
+      renderQueue();
+    }
+
+    function bindEvents() {
+      els.dismissBannerBtn.addEventListener("click", () => els.statusBanner.classList.add("hidden"));
+
+      els.searchInput.addEventListener("input", (e) => {
+        state.filters.search = e.target.value;
+        renderQueue();
+      });
+
+      els.modeFlaggedBtn.addEventListener("click", () => setOnlyFlaggedMode(true));
+      els.modeAllBtn.addEventListener("click", () => setOnlyFlaggedMode(false));
+
+      els.severityFilter.addEventListener("change", (e) => {
+        state.filters.severity = e.target.value;
+        renderQueue();
+      });
+
+      els.triageFilter.addEventListener("change", (e) => {
+        state.filters.triage = e.target.value;
+        renderQueue();
+      });
+
+      els.franchiseFilter.addEventListener("change", (e) => {
+        state.filters.franchise = e.target.value;
+        renderQueue();
+      });
+
+      els.flagTypeFilter.addEventListener("change", (e) => {
+        state.filters.flagType = e.target.value;
+        renderQueue();
+      });
+
+      els.clearFiltersBtn.addEventListener("click", () => {
+        state.filters.search = "";
+        state.filters.severity = "ALL";
+        state.filters.triage = "ALL";
+        state.filters.franchise = "ALL";
+        state.filters.flagType = "ALL";
+        els.searchInput.value = "";
+        els.severityFilter.value = "ALL";
+        els.triageFilter.value = "ALL";
+        els.franchiseFilter.value = "ALL";
+        els.flagTypeFilter.value = "ALL";
+        setOnlyFlaggedMode(true);
+      });
+
+      els.prevProfileBtn.addEventListener("click", () => stepSelection(-1));
+      els.nextProfileBtn.addEventListener("click", () => stepSelection(1));
+
+      els.approveBtn.addEventListener("click", () => {
+        if (!state.selectedPersonId) return;
+        setTriageStatus(state.selectedPersonId, "approved");
+        stepSelection(1);
+      });
+
+      els.flagFixBtn.addEventListener("click", () => {
+        if (!state.selectedPersonId) return;
+        setTriageStatus(state.selectedPersonId, "flagged_for_fix");
+      });
+
+      document.querySelectorAll(".photo-verdict-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (!state.selectedPersonId) return;
+          const verdict = btn.getAttribute("data-photo-verdict");
+          setPhotoVerdict(state.selectedPersonId, verdict);
+        });
+      });
+
+      els.clearPhotoVerdictBtn.addEventListener("click", () => {
+        if (!state.selectedPersonId) return;
+        setPhotoVerdict(state.selectedPersonId, null);
+      });
+
+      els.triageNoteInput.addEventListener("input", (e) => {
+        if (!state.selectedPersonId) return;
+        setTriageNote(state.selectedPersonId, e.target.value);
+      });
+
+      els.toggleRawJsonBtn.addEventListener("click", () => {
+        state.showRawJson = !state.showRawJson;
+        els.rawJsonPanel.classList.toggle("hidden", !state.showRawJson);
+        els.toggleRawJsonBtn.textContent = state.showRawJson ? "Hide Raw JSON" : "Show Raw JSON";
+      });
+
+      // Modal controls
+      els.openLoadModalBtn.addEventListener("click", () => els.loadModal.classList.remove("hidden"));
+      els.closeLoadModalBtn.addEventListener("click", () => els.loadModal.classList.add("hidden"));
+      els.cancelLoadModalBtn.addEventListener("click", () => els.loadModal.classList.add("hidden"));
+
+      els.jsonFileInput.addEventListener("change", (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            parseCastJsonInput(String(reader.result || ""), file.name);
+            els.loadModal.classList.add("hidden");
+          } catch (err) {
+            showBanner(`JSON file error: ${err.message}`, "error");
+          }
+        };
+        reader.readAsText(file);
+        e.target.value = "";
+      });
+
+      els.applyPastedJsonBtn.addEventListener("click", () => {
+        try {
+          const text = els.jsonPasteTextarea.value.trim();
+          if (!text) {
+            showBanner("Paste JSON content before clicking Load Pasted JSON.", "warn");
+            return;
+          }
+          parseCastJsonInput(text, "Pasted cast.json");
+          els.loadModal.classList.add("hidden");
+        } catch (err) {
+          showBanner(`Invalid JSON: ${err.message}`, "error");
+        }
+      });
+
+      els.loadSampleBtn.addEventListener("click", () => {
+        state.profiles = SAMPLE_CAST;
+        state.datasetName = "Sample Gold Dataset";
+        state.runtimeImageStats.clear();
+        els.datasetSourceBadge.textContent = state.datasetName;
+        recomputeAllAudits();
+        populateFilterDropdowns();
+        updateHeaderStats();
+        renderQueue();
+        els.loadModal.classList.add("hidden");
+        showBanner("Restored built-in sample Gold dataset.", "info");
+      });
+
+      els.exportJsonBtn.addEventListener("click", exportReviewQueueJson);
+      els.exportCsvBtn.addEventListener("click", exportPhotoFlagsCsv);
+
+      els.resetTriageBtn.addEventListener("click", () => {
+        state.triageMap = {};
+        saveTriageStorage();
+        updateHeaderStats();
+        renderQueue();
+        showBanner("Cleared all saved triage statuses, photo verdicts, and notes.", "warn");
+      });
+
+      // Keyboard shortcuts (ignore when typing in inputs/textareas/selects)
+      window.addEventListener("keydown", (e) => {
+        if (!els.loadModal.classList.contains("hidden")) {
+          if (e.key === "Escape") els.loadModal.classList.add("hidden");
+          return;
+        }
+        const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : "";
+        if (tag === "input" || tag === "textarea" || tag === "select") return;
+
+        if (e.key === "j" || e.key === "J" || e.key === "ArrowRight") {
+          e.preventDefault();
+          stepSelection(1);
+        } else if (e.key === "k" || e.key === "K" || e.key === "ArrowLeft") {
+          e.preventDefault();
+          stepSelection(-1);
+        } else if (e.key === "a" || e.key === "A") {
+          if (state.selectedPersonId) {
+            e.preventDefault();
+            setTriageStatus(state.selectedPersonId, "approved");
+            stepSelection(1);
+          }
+        } else if (e.key === "f" || e.key === "F") {
+          if (state.selectedPersonId) {
+            e.preventDefault();
+            setTriageStatus(state.selectedPersonId, "flagged_for_fix");
+          }
+        }
+      });
+    }
+
+    function init() {
+      loadTriageStorage();
+      bindEvents();
+      state.profiles = SAMPLE_CAST;
+      recomputeAllAudits();
+      populateFilterDropdowns();
+      updateHeaderStats();
+      renderQueue();
+    }
+
+    init();
+  </script>
+</body>
+</html>

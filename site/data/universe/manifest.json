@@ -1,0 +1,55 @@
+{
+  "medallion_layer": "gold",
+  "scope": "reality_universe",
+  "built_at_utc": "2026-12-14T21:43:51.484597+00:00",
+  "row_counts": {
+    "people": 1588,
+    "appearances": 1812,
+    "crossover_links": 89,
+    "crossover_people": 245
+  },
+  "validation": {
+    "passed": true,
+    "warnings": [],
+    "null_rates": {
+      "people_short_name_nulls": 0,
+      "people_age_nulls": 75,
+      "people_origin_franchise_nulls": 0,
+      "people_photo_url_nulls": 1293
+    }
+  },
+  "upstream_lineage": {
+    "sqlite_db": {
+      "path": "data/love_island/love_island.sqlite",
+      "sha256": "a5f40900a020d93a2aa0c875a54bb1ea69604a9159637f4325092d07929df6c5"
+    },
+    "universe_photos": {
+      "path": "data/universe/universe_photos.json",
+      "sha256": "aff78d50e1fccf2f9dbd2fca3712e6850c65f82d9c60625bed792564a1f63c05"
+    },
+    "perfect_match_cast": {
+      "path": "data/universe/bronze_perfect_match_cast.json",
+      "sha256": "0cde655f15c85b3acc09a0bef98689cb19251e954d821b89899e02eb6dd71eb5"
+    },
+    "thth_s1_cast": {
+      "path": "data/universe/bronze_thth_s1_cast.json",
+      "sha256": "c27c17454efa91e379da803a0b3a237f51b2c9a2cb1a02d4e98f24490aa499fd"
+    },
+    "lib_us_cast": {
+      "path": "data/universe/bronze_lib_us_cast.json",
+      "sha256": "be676c603f6ae6f0411bea036719464e980d13328d9e9a1d47f6771c116cf47a"
+    },
+    "lib_uk_cast": {
+      "path": "data/universe/bronze_lib_uk_cast.json",
+      "sha256": "68aecc36dd2b5ad64c7e8a5c3d681dc99069a29c12dc0fc783a635d047396b67"
+    },
+    "ultimatum_cast": {
+      "path": "data/universe/bronze_ultimatum_cast.json",
+      "sha256": "60ced3ffb471712578800e63516099128965770e9ee9532c1d4926208e06800f"
+    },
+    "ultimatum_queer_love_cast": {
+      "path": "data/universe/bronze_ultimatum_queer_love_cast.json",
+      "sha256": "cb576e0c744fa933b65151df3148340d12c96f8027f3e772ba6afca771c31930"
+    }
+  }
+}

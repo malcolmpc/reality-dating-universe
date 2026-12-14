@@ -1,0 +1,229 @@
+{
+  "medallion_layer": "bronze",
+  "source_name": "wikipedia_contestants_table",
+  "show_key": "ultimatum_queer_love",
+  "captured_at_utc": "2026-12-10T19:20:43.023655+00:00",
+  "record_count": 22,
+  "records": [
+    {
+      "edition": "Queer Love",
+      "season": 1,
+      "full_name": "Xander Boger",
+      "role": "issuing_ultimatum",
+      "original_partner": "Vanessa Papa",
+      "age": 30,
+      "result": "Split",
+      "status": "Split"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 1,
+      "full_name": "Vanessa Papa",
+      "role": "partner",
+      "original_partner": "Xander Boger",
+      "age": 30,
+      "result": "Split",
+      "status": "Split"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 1,
+      "full_name": "Lexi Goldberg",
+      "role": "issuing_ultimatum",
+      "original_partner": "Raelyn Cheung-Sutton",
+      "age": 25,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 1,
+      "full_name": "Raelyn Cheung-Sutton",
+      "role": "partner",
+      "original_partner": "Lexi Goldberg",
+      "age": 27,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 1,
+      "full_name": "Yoly Rojas",
+      "role": "issuing_ultimatum",
+      "original_partner": "Mal Wright",
+      "age": 34,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 1,
+      "full_name": "Mal Wright",
+      "role": "partner",
+      "original_partner": "Yoly Rojas",
+      "age": 36,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 1,
+      "full_name": "Mildred Bustillo",
+      "role": "issuing_ultimatum",
+      "original_partner": "Tiff Der",
+      "age": 33,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 1,
+      "full_name": "Tiff Der",
+      "role": "partner",
+      "original_partner": "Mildred Bustillo",
+      "age": 32,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 1,
+      "full_name": "Sam Mark",
+      "role": "issuing_ultimatum",
+      "original_partner": "Aussie Chau",
+      "age": 31,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 1,
+      "full_name": "Aussie Chau",
+      "role": "partner",
+      "original_partner": "Sam Mark",
+      "age": 42,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "Britney Thompson",
+      "role": "issuing_ultimatum",
+      "original_partner": "AJ Blount",
+      "age": 27,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "AJ Blount",
+      "role": "partner",
+      "original_partner": "Britney Thompson",
+      "age": 28,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "Haley Drexler",
+      "role": "issuing_ultimatum",
+      "original_partner": "Pilar Dizon",
+      "age": 29,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "Pilar Dizon",
+      "role": "partner",
+      "original_partner": "Haley Drexler",
+      "age": 29,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "Kyle Neal",
+      "role": "issuing_ultimatum",
+      "original_partner": "Bridget Matloff",
+      "age": 30,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "Bridget Matloff",
+      "role": "partner",
+      "original_partner": "Kyle Neal",
+      "age": 28,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "Marie Robertson",
+      "role": "issuing_ultimatum",
+      "original_partner": "Mel Vitale",
+      "age": 27,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "Mel Vitale",
+      "role": "partner",
+      "original_partner": "Marie Robertson",
+      "age": 27,
+      "result": "Engaged",
+      "status": "Split"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "Dayna Mathews",
+      "role": "issuing_ultimatum",
+      "original_partner": "Magan Mourad",
+      "age": 25,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "Magan Mourad",
+      "role": "partner",
+      "original_partner": "Dayna Mathews",
+      "age": 27,
+      "result": "Engaged",
+      "status": "Engaged"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "Ashley Johnson",
+      "role": "issuing_ultimatum",
+      "original_partner": "Marita Prodger",
+      "age": 30,
+      "result": "Split",
+      "status": "Split"
+    },
+    {
+      "edition": "Queer Love",
+      "season": 2,
+      "full_name": "Marita Prodger",
+      "role": "partner",
+      "original_partner": "Ashley Johnson",
+      "age": 25,
+      "result": "Split",
+      "status": "Split"
+    }
+  ]
+}

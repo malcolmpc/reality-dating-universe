@@ -1,0 +1,786 @@
+[
+  {
+    "index": 0,
+    "rows": [
+      [
+        "Name",
+        "Age",
+        "Hometown",
+        "Occupation",
+        "Entered",
+        "Exited",
+        "Status",
+        "Ref"
+      ],
+      [
+        "Adonijah \"Adz\" Allen",
+        "26",
+        "Perth",
+        "Electrical trade assistant",
+        "Day 15",
+        "TBA",
+        "Participating",
+        ""
+      ],
+      [
+        "Alyssa Grech",
+        "24",
+        "Gold Coast",
+        "Nurse",
+        "Day 10",
+        "Participating",
+        "[ 4 ]"
+      ],
+      [
+        "Amanda Boue",
+        "26",
+        "Sydney",
+        "Jeweller and model",
+        "Day 1",
+        "Participating",
+        "[ 5 ]"
+      ],
+      [
+        "Heidi Mitchell",
+        "24",
+        "Windsor",
+        "Influencer and Bar Manager",
+        "Day 14",
+        "Participating",
+        ""
+      ],
+      [
+        "Jack Wheldon",
+        "24",
+        "Gold Coast",
+        "Tradie trainer",
+        "Day 1",
+        "Participating",
+        "[ 6 ]"
+      ],
+      [
+        "Jai Rawling",
+        "23",
+        "Perth",
+        "Football coach",
+        "Day 15",
+        "Participating",
+        ""
+      ],
+      [
+        "Jared Elbonray",
+        "25",
+        "Perth",
+        "Clothing brand owner",
+        "Day 8",
+        "Participating",
+        "[ 7 ]"
+      ],
+      [
+        "Keanu Wainohu",
+        "25",
+        "Sydney",
+        "Tradie",
+        "Day 1",
+        "Participating",
+        "[ 8 ]"
+      ],
+      [
+        "Mackaela Zipf",
+        "25",
+        "Gold Coast",
+        "Model and influencer",
+        "Day 14",
+        "Participating",
+        ""
+      ],
+      [
+        "Natalie \"Nat\" Maree",
+        "23",
+        "Gold Coast",
+        "Airline ground crew",
+        "Day 1",
+        "Participating",
+        "[ 9 ]"
+      ],
+      [
+        "Oliver \"Oli\" Spitteler",
+        "26",
+        "Perth",
+        "Personal trainer",
+        "Day 1",
+        "Participating",
+        "[ 10 ]"
+      ],
+      [
+        "Phoebe Jamieson",
+        "23",
+        "Adelaide / London , UK",
+        "Unemployed",
+        "Day 1",
+        "Participating",
+        "[ 11 ]"
+      ],
+      [
+        "Reiss McMahon",
+        "27",
+        "Glasgow , UK",
+        "Model and builder",
+        "Day 11",
+        "Participating",
+        "[ 12 ]"
+      ],
+      [
+        "Samantha \"Sammi\" Poole",
+        "23",
+        "Whang\u0101rei , New Zealand",
+        "Model and content creator",
+        "Day 5",
+        "Participating",
+        "[ 13 ]"
+      ],
+      [
+        "Jordan Kaho",
+        "24",
+        "Canberra",
+        "Airbnb owner",
+        "Day 3",
+        "Day 18",
+        "Dumped",
+        "[ 14 ]"
+      ],
+      [
+        "Lachlan \"Lachie\" Cubis",
+        "26",
+        "Sydney",
+        "Chiropractor",
+        "Day 15 1",
+        "Day 18",
+        "Re-dumped",
+        "[ 15 ]"
+      ],
+      [
+        "Day 1",
+        "Day 13",
+        "Dumped"
+      ],
+      [
+        "Ava Toulson",
+        "24",
+        "Perth",
+        "Traffic controller",
+        "Day 1",
+        "Day 17",
+        "Walked",
+        "[ 16 ]"
+      ],
+      [
+        "Kylie Garbourg",
+        "22",
+        "Sydney",
+        "Content creator",
+        "Day 10",
+        "Day 13",
+        "Dumped",
+        "[ 17 ]"
+      ],
+      [
+        "Layla Wilson",
+        "22",
+        "Canberra",
+        "Pilates instructor",
+        "Day 1",
+        "Day 11",
+        "Dumped",
+        "[ 18 ]"
+      ],
+      [
+        "Merizel \"Zel\" dos Santos",
+        "28",
+        "Gold Coast",
+        "Model",
+        "Day 3",
+        "Day 9",
+        "Dumped",
+        "[ 19 ]"
+      ],
+      [
+        "Shawnee Schein",
+        "27",
+        "Gold Coast",
+        "Online fitness coach",
+        "Day 1",
+        "Day 6",
+        "Dumped",
+        "[ 20 ]"
+      ],
+      [
+        "Jarrar Haidar",
+        "22",
+        "Wollongong",
+        "Diesel fitter",
+        "Day 1",
+        "Day 3",
+        "Dumped",
+        "[ 21 ]"
+      ]
+    ]
+  },
+  {
+    "index": 1,
+    "rows": [
+      [
+        "",
+        "Week 1",
+        "Week 2",
+        "Week 3",
+        "Week 4"
+      ],
+      [
+        "Day 1",
+        "Day 2",
+        "Day 3",
+        "Day 6",
+        "Day 9",
+        "Day 11",
+        "Day 13",
+        "Day 16",
+        "Day 18",
+        "Day 20",
+        ""
+      ],
+      [
+        ""
+      ],
+      [
+        "Adz",
+        "Not in Villa",
+        "Amanda",
+        "",
+        ""
+      ],
+      [
+        "Alyssa",
+        "Not in Villa",
+        "Jared",
+        "Vulnerable",
+        "Jared",
+        "",
+        ""
+      ],
+      [
+        "Amanda",
+        "Keanu",
+        "Single",
+        "Oli",
+        "Jordan",
+        "Safe",
+        "Jordan",
+        "Vulnerable",
+        "Adz",
+        "",
+        ""
+      ],
+      [
+        "Heidi",
+        "Not in Villa",
+        "Keanu",
+        "",
+        ""
+      ],
+      [
+        "Jack",
+        "Nat",
+        "Safe",
+        "Sammi",
+        "Safe",
+        "Sammi",
+        "",
+        ""
+      ],
+      [
+        "Jai",
+        "Not in Villa",
+        "Single",
+        "Nat",
+        "",
+        ""
+      ],
+      [
+        "Jared",
+        "Not in Villa",
+        "Layla",
+        "Safe",
+        "Alyssa",
+        "Vulnerable",
+        "Alyssa",
+        "",
+        ""
+      ],
+      [
+        "Keanu",
+        "Amanda",
+        "Ava",
+        "Safe",
+        "Ava",
+        "Safe",
+        "Heidi",
+        "",
+        ""
+      ],
+      [
+        "Mackaela",
+        "Not in Villa",
+        "Single",
+        "Reiss",
+        "",
+        ""
+      ],
+      [
+        "Nat",
+        "Jack",
+        "Jordan to save",
+        "Reiss",
+        "Vulnerable",
+        "Lachie",
+        "Jai",
+        "",
+        ""
+      ],
+      [
+        "Oli",
+        "Layla",
+        "Amanda",
+        "Phoebe",
+        "Jordan to dump",
+        "Phoebe",
+        "Safe",
+        "Phoebe",
+        "",
+        ""
+      ],
+      [
+        "Phoebe",
+        "Jarrar",
+        "Zel",
+        "Oli",
+        "Jordan to dump",
+        "Oli",
+        "Safe",
+        "Oli",
+        "",
+        ""
+      ],
+      [
+        "Reiss",
+        "Not in Villa",
+        "Nat",
+        "Vulnerable",
+        "Single",
+        "Mackaela",
+        "",
+        ""
+      ],
+      [
+        "Sammi",
+        "Not in Villa",
+        "Lachie",
+        "Jordan to save",
+        "Jack",
+        "Safe",
+        "Jack",
+        "",
+        ""
+      ],
+      [
+        "Jordan",
+        "Not in Villa",
+        "Layla",
+        "Amanda",
+        "Vulnerable",
+        "Amanda",
+        "Vulnerable",
+        "Single",
+        "Dumped (Day 18)"
+      ],
+      [
+        "Lachie",
+        "Shawnee",
+        "Sammi",
+        "Safe",
+        "Kylie",
+        "Vulnerable",
+        "Dumped (Day 13)",
+        "Nat",
+        "Single",
+        "Dumped (Day 18)"
+      ],
+      [
+        "Ava",
+        "Not in Villa",
+        "Keanu",
+        "Jordan to save",
+        "Keanu",
+        "Safe",
+        "Single",
+        "Walked (Day 17)"
+      ],
+      [
+        "Kylie",
+        "Not in Villa",
+        "Lachie",
+        "Vulnerable",
+        "Dumped (Day 13)"
+      ],
+      [
+        "Layla",
+        "Oli",
+        "Jordan",
+        "Zel",
+        "Jared",
+        "Safe",
+        "Single",
+        "Dumped (Day 11)"
+      ],
+      [
+        "Zel",
+        "Not in Villa",
+        "Phoebe",
+        "Layla",
+        "Single",
+        "Vulnerable",
+        "Dumped (Day 9)"
+      ],
+      [
+        "Shawnee",
+        "Lachie",
+        "Single",
+        "Dumped (Day 6)"
+      ],
+      [
+        "Jarrar",
+        "Phoebe",
+        "Single",
+        "Dumped (Day 3)"
+      ],
+      [
+        ""
+      ],
+      [
+        "Notes",
+        "[ a ]",
+        "[ b ]",
+        "[ c ]",
+        "[ d ]",
+        "[ e ]",
+        "[ f ]",
+        "[ g ]",
+        "[ h ]",
+        "[ i ]",
+        "",
+        ""
+      ],
+      [
+        "Walked",
+        "none",
+        "Ava",
+        "none",
+        ""
+      ],
+      [
+        "Dumped",
+        "No Dumping",
+        "Jarrar Failed to couple up",
+        "Shawnee Failed to couple up",
+        "Zel Ava, Nat and Sammi's choice to dump",
+        "Layla Failed to couple up",
+        "Kylie & Lachie Power Couples' choice to dump",
+        "No Dumping",
+        "Jordan Lachie Failed to couple up",
+        "",
+        ""
+      ],
+      [
+        "Ref",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "index": 2,
+    "rows": [
+      [
+        "Week 1",
+        "Entrances",
+        "On Day 1, Amanda, Jack, Jarrar, Keanu, Lachie, Layla, Nat, Oli, Phoebe, and Shawnee entered the villa. Ava entered the villa as a bombshell later than evening. On Day 3, Jordan and Zel entered the villa. On Day 5, Sammi entered the villa."
+      ],
+      [
+        "Coupling",
+        "On Day 1, the islanders coupled up for the first time with the boys choosing which girl they would like to couple up with. Jack chose Nat, Keanu chose Shawnee before Lachie stole her from him, Jarrar picked Phoebe, and Oli picked Layla. As Keanu and Amanda were the only single islanders remaining, this left them in a couple. On Day 2, Ava had to choose one boy to couple up with. She picked Keanu, leaving Amanda single. On Day 3, Jordan and Zel had to couple up with a girl. Jordan picked Layla, leaving Oli single, while Zel chose Phoebe, leaving Jarrar single. Since Amanda was the only single girl, she received the first Power Move from Yana and Kye. She chose Oli, leaving Jarrar single and dumped. On Day 6, the islanders recoupled for the first time. As the newest arrival, Sammi was got to choose first. She chose Lachie. Ava and Keanu, and Jack and Nat remained together, whilst Jordan chose Amanda, Zel coupled up with Layla, and Oli picked Phoebe. As Shawnee was not picked, she was left single and dumped from the island."
+      ],
+      [
+        "Challenges",
+        "On Day 1, the islanders took part in a game in which Sophie asked the girls to hold up a kiss or a clock paddle for each of the guys. Each guy would get to kiss the girl who held up the kiss paddle for them. On Day 2, the islanders took part in a challenge where they would read a fact off that belonged to one of the islanders of the opposite gender. They would then have to pick which islander the fact belonged to and lock in their answer by kissing them. On Day 4, the islanders had to pick out a paper from a bowl, read out the task on it, and complete what it said. On Day 5, all the boys had the choice to kiss Sammi while they were blindfolded and had headphones on. All of the boys chose to do so. On Day 7, the islanders took part in \"Power Trip\" where each couple shared a joke before individually carrying a meal tray down a slip-and-slide. At the end, they collected their baggage which had a question about their couple, and had to guess how many of the Power Couples agreed with the question."
+      ],
+      [
+        "Dates",
+        "On Day 1, Ava went on dates with Jack and Lachie after entering the villa. On Day 4, Jordan and Zel were giving a Power Move from Austen and Claudia to go on two dates each. Jordan went on a date with Layla and Shawnee, while Zel went on a date with Phoebe and Amanda. On Day 5, Sammi got to choose one of the boys to take on a date. She chose Jack."
+      ],
+      [
+        "Exits",
+        "On Day 3, Jarrar was dumped from the island after failing to couple up. On Day 6, Shawnee was dumped from the villa after failing to couple up."
+      ],
+      [
+        "Week 2",
+        "Entrances",
+        "On Day 8, Jared entered the villa. On Day 10, Alyssa and Kylie entered the villa. On Day 11, Reiss entered the villa. On Day 14, Heidi and Mackaela entered the villa as part of Hotel Amor."
+      ],
+      [
+        "Coupling",
+        "On Day 9, Jared got to choose which girl he would like to couple up with. He chose Layla, leaving Zel single. While on their date, Oli and Phoebe received a Power Move from Kaylah and Eric and had to choose which boy was least likely to find love in villa. They chose Jordan, leaving him and Zel vulnerable. Ava, Nat, and Sammi had to choose which boy to save. All three of them chose to save Jordan, leaving Zel dumped. On Day 11, Alyssa and Kylie got to couple up. Kylie chose Lachie, and Alyssa picked Jared, leaving Sammi and Layla single and vulnerable. The boys not picked were then given the opportunity to couple up with either of them and leave their current couple. Jack stood up for Sammi, leaving them to couple up, resulting in Nat being single and vulnerable. No other boy chose to couple up with Layla or Nat, leaving Reiss to pick one of them. After five minute speed dates with both, Reiss coupled up with Nat, leaving Layla dumped."
+      ],
+      [
+        "Challenges",
+        "On Day 8, all of the girls got to kiss Jared before he decided who was the best kisser. He picked Layla as the third best, Phoebe in second place, and Ava as the \"Kissing Queen\". On Day 10, Alyssa and Kylie got to ask the boys a question and whichever boy they thought gave the best answer, they would kiss them. While doing this, the rest of the girls were in another villa watching this happen on a screen. On Dat 11, the islanders competed in Pole Position. Each girl had to choose one boy they were the least interested in, one boy they are the most attracted to, and one boy they wanted to kiss."
+      ],
+      [
+        "Dates",
+        "On Day 8, Amanda and Nat received a Power Move from Isabel and Connor where they each got to go on a date with Jared. On Day 9, the Power Couples chose Oli and Phoebe to go on a date. On Day 11, Reiss went on five-minute speed dates with Layla and Nat. On Day 14, Jack, Jordan, and Keanu received a power move from Tyra and Kale to leave the villa and go on dates with Heidi and Mackaela. The girls got to speed date all three boys before deciding who to bring to Hotel Amor with them. Heidi chose Keanu, and Mackaela picked Jack."
+      ],
+      [
+        "Exits",
+        "On Day 9, Zel was dumped from the villa after Ava, Nat, and Sammi chose to dump him. On Day 11, Layla was dumped from the villa after failing to couple up. On Day 13, Sophie sent the Power Couples a text message to vote for the least compatible couple for an instant vote. Phoebe & Oli, Ava & Keanu, and Sammi & Jack received no votes and were safe from the dumping. Alyssa & Jared, Amanda & Jordan, Nat & Reiss, and Kylie & Lachie all received at least one vote. As Kylie & Lachie received the most votes, they were dumped from the villa, leaving the remaining vulnerable couples safe."
+      ],
+      [
+        "Week 3",
+        "Entrances",
+        "On Day 15, Adz and Jai entered the villa as part of Hotel Amor. Lachie also re-entered the villa as part of Hotel Amor."
+      ],
+      [
+        "Coupling",
+        "On Day 16, the original islanders who went to Hotel Amor had to decide to stick with their original partner, or twist with their Hotel Amor partner. Phoebe stuck with Oli, and Jack remained with Sammi. Amanda twisted with Adz, Keanu coupled up with Heidi, and Nat chose to twist with Lachie. This left Jai, Mackaela, Jordan, Ava, and Reiss single."
+      ],
+      [
+        "Challenges",
+        ""
+      ],
+      [
+        "Dates",
+        "On Day 15, Alyssa, Amanda, and Phoebe received a power move from Claudia and Austen to leave the villa and go on dates with Adz and Jai. The boys got to speed date all three girls before deciding who to bring to Hotel Amor with them. Adz chose Amanda, and Jai picked Phoebe. Lachie also picked Nat to enter Hotel Amor with him."
+      ],
+      [
+        "Exits",
+        ""
+      ]
+    ]
+  },
+  {
+    "index": 3,
+    "rows": [
+      [
+        "Week",
+        "Episode",
+        "Original release date",
+        "Day(s)"
+      ],
+      [
+        "1",
+        "1",
+        "26 October 2026",
+        "Monday",
+        "Day 1"
+      ],
+      [
+        "2",
+        "27 October 2026",
+        "Tuesday",
+        "Days 1\u20132"
+      ],
+      [
+        "3",
+        "28 October 2026",
+        "Wednesday",
+        "Days 2\u20133"
+      ],
+      [
+        "4",
+        "29 October 2026",
+        "Thursday",
+        "Day 3"
+      ],
+      [
+        "2",
+        "5",
+        "2 November 2026",
+        "Monday",
+        "Days 3\u20134"
+      ],
+      [
+        "6",
+        "3 November 2026",
+        "Tuesday",
+        "Days 4\u20135"
+      ],
+      [
+        "7",
+        "4 November 2026",
+        "Wednesday",
+        "Day 5"
+      ],
+      [
+        "8",
+        "5 November 2026",
+        "Thursday",
+        "Days 5\u20136"
+      ],
+      [
+        "3",
+        "9",
+        "9 November 2026",
+        "Monday",
+        "Day 6"
+      ],
+      [
+        "10",
+        "10 November 2026",
+        "Tuesday",
+        "Days 7\u20138"
+      ],
+      [
+        "11",
+        "11 November 2026",
+        "Wednesday",
+        "Day 8"
+      ],
+      [
+        "12",
+        "12 November 2026",
+        "Thursday",
+        "Day 9"
+      ],
+      [
+        "4",
+        "13",
+        "16 November 2026",
+        "Monday",
+        "Days 9\u201310"
+      ],
+      [
+        "14",
+        "17 November 2026",
+        "Tuesday",
+        "Days 10\u201311"
+      ],
+      [
+        "15",
+        "18 November 2026",
+        "Wednesday",
+        "Day 11"
+      ],
+      [
+        "16",
+        "19 November 2026",
+        "Thursday",
+        "Days 11\u201312"
+      ],
+      [
+        "5",
+        "17",
+        "23 November 2026",
+        "Monday",
+        "Days 12\u201313"
+      ],
+      [
+        "18",
+        "24 November 2026",
+        "Tuesday",
+        "Day 14"
+      ],
+      [
+        "19",
+        "25 November 2026",
+        "Wednesday",
+        "Days 14\u201315"
+      ],
+      [
+        "20",
+        "26 November 2026",
+        "Thursday",
+        "Days 15\u201316"
+      ],
+      [
+        "6",
+        "21",
+        "30 November 2026",
+        "Monday",
+        "Day 16"
+      ],
+      [
+        "22",
+        "1 December 2026",
+        "Tuesday",
+        "Day 17"
+      ],
+      [
+        "23",
+        "2 December 2026",
+        "Wednesday",
+        "Days 17\u201318"
+      ],
+      [
+        "24",
+        "3 December 2026",
+        "Thursday",
+        "Days 18\u201319"
+      ],
+      [
+        "7",
+        "25",
+        "7 December 2026",
+        "Monday",
+        ""
+      ],
+      [
+        "26",
+        "8 December 2026",
+        "Tuesday",
+        ""
+      ],
+      [
+        "27",
+        "9 December 2026",
+        "Wednesday",
+        ""
+      ],
+      [
+        "28",
+        "10 December 2026",
+        "Thursday",
+        ""
+      ],
+      [
+        "8",
+        "29",
+        "14 December 2026",
+        "Monday",
+        ""
+      ],
+      [
+        "30",
+        "16 December 2026",
+        "Wednesday",
+        "Reunion"
+      ]
+    ]
+  }
+]

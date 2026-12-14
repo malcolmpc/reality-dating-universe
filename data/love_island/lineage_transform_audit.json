@@ -1,0 +1,314 @@
+{
+  "build_au_s8_db.py": {
+    "defs": [
+      "extract_day_num",
+      "normalize_short_name",
+      "clean_status",
+      "load_au_s8"
+    ],
+    "snippets": [
+      "import sqlite3",
+      "DB_PATH = Path(\"data/love_island/love_island.sqlite\")",
+      "def normalize_short_name(full_or_grid_name: str) -> str:",
+      "conn = sqlite3.connect(DB_PATH)",
+      "conn.execute(\"DELETE FROM islanders WHERE franchise = 'AU' AND season = ?\", (season,))",
+      "conn.execute(\"DELETE FROM coupling_events WHERE franchise = 'AU' AND season = ?\", (season,))",
+      "conn.execute(\"DELETE FROM episodes WHERE franchise = 'AU' AND season = ?\", (season,))",
+      "short_name = normalize_short_name(full_name)",
+      "known_islanders.add(short_name.lower())",
+      "conn.execute(",
+      "INSERT INTO islanders (",
+      "season, full_name, short_name, age, hometown,",
+      "season, full_name, short_name, age, hometown,",
+      "isl_short = normalize_short_name(raw_name)",
+      "cand = normalize_short_name(cell_text)",
+      "conn.execute(",
+      "INSERT INTO coupling_events (",
+      "islander_short_name, partner_short_name, state_code, raw_cell_text, franchise",
+      "# 3. Episodes (Table 3)",
+      "airdate = r[2].strip()",
+      "airdate = r[1].strip()",
+      "conn.execute(",
+      "INSERT INTO episodes (",
+      "season, episode_number, airdate, title, summary, franchise",
+      "(season, ep_num, airdate, \"\", summary_text),"
+    ]
+  },
+  "build_s8_db.py": {
+    "defs": [
+      "clean_text",
+      "extract_day_num",
+      "classify_cell",
+      "load_episodes",
+      "load_islanders",
+      "load_coupling_grid",
+      "print_report",
+      "main"
+    ],
+    "snippets": [
+      "import sqlite3",
+      "EPISODES_PATH = DATA_DIR / \"love_island_usa_episodes.json\"",
+      "DB_PATH = DATA_DIR / \"love_island.sqlite\"",
+      "short_name TEXT NOT NULL,",
+      "islander_short_name TEXT NOT NULL,",
+      "partner_short_name TEXT,",
+      "UNIQUE(season, ceremony_order, islander_short_name)",
+      "CREATE TABLE IF NOT EXISTS episodes (",
+      "episode_id INTEGER PRIMARY KEY,",
+      "episode_number INTEGER,",
+      "airdate TEXT,",
+      "Returns (state_code, partner_short_name, outcome_tag).",
+      "def load_episodes(conn: sqlite3.Connection, season: int = 8) -> int:",
+      "if not EPISODES_PATH.exists():",
+      "payload = json.loads(EPISODES_PATH.read_text(encoding=\"utf-8\"))",
+      "for ep in payload.get(\"episodes\", []):",
+      "conn.execute(",
+      "INSERT OR REPLACE INTO episodes",
+      "(episode_id, season, episode_number, airdate, title, summary)",
+      "ep.get(\"airdate\"),",
+      "def load_islanders(conn: sqlite3.Connection, table0_rows: list[list[str]], season: int = 8) -> int:",
+      "short_name = full_name.split()[0]",
+      "conn.execute(",
+      "INSERT OR REPLACE INTO islanders",
+      "(season, full_name, short_name, age, hometown,"
+    ]
+  },
+  "episode_report.py": {
+    "defs": [
+      "load_wiki_episode_days",
+      "expand_day_range",
+      "count_active_islanders",
+      "build_report",
+      "write_csv",
+      "main"
+    ],
+    "snippets": [
+      "import sqlite3",
+      "DB_PATH = DATA_DIR / \"love_island.sqlite\"",
+      "CSV_OUT = DATA_DIR / \"s8_episode_report.csv\"",
+      "def load_wiki_episode_days(wiki_path: Path = WIKI_PATH) -> dict[int, str]:",
+      "\"\"\"Pulls episode_number -> Day(s) string from Table 3 if available.\"\"\"",
+      "ep_idx = next((i for i, h in enumerate(header) if \"no. in season\" in h or \"episode\" in h), 1)",
+      "days.update(range(start_d, end_d + 1))",
+      "def build_report(conn: sqlite3.Connection, season: int = 8) -> list[dict]:",
+      "wiki_days = load_wiki_episode_days()",
+      "events = conn.execute(",
+      "SELECT event_day, state_code, COUNT(DISTINCT islander_short_name)",
+      "islanders = conn.execute(",
+      "SELECT short_name, entry_day, exit_day",
+      "episodes = conn.execute(",
+      "SELECT episode_number, airdate, title, summary",
+      "FROM episodes",
+      "ORDER BY episode_number",
+      "for ep_num, airdate, title, summary in episodes:",
+      "claimed_days.update(unique_days)",
+      "\"episode\": ep_key,",
+      "\"airdate\": airdate or \"\",",
+      "conn = sqlite3.connect(DB_PATH)",
+      "print(f\"{'Ep':>3} {'Airdate':<10} {'Days':<10} {'Active':>6} {'Coupled':>7} {'Votes':>6} {'Dumped':>7} {'Title'}\")",
+      "f\"{r['episode']:>3} {r['airdate']:<10} {r['days'] or '-':<10} \""
+    ]
+  },
+  "episodes_grabber.py": {
+    "defs": [
+      "fetch_love_island"
+    ],
+    "snippets": [
+      "\"https://api.tvmaze.com/search/shows\",",
+      "# 2. Fetch all episodes (including specials like Aftersun)",
+      "episodes = requests.get(",
+      "f\"https://api.tvmaze.com/shows/{show_id}/episodes\",",
+      "\"episode_count\": len(episodes),",
+      "\"episodes\": episodes,",
+      "out_file = OUT_DIR / f\"{slug}_episodes.json\"",
+      "print(f\"Saved {len(episodes)} episodes for {show['name']} -> {out_file}\")"
+    ]
+  },
+  "export_web_data.py": {
+    "defs": [
+      "parse_day_span",
+      "extract_days",
+      "parse_week_number",
+      "normalize_short_name",
+      "load_au_s8_occupations",
+      "parse_storylines",
+      "parse_fandom_extended",
+      "export_franchise_data",
+      "main"
+    ],
+    "snippets": [
+      "import sqlite3",
+      "DB_PATH = Path(\"data/love_island/love_island.sqlite\")",
+      "4: \"Dates\",",
+      "def normalize_short_name(full_or_grid_name: str) -> str:",
+      "short_name = normalize_short_name(r[0])",
+      "if short_name and occupation:",
+      "occ_map[short_name.lower()] = occupation",
+      "conn = sqlite3.connect(DB_PATH)",
+      "conn.row_factory = sqlite3.Row",
+      "ep_rows = conn.execute(",
+      "SELECT episode_id, season, episode_number, airdate, title, summary, franchise",
+      "FROM episodes",
+      "ORDER BY episode_number ASC",
+      "episodes = []",
+      "episodes.append(item)",
+      "isl_cols = [col[1] for col in conn.execute(\"PRAGMA table_info(islanders)\").fetchall()]",
+      "raw_islanders = conn.execute(",
+      "SELECT islander_id, season, full_name, short_name, age, hometown{occ_select},",
+      "ORDER BY COALESCE(entry_day, 999), short_name ASC",
+      "item[\"occupation\"] = au_occ_map.get(str(item.get(\"short_name\", \"\")).lower())",
+      "for r in conn.execute(",
+      "islander_short_name, partner_short_name, state_code, raw_cell_text, franchise",
+      "(out_dir / \"episodes.json\").write_text(json.dumps(episodes, indent=2), encoding=\"utf-8\")",
+      "\"episodes\": len(episodes),",
+      "parser = argparse.ArgumentParser(description=\"Export Love Island SQLite data to static JSON.\")"
+    ]
+  },
+  "fetch_islander_photos.py": {
+    "defs": [
+      "api_get",
+      "clean_fandom_cdn_url",
+      "fetch_gallery_images",
+      "get_pageimage_for_title",
+      "fetch_islander_pageimage",
+      "extract_name_parts",
+      "match_gallery_to_islander",
+      "run_for_franchise",
+      "main"
+    ],
+    "snippets": [
+      "def fetch_islander_pageimage(full_name: str, short_name: str = \"\") -> str | None:",
+      "for query in (cleaned_full, f\"{short_name} Love Island\".strip()):",
+      "for candidate in titles:",
+      "url = get_pageimage_for_title(candidate)",
+      "short = re.sub(r\"\\s*\\[[^\\]]*\\]\", \"\", str(islander.get(\"short_name\", \"\"))).strip()",
+      "first_candidates = {",
+      "if any(re.search(rf\"(?<![a-z]){re.escape(fc)}(?![a-z])\", fname) for fc in first_candidates):",
+      "url = fetch_islander_pageimage(isl[\"full_name\"], isl.get(\"short_name\", \"\"))",
+      "slug = re.sub(r\"[^a-z0-9]+\", \"_\", isl[\"short_name\"].lower()).strip(\"_\")",
+      "\"short_name\": isl.get(\"short_name\"),",
+      "\"photo_url\": url,",
+      "out_path = DATA_DIR / f\"fandom_{fr.lower()}_s{season}_photos.json\"",
+      "print(f\"{fr} S{season}: matched {matched}/{len(islanders)} islander photos -> {out_path}\")",
+      "parser = argparse.ArgumentParser(description=\"Fetch Love Island cast photos from Fandom MediaWiki API.\")"
+    ]
+  },
+  "fetch_tvmaze_episodes.py": {
+    "defs": [
+      "api_get_json",
+      "strip_html",
+      "fetch_season_episodes",
+      "compare_with_wiki_episodes",
+      "main"
+    ],
+    "snippets": [
+      "def fetch_season_episodes(franchise: str, season: int) -> tuple[dict, list[dict]]:",
+      "show = api_get_json(f\"https://api.tvmaze.com/singlesearch/shows?q={quote(query)}\")",
+      "raise RuntimeError(f\"Could not find TVMaze show for {query}\")",
+      "raw_eps = api_get_json(f\"https://api.tvmaze.com/shows/{show['id']}/episodes\")",
+      "raise RuntimeError(f\"Unexpected episodes payload for show {show['id']}\")",
+      "\"tvmaze_id\": ep.get(\"id\"),",
+      "\"episode_number\": ep.get(\"number\"),",
+      "\"airdate\": ep.get(\"airdate\"),",
+      "\"tvmaze_url\": ep.get(\"url\"),",
+      "\"tvmaze_show_id\": show.get(\"id\"),",
+      "def compare_with_wiki_episodes(franchise: str, season: int, tv_eps: list[dict]) -> None:",
+      "wiki_path = WEB_DATA_ROOT / franchise.lower() / \"episodes.json\"",
+      "print(f\"  No local {wiki_path} found for comparison.\")",
+      "wiki_dates = {ep.get(\"airdate\") for ep in wiki_eps if ep.get(\"airdate\")}",
+      "tv_dates = {ep.get(\"airdate\") for ep in tv_eps if ep.get(\"airdate\")}",
+      "f\"  Wiki episodes: {len(wiki_eps)} (unique airdates: {len(wiki_dates)}) | \"",
+      "f\"TVMaze S{season}: {len(tv_eps)} (unique airdates: {len(tv_dates)})\"",
+      "print(f\"  Matched airdates: {len(wiki_dates & tv_dates)}\")",
+      "parser = argparse.ArgumentParser(description=\"Fetch TVMaze episode metadata for Love Island.\")",
+      "show_meta, eps = fetch_season_episodes(fr, args.season)",
+      "out_path = DATA_DIR / f\"tvmaze_{fr.lower()}_s{args.season}_episodes.json\"",
+      "payload = {\"show\": show_meta, \"episodes\": eps}",
+      "print(f\"{fr} S{args.season}: {show_meta['show_name']} (id={show_meta['tvmaze_show_id']}) -> {out_path}\")",
+      "compare_with_wiki_episodes(fr, args.season, eps)"
+    ]
+  },
+  "generate_project_state.py": {
+    "defs": [
+      "load_json",
+      "norm_date",
+      "summarize_franchise",
+      "main"
+    ],
+    "snippets": [
+      "from datetime import datetime, timezone",
+      "def norm_date(val: str | None) -> str | None:",
+      "return datetime.strptime(s, fmt).strftime(\"%Y-%m-%d\")",
+      "ep_rows = load_json(SITE_DATA / fr / \"episodes.json\", []) or []",
+      "tv_payload = load_json(DATA_DIR / f\"tvmaze_{fr}_s{season}_episodes.json\", {}) or {}",
+      "tv_rows = tv_payload.get(\"episodes\", tv_payload) if isinstance(tv_payload, dict) else (tv_payload or [])",
+      "photo_rows = load_json(DATA_DIR / f\"fandom_{fr}_s{season}_photos.json\", []) or []",
+      "wiki_dates = {norm_date(e.get(\"airdate\")) for e in ep_rows if norm_date(e.get(\"airdate\"))}",
+      "tv_dates = {norm_date(e.get(\"airdate\")) for e in tv_rows if norm_date(e.get(\"airdate\"))}",
+      "matched_dates = sorted(wiki_dates & tv_dates)",
+      "wiki_only = sorted(wiki_dates - tv_dates)",
+      "tv_only = sorted(tv_dates - wiki_dates)",
+      "photos_ok = sum(",
+      "for r in photo_rows",
+      "if r.get(\"photo_url\")",
+      "\"wiki_episodes\": len(ep_rows),",
+      "\"tvmaze_episodes\": len(tv_rows),",
+      "\"matched_dates\": len(matched_dates),",
+      "\"wiki_only_dates\": wiki_only,",
+      "\"tvmaze_only_dates\": tv_only,",
+      "\"photos_total\": len(photo_rows),",
+      "\"photos_ok\": photos_ok,",
+      "now_str = datetime.now(timezone.utc).strftime(\"%Y-%m-%d %H:%M UTC\")",
+      "* **Scope:** Multi-franchise *Love Island* (US & AU, currently Season 8) web data tracker combining SQLite core data and static JSON exports under `site/data/`.",
+      "| Franchise / Season | Wiki Episodes | TVMaze Episodes | Normalized Date Matches | Unmatched Dates | Cast Photos Cached |"
+    ]
+  },
+  "preview_tables.py": {
+    "defs": [
+      "esc",
+      "main"
+    ],
+    "snippets": []
+  },
+  "scrape_au_s8.py": {
+    "defs": [
+      "fetch_wiki_tables"
+    ],
+    "snippets": []
+  },
+  "scrape_wiki_tables.py": {
+    "defs": [
+      "clean_text",
+      "extract_tables",
+      "fetch_html",
+      "main"
+    ],
+    "snippets": []
+  },
+  "starter.py": {
+    "defs": [
+      "extract_season8_tables"
+    ],
+    "snippets": []
+  },
+  "update_file_map.py": {
+    "defs": [
+      "classify_path",
+      "scan_repo",
+      "build_markdown_block",
+      "main"
+    ],
+    "snippets": [
+      "from datetime import datetime, timezone",
+      "if rel_parts[-1].endswith((\".db\", \".sqlite\", \".sqlite3\")):",
+      "return \"SQLite Database\"",
+      "now = datetime.now(timezone.utc).strftime(\"%Y-%m-%d %H:%M UTC\")",
+      "MAP_JSON.write_text(json.dumps({\"scanned_at\": datetime.now(timezone.utc).isoformat(), \"entries\": entries}, indent=2), encoding=\"utf-8\")",
+      "updated = f\"{prefix}{block}{suffix}\"",
+      "updated = content.rstrip() + \"\\n\\n---\\n\\n\" + block + \"\\n\"",
+      "updated = \"# Love Island (US & AU) Tracker \u2014 Project State\\n\\n\" + block + \"\\n\"",
+      "STATE_FILE.write_text(updated, encoding=\"utf-8\")",
+      "print(f\"Updated {STATE_FILE} with {len(entries)} entries and wrote {MAP_JSON}\")"
+    ]
+  }
+}

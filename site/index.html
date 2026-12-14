@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reality Universe</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <h1>Reality Universe</h1>
+      <p class="universe-subtitle">Dating shows, cast, and live updates</p>
+    </div>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="./index.html">Home</a>
+      <a href="./people.html">People</a>
+      <a href="./shows.html">Shows</a>
+      <a href="./relationships.html">Relationships</a>
+    </nav>
+  </header>
+
+  <main class="site-main universe-view">
+    <section class="universe-hero">
+      <h2>Reality TV Dating Universe</h2>
+      <p class="universe-subtitle">Browse cast, shows, and pairings across the universe, or check the latest updates below.</p>
+    </section>
+
+    <section id="feed-section" class="universe-feed-section" aria-label="Latest Feed">
+      <div class="universe-feed-header">
+        <h3>Latest Updates</h3>
+        <span id="feed-meta" class="universe-muted"></span>
+      </div>
+      <div id="feed-list" class="universe-feed-list"></div>
+    </section>
+  </main>
+
+  <script type="module">
+    const listEl = document.getElementById("feed-list");
+    const metaEl = document.getElementById("feed-meta");
+
+    try {
+      const res = await fetch("./data/universe/feed.json", { cache: "no-store" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      const items = Array.isArray(data.items) ? data.items : [];
+
+      if (metaEl && data.generated_at_utc) {
+        metaEl.textContent = `${items.length} items · ${new Date(data.generated_at_utc).toLocaleString()}`;
+      }
+
+      listEl.innerHTML = items.length
+        ? items.slice(0, 10).map((item) => `
+            <article class="universe-feed-card">
+              <div class="universe-feed-meta-row">
+                <span class="universe-badge">${item.franchise_label || item.franchise || "Universe"}</span>
+                <span class="universe-feed-cat">${(item.category || "").replaceAll("_", " ")}</span>
+              </div>
+              <h4 class="universe-feed-title">
+                ${item.source_url ? `<a href="${item.source_url}" target="_blank" rel="noopener noreferrer">${item.headline || ""}</a>` : (item.headline || "")}
+              </h4>
+              ${item.summary ? `<p class="universe-feed-summary">${item.summary}</p>` : ""}
+              <span class="universe-feed-source">${item.source_label || ""}</span>
+            </article>
+          `).join("")
+        : `<p class="universe-muted">No feed items yet. Run fetch_universe_feed.py.</p>`;
+    } catch {
+      listEl.innerHTML = `<p class="universe-muted">Could not load ./data/universe/feed.json.</p>`;
+    }
+  </script>
+</body>
+</html>

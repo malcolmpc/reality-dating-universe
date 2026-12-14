@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "franchise": "US",
+    "season": 8,
+    "source": "fandom",
+    "couple": "Trinity and Bryce",
+    "islanders": [
+      "Trinity",
+      "Bryce"
+    ],
+    "status": "Together"
+  },
+  {
+    "id": 2,
+    "franchise": "US",
+    "season": 8,
+    "source": "fandom",
+    "couple": "Aniya and Carl",
+    "islanders": [
+      "Aniya",
+      "Carl"
+    ],
+    "status": "Split"
+  },
+  {
+    "id": 3,
+    "franchise": "US",
+    "season": 8,
+    "source": "fandom",
+    "couple": "Melanie and Sincere",
+    "islanders": [
+      "Melanie",
+      "Sincere"
+    ],
+    "status": "Together"
+  },
+  {
+    "id": 4,
+    "franchise": "US",
+    "season": 8,
+    "source": "fandom",
+    "couple": "Kayda and Zach",
+    "islanders": [
+      "Kayda",
+      "Zach"
+    ],
+    "status": "Together"
+  },
+  {
+    "id": 5,
+    "franchise": "US",
+    "season": 8,
+    "source": "fandom",
+    "couple": "Tierra and KC",
+    "islanders": [
+      "Tierra",
+      "KC"
+    ],
+    "status": "Together"
+  },
+  {
+    "id": 6,
+    "franchise": "US",
+    "season": 8,
+    "source": "fandom",
+    "couple": "Kenzie and Dylan",
+    "islanders": [
+      "Kenzie",
+      "Dylan"
+    ],
+    "status": "Together"
+  },
+  {
+    "id": 7,
+    "franchise": "US",
+    "season": 8,
+    "source": "fandom",
+    "couple": "Parmida and Corbin",
+    "islanders": [
+      "Parmida",
+      "Corbin"
+    ],
+    "status": "Split"
+  }
+]

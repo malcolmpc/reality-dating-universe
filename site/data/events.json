@@ -1,0 +1,4422 @@
+[
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Aniya",
+    "partner_short_name": "KC",
+    "state_code": "COUPLED",
+    "raw_cell_text": "KC"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": "Sean",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Sean"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Bryce",
+    "partner_short_name": "Trinity",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Trinity"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Caleb",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Corbin",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Dylan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Gal",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Jen",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "KC",
+    "partner_short_name": "Aniya",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Aniya"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Kayda",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": "Zach",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Zach"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Melanie",
+    "partner_short_name": "Sincere",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Sincere"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Parmida",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Sean",
+    "partner_short_name": "Beatriz",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Beatriz"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Sincere",
+    "partner_short_name": "Melanie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Melanie"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Sol",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Tierra",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Trinity",
+    "partner_short_name": "Bryce",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Bryce"
+  },
+  {
+    "ceremony_order": 1,
+    "week_label": "Week 1",
+    "day_label": "Day 1",
+    "event_day": 1,
+    "islander_short_name": "Zach",
+    "partner_short_name": "Kenzie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Kenzie"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Aniya",
+    "partner_short_name": "KC",
+    "state_code": "COUPLED",
+    "raw_cell_text": "KC"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": "Gabriel",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Gabriel"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Bryce",
+    "partner_short_name": "Trinity",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Trinity"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Caleb",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Corbin",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Dylan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": "Beatriz",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Beatriz"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Gal",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Jen",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "KC",
+    "partner_short_name": "Aniya",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Aniya"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Kayda",
+    "partner_short_name": "Zach",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Zach"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": null,
+    "state_code": "SINGLE",
+    "raw_cell_text": "Single"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Melanie",
+    "partner_short_name": "Sincere",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Sincere"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Parmida",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "SINGLE",
+    "raw_cell_text": "Single"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Sincere",
+    "partner_short_name": "Melanie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Melanie"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Sol",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Tierra",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Trinity",
+    "partner_short_name": "Bryce",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Bryce"
+  },
+  {
+    "ceremony_order": 2,
+    "week_label": "Week 1",
+    "day_label": "Day 3",
+    "event_day": 3,
+    "islander_short_name": "Zach",
+    "partner_short_name": "Kayda",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Kayda"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Aniya",
+    "partner_short_name": "KC",
+    "state_code": "COUPLED",
+    "raw_cell_text": "KC"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": "Gabriel",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Gabriel"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Bryce",
+    "partner_short_name": "Trinity",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Trinity"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Caleb",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Corbin",
+    "partner_short_name": "Kenzie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Kenzie"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Dylan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": "Beatriz",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Beatriz"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Gal",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Jen",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "KC",
+    "partner_short_name": "Aniya",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Aniya"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Kayda",
+    "partner_short_name": "Zach",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Zach"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": "Corbin",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Corbin"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Melanie",
+    "partner_short_name": "Sincere",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Sincere"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Parmida",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "SINGLE",
+    "raw_cell_text": "Single"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Sincere",
+    "partner_short_name": "Melanie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Melanie"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Sol",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Tierra",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Trinity",
+    "partner_short_name": "Bryce",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Bryce"
+  },
+  {
+    "ceremony_order": 3,
+    "week_label": "Week 1",
+    "day_label": "Day 6",
+    "event_day": 6,
+    "islander_short_name": "Zach",
+    "partner_short_name": "Kayda",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Kayda"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Aniya",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Bryce",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Caleb",
+    "partner_short_name": "Kenzie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Kenzie"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Corbin",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Melanie to save"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Dylan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": "Jen",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Jen"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Gal",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Jen",
+    "partner_short_name": "Gabriel",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Gabriel"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "KC",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Kayda",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": "Caleb",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Caleb"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Melanie",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Parmida",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 6,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 6)"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Sincere",
+    "partner_short_name": "Sol",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Sol"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Sol",
+    "partner_short_name": "Sincere",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Sincere"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Tierra",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Trinity",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 4,
+    "week_label": "Week 2",
+    "day_label": "Day 10",
+    "event_day": 10,
+    "islander_short_name": "Zach",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Aniya",
+    "partner_short_name": "KC",
+    "state_code": "COUPLED",
+    "raw_cell_text": "KC"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 10,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 10)"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Bryce",
+    "partner_short_name": "Trinity",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Trinity"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Caleb",
+    "partner_short_name": "Sol",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Sol"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Corbin",
+    "partner_short_name": "Kenzie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Kenzie"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Dylan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": "Jen",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Jen"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Gal",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Jen",
+    "partner_short_name": "Gabriel",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Gabriel"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "KC",
+    "partner_short_name": "Aniya",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Aniya"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Kayda",
+    "partner_short_name": "Zach",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Zach"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": "Corbin",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Corbin"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Melanie",
+    "partner_short_name": "Sincere",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Sincere"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Parmida",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 6,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 6)"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Sincere",
+    "partner_short_name": "Melanie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Melanie"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Sol",
+    "partner_short_name": "Caleb",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Caleb"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Tierra",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Trinity",
+    "partner_short_name": "Bryce",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Bryce"
+  },
+  {
+    "ceremony_order": 5,
+    "week_label": "Week 2",
+    "day_label": "Day 13",
+    "event_day": 13,
+    "islander_short_name": "Zach",
+    "partner_short_name": "Kayda",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Kayda"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Aniya",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 10,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 10)"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Bryce",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Caleb",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Corbin",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Dylan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Gal",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Jen",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "KC",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Kayda",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Melanie",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Parmida",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 6,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 6)"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Sincere",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Sol",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Tierra",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "NOT_IN_VILLA",
+    "raw_cell_text": "Not in Villa"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Trinity",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 6,
+    "week_label": "Week 2",
+    "day_label": "Day 14",
+    "event_day": 14,
+    "islander_short_name": "Zach",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Aniya",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 10,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 10)"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Bryce",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Caleb",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Corbin",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Dylan",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 14,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Gal",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Jen",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "KC",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Kayda",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Melanie",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Parmida",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 6,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 6)"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Sincere",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 14,
+    "islander_short_name": "Sol",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Tierra",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Trinity",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 7,
+    "week_label": "Week 3",
+    "day_label": "Day 17",
+    "event_day": 17,
+    "islander_short_name": "Zach",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Safe"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 19,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "REMOVED",
+    "raw_cell_text": "Removed (Day 19)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Aniya",
+    "partner_short_name": null,
+    "state_code": "SINGLE",
+    "raw_cell_text": "Single"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 10,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 10)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Bryce",
+    "partner_short_name": "Trinity",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Trinity"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Caleb",
+    "partner_short_name": "Jaiden",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Jaiden"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 17,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "SINGLE",
+    "raw_cell_text": "Single"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Corbin",
+    "partner_short_name": "Parmida",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Parmida"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "SINGLE",
+    "raw_cell_text": "Single"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Dylan",
+    "partner_short_name": "Kenzie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Kenzie"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 14,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Gal",
+    "partner_short_name": "Jen",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Jen"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": "Caleb",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Caleb"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Jen",
+    "partner_short_name": "Gal",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Gal"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "KC",
+    "partner_short_name": "Tierra",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Tierra"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Kayda",
+    "partner_short_name": "Zach",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Zach"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": "Dylan",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Dylan"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 17,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 17,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Melanie",
+    "partner_short_name": "Sincere",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Sincere"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Parmida",
+    "partner_short_name": "Corbin",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Corbin"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "SINGLE",
+    "raw_cell_text": "Single"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 17,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 6,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 6)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Sincere",
+    "partner_short_name": "Melanie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Melanie"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 14,
+    "islander_short_name": "Sol",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "SINGLE",
+    "raw_cell_text": "Single"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Tierra",
+    "partner_short_name": "KC",
+    "state_code": "COUPLED",
+    "raw_cell_text": "KC"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 17,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 17,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Trinity",
+    "partner_short_name": "Bryce",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Bryce"
+  },
+  {
+    "ceremony_order": 8,
+    "week_label": "Week 3",
+    "day_label": "Day 20",
+    "event_day": 20,
+    "islander_short_name": "Zach",
+    "partner_short_name": "Kayda",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Kayda"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 19,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "REMOVED",
+    "raw_cell_text": "Removed (Day 19)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Amora",
+    "partner_short_name": "Gal",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Gal"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Aniya",
+    "partner_short_name": "Carl",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Carl"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 10,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 10)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Bryce",
+    "partner_short_name": "Trinity",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Trinity"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Caleb",
+    "partner_short_name": "Jaiden",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Jaiden"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Carl",
+    "partner_short_name": "Aniya",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Aniya"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 20,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Corbin",
+    "partner_short_name": "Parmida",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Parmida"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 20,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Dylan",
+    "partner_short_name": "Kenzie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Kenzie"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 14,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Gal",
+    "partner_short_name": "Amora",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Amora"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": "Caleb",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Caleb"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Jen",
+    "partner_short_name": null,
+    "state_code": "SINGLE",
+    "raw_cell_text": "Single"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "KC",
+    "partner_short_name": "Tierra",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Tierra"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Kayda",
+    "partner_short_name": "Zach",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Zach"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": "Dylan",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Dylan"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Melanie",
+    "partner_short_name": "Sincere",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Sincere"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Parmida",
+    "partner_short_name": "Corbin",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Corbin"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 20,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 6,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 6)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Sincere",
+    "partner_short_name": "Melanie",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Melanie"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 14,
+    "islander_short_name": "Sol",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 20,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Tierra",
+    "partner_short_name": "KC",
+    "state_code": "COUPLED",
+    "raw_cell_text": "KC"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Trinity",
+    "partner_short_name": "Bryce",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Bryce"
+  },
+  {
+    "ceremony_order": 9,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Zach",
+    "partner_short_name": "Kayda",
+    "state_code": "COUPLED",
+    "raw_cell_text": "Kayda"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 19,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "REMOVED",
+    "raw_cell_text": "Removed (Day 19)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Caleb & Jaiden Melanie & Sincere to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Aniya",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Caleb & Jaiden to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 10,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 10)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Bryce",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Caleb & Jaiden to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Caleb",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Dylan & Kenzie to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Caleb & Jaiden to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 20,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Corbin",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Melanie & Sincere to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 20,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Dylan",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Parmida & Corbin to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 14,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Gal",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Caleb & Jaiden Melanie & Sincere to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Dylan & Kenzie to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Jen",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "KC",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Dylan & Kenzie to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Kayda",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Caleb & Jaiden to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Parmida & Corbin to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Melanie",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Dylan & Kenzie to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Parmida",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Melanie & Sincere to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 20,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 6,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 6)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Sincere",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Dylan & Kenzie to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 14,
+    "islander_short_name": "Sol",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 20,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Tierra",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Dylan & Kenzie to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 17,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Trinity",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Caleb & Jaiden to dump"
+  },
+  {
+    "ceremony_order": 10,
+    "week_label": "Week 4",
+    "day_label": "Day 25",
+    "event_day": 25,
+    "islander_short_name": "Zach",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Amora & Gal Caleb & Jaiden to dump"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 19,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "REMOVED",
+    "raw_cell_text": "Removed (Day 19)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 25,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Re-dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Aniya",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Kayda & Zach to save"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 10,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 10)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Bryce",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Kayda & Zach to save"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 25,
+    "islander_short_name": "Caleb",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Kayda & Zach to save"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 17,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 20,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Corbin",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 20,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Dylan",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Kayda & Zach to save"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 14,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 25,
+    "islander_short_name": "Gal",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 25,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 25,
+    "islander_short_name": "Jen",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "KC",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Parmida & Corbin to save"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Kayda",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Kayda & Zach to save"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 17,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 17,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Melanie",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Kayda & Zach to save"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Parmida",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 20,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 17,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 6,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 6)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Sincere",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Kayda & Zach to save"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 14,
+    "islander_short_name": "Sol",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 20,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Tierra",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Parmida & Corbin to save"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 17,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 17,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Trinity",
+    "partner_short_name": null,
+    "state_code": "VOTE_ACTION",
+    "raw_cell_text": "Kayda & Zach to save"
+  },
+  {
+    "ceremony_order": 11,
+    "week_label": "Week 4",
+    "day_label": "Day 26",
+    "event_day": 26,
+    "islander_short_name": "Zach",
+    "partner_short_name": null,
+    "state_code": "SAFE_HOLD",
+    "raw_cell_text": "Vulnerable"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 19,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "REMOVED",
+    "raw_cell_text": "Removed (Day 19)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 25,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Re-dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "Aniya",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Finalist"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 10,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 10)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "Bryce",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Finalist"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 25,
+    "islander_short_name": "Caleb",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Finalist"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 17,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 20,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 26,
+    "islander_short_name": "Corbin",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 26)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 20,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "Dylan",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Eliminated"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 14,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 25,
+    "islander_short_name": "Gal",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 25,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 25,
+    "islander_short_name": "Jen",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "KC",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Eliminated"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "Kayda",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Finalist"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Eliminated"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 17,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 17,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "Melanie",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Finalist"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 26,
+    "islander_short_name": "Parmida",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 26)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 20,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 17,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 6,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 6)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "Sincere",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Finalist"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 14,
+    "islander_short_name": "Sol",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 20,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "Tierra",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Eliminated"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 17,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 17,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "Trinity",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Finalist"
+  },
+  {
+    "ceremony_order": 12,
+    "week_label": "Week 5",
+    "day_label": "Day 30",
+    "event_day": 30,
+    "islander_short_name": "Zach",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Finalist"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 19,
+    "islander_short_name": "Alannah",
+    "partner_short_name": null,
+    "state_code": "REMOVED",
+    "raw_cell_text": "Removed (Day 19)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 25,
+    "islander_short_name": "Amora",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Re-dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": null,
+    "islander_short_name": "Aniya",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Runner-up (Day 32)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 10,
+    "islander_short_name": "Beatriz",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 10)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": null,
+    "islander_short_name": "Bryce",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Winner (Day 32)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 25,
+    "islander_short_name": "Caleb",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": null,
+    "islander_short_name": "Carl",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Runner-up (Day 32)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 17,
+    "islander_short_name": "Chandlar",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 20,
+    "islander_short_name": "Chay",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 26,
+    "islander_short_name": "Corbin",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 26)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 20,
+    "islander_short_name": "Corey",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 30,
+    "islander_short_name": "Dylan",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 30)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 14,
+    "islander_short_name": "Gabriel",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 25,
+    "islander_short_name": "Gal",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 25,
+    "islander_short_name": "Jaiden",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 25,
+    "islander_short_name": "Jen",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 25)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 30,
+    "islander_short_name": "KC",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 30)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": null,
+    "islander_short_name": "Kayda",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Fourth place (Day 32)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 30,
+    "islander_short_name": "Kenzie",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 30)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 17,
+    "islander_short_name": "Keyon",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 17,
+    "islander_short_name": "Kyle",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": null,
+    "islander_short_name": "Melanie",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Third place (Day 32)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 26,
+    "islander_short_name": "Parmida",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 26)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 20,
+    "islander_short_name": "Ronnie",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 17,
+    "islander_short_name": "Ryan",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 6,
+    "islander_short_name": "Sean",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 6)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": null,
+    "islander_short_name": "Sincere",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Third place (Day 32)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 14,
+    "islander_short_name": "Sol",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 14)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 20,
+    "islander_short_name": "Sydney",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 20)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 30,
+    "islander_short_name": "Tierra",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 30)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 17,
+    "islander_short_name": "Tino",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": 17,
+    "islander_short_name": "Trae",
+    "partner_short_name": null,
+    "state_code": "DUMPED",
+    "raw_cell_text": "Dumped (Day 17)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": null,
+    "islander_short_name": "Trinity",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Winner (Day 32)"
+  },
+  {
+    "ceremony_order": 13,
+    "week_label": "Final",
+    "day_label": "Final",
+    "event_day": null,
+    "islander_short_name": "Zach",
+    "partner_short_name": null,
+    "state_code": "FINALIST",
+    "raw_cell_text": "Fourth place (Day 32)"
+  }
+]

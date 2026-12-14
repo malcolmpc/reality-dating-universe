@@ -1,0 +1,44 @@
+{
+  "medallion_layer": "gold",
+  "franchise": "US",
+  "season": 8,
+  "built_at_utc": "2026-12-09T00:10:05.157636+00:00",
+  "row_counts": {
+    "episodes": 36,
+    "islanders": 34,
+    "events": 442,
+    "storylines": 0,
+    "fandom_storylines": 17,
+    "fandom_final_couples": 7,
+    "coupling_pairs": 19,
+    "partner_transitions": 17
+  },
+  "validation": {
+    "passed": true,
+    "warnings": [],
+    "null_rates": {
+      "episodes_airdate_iso_nulls": 0,
+      "episodes_tvmaze_pending": 0,
+      "islanders_portrait_nulls": 0,
+      "islanders_occupation_nulls": 34
+    }
+  },
+  "upstream_lineage": {
+    "sqlite_db": {
+      "path": "data/love_island/love_island.sqlite",
+      "sha256": "02febc4328e9a0eb7c5386ca210207028d2025883c4e198068bb3ba0e86ecbab"
+    },
+    "tvmaze_episodes": {
+      "path": "data/love_island/tvmaze_us_s8_episodes.json",
+      "sha256": "eabe0b19e51b3a0129c6112580546866e516ef501ed7a6f1770e53ed10a2674a"
+    },
+    "fandom_photos": {
+      "path": "data/love_island/fandom_us_s8_photos.json",
+      "sha256": "1ea719455d57ed708f1d161aaa8ff6a5516441490167ba11f8524d2124282a5a"
+    },
+    "wiki_or_fandom_tables": {
+      "path": "data/love_island/fandom_us_s8_tables.json",
+      "sha256": "834ab6e6d69c619982cad3e121745ed17e616913f2362db37e916c9a60a3fb48"
+    }
+  }
+}

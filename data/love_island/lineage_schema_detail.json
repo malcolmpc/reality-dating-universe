@@ -1,0 +1,156 @@
+{
+  "sqlite": {
+    "islanders": "CREATE TABLE islanders (\n    islander_id INTEGER PRIMARY KEY AUTOINCREMENT,\n    season INTEGER NOT NULL,\n    full_name TEXT NOT NULL,\n    short_name TEXT NOT NULL,\n    age INTEGER,\n    hometown TEXT,\n    entered_raw TEXT,\n    exited_raw TEXT,\n    entry_day INTEGER,\n    exit_day INTEGER,\n    outcome_status TEXT, franchise TEXT NOT NULL DEFAULT 'US',\n    UNIQUE(season, full_name)\n)",
+    "sqlite_sequence": "CREATE TABLE sqlite_sequence(name,seq)",
+    "coupling_events": "CREATE TABLE coupling_events (\n    event_id INTEGER PRIMARY KEY AUTOINCREMENT,\n    season INTEGER NOT NULL,\n    ceremony_order INTEGER NOT NULL,\n    week_label TEXT NOT NULL,\n    day_label TEXT NOT NULL,\n    event_day INTEGER,\n    islander_short_name TEXT NOT NULL,\n    partner_short_name TEXT,\n    state_code TEXT NOT NULL, -- COUPLED, SAFE_HOLD, SINGLE, VOTE_ACTION, FINALIST, DUMPED, REMOVED, NOT_IN_VILLA\n    raw_cell_text TEXT NOT NULL, franchise TEXT NOT NULL DEFAULT 'US',\n    UNIQUE(season, ceremony_order, islander_short_name)\n)",
+    "episodes": "CREATE TABLE episodes (\n    episode_id INTEGER PRIMARY KEY,\n    season INTEGER NOT NULL,\n    episode_number INTEGER,\n    airdate TEXT,\n    title TEXT,\n    summary TEXT\n, franchise TEXT NOT NULL DEFAULT 'US')"
+  },
+  "site_json_all_keys": {
+    "site/data/au/episodes.json": [
+      "airdate",
+      "days",
+      "episode_id",
+      "episode_number",
+      "franchise",
+      "season",
+      "summary",
+      "title"
+    ],
+    "site/data/au/events.json": [
+      "ceremony_order",
+      "day_label",
+      "event_day",
+      "event_id",
+      "franchise",
+      "islander_short_name",
+      "partner_short_name",
+      "raw_cell_text",
+      "season",
+      "state_code",
+      "week_label"
+    ],
+    "site/data/au/fandom_final_couples.json": [],
+    "site/data/au/fandom_storylines.json": [],
+    "site/data/au/islanders.json": [
+      "age",
+      "entered_raw",
+      "entry_day",
+      "exit_day",
+      "exited_raw",
+      "franchise",
+      "full_name",
+      "hometown",
+      "islander_id",
+      "occupation",
+      "outcome_status",
+      "season",
+      "short_name"
+    ],
+    "site/data/au/storylines.json": [
+      "category",
+      "days",
+      "franchise",
+      "id",
+      "season",
+      "source",
+      "source_row",
+      "summary",
+      "week_label",
+      "week_number"
+    ],
+    "site/data/episodes.json": [
+      "active_islanders",
+      "airdate",
+      "coupled",
+      "days",
+      "dumped",
+      "episode",
+      "title",
+      "votes"
+    ],
+    "site/data/events.json": [
+      "ceremony_order",
+      "day_label",
+      "event_day",
+      "islander_short_name",
+      "partner_short_name",
+      "raw_cell_text",
+      "state_code",
+      "week_label"
+    ],
+    "site/data/islanders.json": [
+      "age",
+      "entered_raw",
+      "entry_day",
+      "exit_day",
+      "exited_raw",
+      "full_name",
+      "hometown",
+      "islander_id",
+      "outcome_status",
+      "season",
+      "short_name"
+    ],
+    "site/data/us/episodes.json": [
+      "airdate",
+      "days",
+      "episode_id",
+      "episode_number",
+      "franchise",
+      "season",
+      "summary",
+      "title"
+    ],
+    "site/data/us/events.json": [
+      "ceremony_order",
+      "day_label",
+      "event_day",
+      "event_id",
+      "franchise",
+      "islander_short_name",
+      "partner_short_name",
+      "raw_cell_text",
+      "season",
+      "state_code",
+      "week_label"
+    ],
+    "site/data/us/fandom_final_couples.json": [
+      "couple",
+      "franchise",
+      "id",
+      "islanders",
+      "season",
+      "source",
+      "status"
+    ],
+    "site/data/us/fandom_storylines.json": [
+      "category",
+      "days",
+      "franchise",
+      "id",
+      "season",
+      "source",
+      "source_row",
+      "summary",
+      "table_index",
+      "week_label",
+      "week_number"
+    ],
+    "site/data/us/islanders.json": [
+      "age",
+      "entered_raw",
+      "entry_day",
+      "exit_day",
+      "exited_raw",
+      "franchise",
+      "full_name",
+      "hometown",
+      "islander_id",
+      "occupation",
+      "outcome_status",
+      "season",
+      "short_name"
+    ],
+    "site/data/us/storylines.json": []
+  }
+}

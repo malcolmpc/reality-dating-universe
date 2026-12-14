@@ -1,0 +1,3294 @@
+{
+  "generated_at_utc": "2026-12-10T04:56:44.722508+00:00",
+  "total_people": 338,
+  "stats": {
+    "reused_exact": 56,
+    "reused_short_fallback": 11,
+    "fetched": 101,
+    "cached": 127,
+    "missing": 43
+  },
+  "people": {
+    "aj-blount": {
+      "person_id": "aj-blount",
+      "full_name": "AJ Blount",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "aanu": {
+      "person_id": "aanu",
+      "full_name": "Aanu",
+      "photo_url": "./assets/universe/aanu.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "aaron-murrell": {
+      "person_id": "aaron-murrell",
+      "full_name": "Aaron Murrell",
+      "photo_url": "./assets/universe/aaron-murrell.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Aaron_Murrell",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "abbey-humphreys": {
+      "person_id": "abbey-humphreys",
+      "full_name": "Abbey Humphreys",
+      "photo_url": "./assets/universe/abbey-humphreys.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Abbey",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "abhishek-chatterjee": {
+      "person_id": "abhishek-chatterjee",
+      "full_name": "Abhishek Chatterjee",
+      "photo_url": "./assets/universe/abhishek-chatterjee.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Abhishek_Chatterjee",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:36:13.012328+00:00"
+    },
+    "adonijah-adz-allen": {
+      "person_id": "adonijah-adz-allen",
+      "full_name": "Adonijah \"Adz\" Allen",
+      "photo_url": "./assets/islanders/au/s8_adz.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ajay-cheema": {
+      "person_id": "ajay-cheema",
+      "full_name": "Ajay Cheema",
+      "photo_url": "./assets/universe/ajay-cheema.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Ajay_Cheema",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "alannah-keyser": {
+      "person_id": "alannah-keyser",
+      "full_name": "Alannah Keyser",
+      "photo_url": "./assets/islanders/us/s8_alannah.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "alara-taneri": {
+      "person_id": "alara-taneri",
+      "full_name": "Alara Taneri",
+      "photo_url": "./assets/universe/alara-taneri.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Dated_and_Related",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "alex": {
+      "person_id": "alex",
+      "full_name": "Alex",
+      "photo_url": "./assets/universe/alex.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Alex",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "alex-begyinah": {
+      "person_id": "alex-begyinah",
+      "full_name": "Alex Begyinah",
+      "photo_url": "./assets/universe/alex-begyinah.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "alex-chapman": {
+      "person_id": "alex-chapman",
+      "full_name": "Alex Chapman",
+      "photo_url": "./assets/universe/alex-chapman.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Orange_Is_the_New_Black",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "alex-zamora": {
+      "person_id": "alex-zamora",
+      "full_name": "Alex Zamora",
+      "photo_url": "./assets/universe/alex-zamora.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Pact_of_Silence",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "alexa-alfia": {
+      "person_id": "alexa-alfia",
+      "full_name": "Alexa Alfia",
+      "photo_url": "./assets/universe/alexa-alfia.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Alexa_Alfia",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "alexis-maloney": {
+      "person_id": "alexis-maloney",
+      "full_name": "Alexis Maloney",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "alison-ogden": {
+      "person_id": "alison-ogden",
+      "full_name": "Alison Ogden",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ally-lewber": {
+      "person_id": "ally-lewber",
+      "full_name": "Ally Lewber",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "alyssa-grech": {
+      "person_id": "alyssa-grech",
+      "full_name": "Alyssa Grech",
+      "photo_url": "./assets/islanders/au/s8_alyssa.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "amanda-boue": {
+      "person_id": "amanda-boue",
+      "full_name": "Amanda Boue",
+      "photo_url": "./assets/islanders/au/s8_amanda.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "amber-desiree-smith": {
+      "person_id": "amber-desiree-smith",
+      "full_name": "Amber Desiree Smith",
+      "photo_url": "./assets/universe/amber-desiree-smith.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Amber_Smith",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "amber-pike": {
+      "person_id": "amber-pike",
+      "full_name": "Amber Pike",
+      "photo_url": "./assets/universe/amber-pike.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Amber_Pike",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "amora-robinson": {
+      "person_id": "amora-robinson",
+      "full_name": "Amora Robinson",
+      "photo_url": "./assets/islanders/us/s8_amora.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "amy-jane": {
+      "person_id": "amy-jane",
+      "full_name": "Amy Jane",
+      "photo_url": "./assets/universe/amy-jane.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Amy_Jane",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "aniya-harvey": {
+      "person_id": "aniya-harvey",
+      "full_name": "Aniya Harvey",
+      "photo_url": "./assets/islanders/us/s8_aniya.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "anne-sophie-petit-frere": {
+      "person_id": "anne-sophie-petit-frere",
+      "full_name": "Anne-Sophie Petit-Frere",
+      "photo_url": "./assets/universe/anne-sophie-petit-frere.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Selling_Tampa",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "antonio-mattei": {
+      "person_id": "antonio-mattei",
+      "full_name": "Antonio Mattei",
+      "photo_url": "./assets/universe/antonio-mattei.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Zero",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "april-marie": {
+      "person_id": "april-marie",
+      "full_name": "April Marie",
+      "photo_url": "./assets/universe/april-marie.webp",
+      "source_url": "https://netflix.fandom.com/wiki/After_Maria",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "aria": {
+      "person_id": "aria",
+      "full_name": "Aria",
+      "photo_url": "./assets/universe/aria.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Aria",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "ashleigh-berry": {
+      "person_id": "ashleigh-berry",
+      "full_name": "Ashleigh Berry",
+      "photo_url": "./assets/universe/ashleigh-berry.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Ashleigh_Berry",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "ashley": {
+      "person_id": "ashley",
+      "full_name": "Ashley",
+      "photo_url": "./assets/universe/ashley.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Ashley_Redfield",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ashley-johnson": {
+      "person_id": "ashley-johnson",
+      "full_name": "Ashley Johnson",
+      "photo_url": "./assets/universe/ashley-johnson.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Ashley_Johnson",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "aussie-chau": {
+      "person_id": "aussie-chau",
+      "full_name": "Aussie Chau",
+      "photo_url": "./assets/universe/aussie-chau.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Inside_the_Mind_of_a_Dog",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ava-toulson": {
+      "person_id": "ava-toulson",
+      "full_name": "Ava Toulson",
+      "photo_url": "./assets/islanders/au/s8_ava.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "bardha-krasniqi": {
+      "person_id": "bardha-krasniqi",
+      "full_name": "Bardha Krasniqi",
+      "photo_url": "./assets/universe/bardha-krasniqi.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Bardha_Krasniqi",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "bartise-bowden": {
+      "person_id": "bartise-bowden",
+      "full_name": "Bartise Bowden",
+      "photo_url": "./assets/universe/bartise-bowden.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Bartise_Bowden",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "beatriz-hatz": {
+      "person_id": "beatriz-hatz",
+      "full_name": "Beatriz Hatz",
+      "photo_url": "./assets/islanders/us/s8_beatriz.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "benaiah-grunewald-brydie": {
+      "person_id": "benaiah-grunewald-brydie",
+      "full_name": "Benaiah Grunewald Brydie",
+      "photo_url": "./assets/universe/benaiah-grunewald-brydie.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Benaiah_Grunewald_Brydie",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "billy-jervis": {
+      "person_id": "billy-jervis",
+      "full_name": "Billy Jervis",
+      "photo_url": "./assets/universe/billy-jervis.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Billy_Jervis",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "blake": {
+      "person_id": "blake",
+      "full_name": "Blake",
+      "photo_url": "./assets/universe/blake.webp",
+      "source_url": "https://netflix.fandom.com/wiki/The_Magic_School_Bus_Rides_Again_Kids_In_Space",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "blue-braithwaite": {
+      "person_id": "blue-braithwaite",
+      "full_name": "Blue Braithwaite",
+      "photo_url": "./assets/universe/blue-braithwaite.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "bobby-johnson": {
+      "person_id": "bobby-johnson",
+      "full_name": "Bobby Johnson",
+      "photo_url": "./assets/universe/bobby-johnson.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Bobby_Johnson",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "brennon-lemieux": {
+      "person_id": "brennon-lemieux",
+      "full_name": "Brennon Lemieux",
+      "photo_url": "./assets/universe/brennon-lemieux.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Brennon_Lemieux",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "brian-okoye": {
+      "person_id": "brian-okoye",
+      "full_name": "Brian Okoye",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "brianna-balram": {
+      "person_id": "brianna-balram",
+      "full_name": "Brianna Balram",
+      "photo_url": "./assets/universe/brianna-balram.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Brianna_Balram",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "bridget-matloff": {
+      "person_id": "bridget-matloff",
+      "full_name": "Bridget Matloff",
+      "photo_url": "./assets/universe/bridget-matloff.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Bridget",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "britney-thompson": {
+      "person_id": "britney-thompson",
+      "full_name": "Britney Thompson",
+      "photo_url": "./assets/universe/britney-thompson.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Britney_Spears",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "brittan-byrd": {
+      "person_id": "brittan-byrd",
+      "full_name": "Brittan Byrd",
+      "photo_url": "./assets/universe/brittan-byrd.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Brittan_Byrd",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "bryce-alakai": {
+      "person_id": "bryce-alakai",
+      "full_name": "Bryce Alakai",
+      "photo_url": "./assets/islanders/us/s8_bryce.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "bryce-hirschberg": {
+      "person_id": "bryce-hirschberg",
+      "full_name": "Bryce Hirschberg",
+      "photo_url": "./assets/islanders/us/s8_bryce.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "short_name_fallback",
+      "candidate_count": 1,
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "bryton-constantin": {
+      "person_id": "bryton-constantin",
+      "full_name": "Bryton Constantin",
+      "photo_url": "./assets/universe/bryton-constantin.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Bryton_James",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "caitlin-mckee": {
+      "person_id": "caitlin-mckee",
+      "full_name": "Caitlin McKee",
+      "photo_url": "./assets/universe/caitlin-mckee.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Caitlin_McKee",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "caleb": {
+      "person_id": "caleb",
+      "full_name": "Caleb",
+      "photo_url": "./assets/islanders/us/s8_caleb.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "short_name_fallback",
+      "candidate_count": 1,
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "caleb-mcdaniel": {
+      "person_id": "caleb-mcdaniel",
+      "full_name": "Caleb McDaniel",
+      "photo_url": "./assets/islanders/us/s8_caleb.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "calvin-crooks": {
+      "person_id": "calvin-crooks",
+      "full_name": "Calvin Crooks",
+      "photo_url": "./assets/universe/calvin-crooks.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Perfect_Match",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "cameron-hamilton": {
+      "person_id": "cameron-hamilton",
+      "full_name": "Cameron Hamilton",
+      "photo_url": "./assets/universe/cameron-hamilton.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Cameron_Hamilton",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "carl-schmidt": {
+      "person_id": "carl-schmidt",
+      "full_name": "Carl Schmidt",
+      "photo_url": "./assets/islanders/us/s8_carl.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "carlton-morton": {
+      "person_id": "carlton-morton",
+      "full_name": "Carlton Morton",
+      "photo_url": "./assets/universe/carlton-morton.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Carlton_Morton",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "carrington-rodriguez": {
+      "person_id": "carrington-rodriguez",
+      "full_name": "Carrington Rodriguez",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "casey": {
+      "person_id": "casey",
+      "full_name": "Casey",
+      "photo_url": "./assets/universe/casey.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Rise_of_the_Teenage_Mutant_Ninja_Turtles%3A_The_Movie",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "catherine-richards": {
+      "person_id": "catherine-richards",
+      "full_name": "Catherine Richards",
+      "photo_url": "./assets/universe/catherine-richards.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Catherine_Richards",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "chandlar-wilson": {
+      "person_id": "chandlar-wilson",
+      "full_name": "Chandlar Wilson",
+      "photo_url": "./assets/islanders/us/s8_chandlar.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "chanel": {
+      "person_id": "chanel",
+      "full_name": "Chanel",
+      "photo_url": "./assets/universe/chanel.png",
+      "source_url": "https://en.wikipedia.org/wiki/Chanel",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "charlie-antony": {
+      "person_id": "charlie-antony",
+      "full_name": "Charlie Antony",
+      "photo_url": "./assets/universe/charlie-antony.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "charlie-mawson": {
+      "person_id": "charlie-mawson",
+      "full_name": "Charlie Mawson",
+      "photo_url": "./assets/universe/charlie-mawson.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Charlie_Mawson",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "chase-demoor": {
+      "person_id": "chase-demoor",
+      "full_name": "Chase DeMoor",
+      "photo_url": "./assets/universe/chase-demoor.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Chase_DeMoor",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "chay-nehra": {
+      "person_id": "chay-nehra",
+      "full_name": "Chay Nehra",
+      "photo_url": "./assets/islanders/us/s8_chay.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "chevanique-t": {
+      "person_id": "chevanique-t",
+      "full_name": "Chevanique T",
+      "photo_url": "./assets/universe/chevanique-t.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "chloe-veitch": {
+      "person_id": "chloe-veitch",
+      "full_name": "Chloe Veitch",
+      "photo_url": "./assets/universe/chloe-veitch.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Chloe_Veitch",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "chris-hahn": {
+      "person_id": "chris-hahn",
+      "full_name": "Chris Hahn",
+      "photo_url": "./assets/universe/chris-hahn.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Dated_and_Related",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "chris-o-byrne": {
+      "person_id": "chris-o-byrne",
+      "full_name": "Chris O'Byrne",
+      "photo_url": "./assets/universe/chris-o-byrne.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "christine-hogan": {
+      "person_id": "christine-hogan",
+      "full_name": "Christine Hogan",
+      "photo_url": "./assets/universe/christine-hogan.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "christine-obanor": {
+      "person_id": "christine-obanor",
+      "full_name": "Christine Obanor",
+      "photo_url": "./assets/universe/christine-obanor.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Christine_Obanor",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "ciara-murphy": {
+      "person_id": "ciara-murphy",
+      "full_name": "Ciara Murphy",
+      "photo_url": "./assets/universe/ciara-murphy.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Ciara_Murphy",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "clayton-echard": {
+      "person_id": "clayton-echard",
+      "full_name": "Clayton Echard",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "cody-wright": {
+      "person_id": "cody-wright",
+      "full_name": "Cody Wright",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "colby-kissinger": {
+      "person_id": "colby-kissinger",
+      "full_name": "Colby Kissinger",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "cole-barnett": {
+      "person_id": "cole-barnett",
+      "full_name": "Cole Barnett",
+      "photo_url": "./assets/universe/cole-barnett.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Cole_Barnett",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "colleen-reed": {
+      "person_id": "colleen-reed",
+      "full_name": "Colleen Reed",
+      "photo_url": "./assets/universe/colleen-reed.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Colleen_Reed",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "colony-reeves": {
+      "person_id": "colony-reeves",
+      "full_name": "Colony Reeves",
+      "photo_url": "./assets/universe/colony-reeves.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Selling_Tampa",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "conor-griffin": {
+      "person_id": "conor-griffin",
+      "full_name": "Conor Griffin",
+      "photo_url": "./assets/universe/conor-griffin.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Conor_Griffin",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "corbin-mims": {
+      "person_id": "corbin-mims",
+      "full_name": "Corbin Mims",
+      "photo_url": "./assets/islanders/us/s8_corbin.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "corey-sawyer-jr": {
+      "person_id": "corey-sawyer-jr",
+      "full_name": "Corey Sawyer Jr.",
+      "photo_url": "./assets/islanders/us/s8_corey.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "cuba-riggs": {
+      "person_id": "cuba-riggs",
+      "full_name": "Cuba Riggs",
+      "photo_url": "./assets/universe/cuba-riggs.png",
+      "source_url": "https://en.wikipedia.org/wiki/Cuba",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "damian-powers": {
+      "person_id": "damian-powers",
+      "full_name": "Damian Powers",
+      "photo_url": "./assets/universe/damian-powers.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Damian_Powers",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "daniel-perfetto": {
+      "person_id": "daniel-perfetto",
+      "full_name": "Daniel Perfetto",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "danielle-drouin": {
+      "person_id": "danielle-drouin",
+      "full_name": "Danielle Drouin",
+      "photo_url": "./assets/universe/danielle-drouin.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Danielle_Drouin",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "danielle-kelly": {
+      "person_id": "danielle-kelly",
+      "full_name": "Danielle Kelly",
+      "photo_url": "./assets/universe/danielle-kelly.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "danielle-ruhl": {
+      "person_id": "danielle-ruhl",
+      "full_name": "Danielle Ruhl",
+      "photo_url": "./assets/universe/danielle-ruhl.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Danielle_Ruhl",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "dave": {
+      "person_id": "dave",
+      "full_name": "Dave",
+      "photo_url": "./assets/universe/dave.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Dave_Louvopolis",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "dave-hand": {
+      "person_id": "dave-hand",
+      "full_name": "Dave Hand",
+      "photo_url": "./assets/universe/dave-hand.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Walter_Nyland",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "david": {
+      "person_id": "david",
+      "full_name": "David",
+      "photo_url": "./assets/universe/david.webp",
+      "source_url": "https://netflix.fandom.com/wiki/David_Ferguson",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "david-birtwistle": {
+      "person_id": "david-birtwistle",
+      "full_name": "David Birtwistle",
+      "photo_url": "./assets/universe/david-birtwistle.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/David_Birtwistle",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "dayna-mathews": {
+      "person_id": "dayna-mathews",
+      "full_name": "Dayna Mathews",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "demari-davis": {
+      "person_id": "demari-davis",
+      "full_name": "DeMari Davis",
+      "photo_url": "./assets/universe/demari-davis.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Demari_Davis",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "deepti-vempati": {
+      "person_id": "deepti-vempati",
+      "full_name": "Deepti Vempati",
+      "photo_url": "./assets/universe/deepti-vempati.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Deepti_Vempati",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "demi-brown": {
+      "person_id": "demi-brown",
+      "full_name": "Demi Brown",
+      "photo_url": "./assets/universe/demi-brown.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Demi_Brown",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "demola-ayilara": {
+      "person_id": "demola-ayilara",
+      "full_name": "Demola Ayilara",
+      "photo_url": "./assets/universe/demola-ayilara.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Demola_Ayilara",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "demola-mann": {
+      "person_id": "demola-mann",
+      "full_name": "Demola Mann",
+      "photo_url": "./assets/universe/demola-mann.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Demola_Ayilara",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "diamond-jack": {
+      "person_id": "diamond-jack",
+      "full_name": "Diamond Jack",
+      "photo_url": "./assets/universe/diamond-jack.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Diamond_Jack",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "dom-gabriel": {
+      "person_id": "dom-gabriel",
+      "full_name": "Dom Gabriel",
+      "photo_url": "./assets/universe/dom-gabriel.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Perfect_Match",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "dominique-defoe": {
+      "person_id": "dominique-defoe",
+      "full_name": "Dominique Defoe",
+      "photo_url": "./assets/universe/dominique-defoe.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Dominique_Defoe",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "dylan-wrona": {
+      "person_id": "dylan-wrona",
+      "full_name": "Dylan Wrona",
+      "photo_url": "./assets/islanders/us/s8_dylan.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "edris": {
+      "person_id": "edris",
+      "full_name": "Edris",
+      "photo_url": "./assets/universe/edris.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Eidra_Park",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ella-liliana": {
+      "person_id": "ella-liliana",
+      "full_name": "Ella Liliana",
+      "photo_url": "./assets/universe/ella-liliana.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Ella_Liliana",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "elle": {
+      "person_id": "elle",
+      "full_name": "Elle",
+      "photo_url": "./assets/universe/elle.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Emma_Willis",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "elys-hutchinson": {
+      "person_id": "elys-hutchinson",
+      "full_name": "Elys Hutchinson",
+      "photo_url": "./assets/universe/elys-hutchinson.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Elys_Hutchinson",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "faye-domaille": {
+      "person_id": "faye-domaille",
+      "full_name": "Faye Domaille",
+      "photo_url": "./assets/universe/faye-domaille.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Faye_Domaille",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "francesca-emmanuel": {
+      "person_id": "francesca-emmanuel",
+      "full_name": "Francesca Emmanuel",
+      "photo_url": "./assets/universe/francesca-emmanuel.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Francesca_Emmanuel",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "francesca-farago": {
+      "person_id": "francesca-farago",
+      "full_name": "Francesca Farago",
+      "photo_url": "./assets/universe/francesca-farago.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Francesca_Farago",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "freddie-powell": {
+      "person_id": "freddie-powell",
+      "full_name": "Freddie Powell",
+      "photo_url": "./assets/universe/freddie-powell.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Freddie_Powell",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "gabriel-vasconcelos": {
+      "person_id": "gabriel-vasconcelos",
+      "full_name": "Gabriel Vasconcelos",
+      "photo_url": "./assets/islanders/us/s8_gabriel.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "gal-tshnieder": {
+      "person_id": "gal-tshnieder",
+      "full_name": "Gal Tshnieder",
+      "photo_url": "./assets/islanders/us/s8_gal.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "george-morgan": {
+      "person_id": "george-morgan",
+      "full_name": "George Morgan",
+      "photo_url": "./assets/universe/george-morgan.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "georgia-hassarati": {
+      "person_id": "georgia-hassarati",
+      "full_name": "Georgia Hassarati",
+      "photo_url": "./assets/universe/georgia-hassarati.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Georgia_Hassarati",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "giannina-gibelli": {
+      "person_id": "giannina-gibelli",
+      "full_name": "Giannina Gibelli",
+      "photo_url": "./assets/universe/giannina-gibelli.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Giannina_Gibelli",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "haley-cureton": {
+      "person_id": "haley-cureton",
+      "full_name": "Haley Cureton",
+      "photo_url": "./assets/universe/haley-cureton.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Haley_Cureton",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "haley-drexler": {
+      "person_id": "haley-drexler",
+      "full_name": "Haley Drexler",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "hannah-burns": {
+      "person_id": "hannah-burns",
+      "full_name": "Hannah Burns",
+      "photo_url": "./assets/universe/hannah-burns.webp",
+      "source_url": "https://netflix.fandom.com/wiki/The_Laundromat",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "hannah-connolly": {
+      "person_id": "hannah-connolly",
+      "full_name": "Hannah Connolly",
+      "photo_url": "./assets/universe/hannah-connolly.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "harry-jowsey": {
+      "person_id": "harry-jowsey",
+      "full_name": "Harry Jowsey",
+      "photo_url": "./assets/universe/harry-jowsey.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Harry_Jowsey",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "hashim-moore": {
+      "person_id": "hashim-moore",
+      "full_name": "Hashim Moore",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "hayley": {
+      "person_id": "hayley",
+      "full_name": "Hayley",
+      "photo_url": "./assets/universe/hayley.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Hayley_Young",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "heidi-mitchell": {
+      "person_id": "heidi-mitchell",
+      "full_name": "Heidi Mitchell",
+      "photo_url": "./assets/islanders/au/s8_heidi.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "holly": {
+      "person_id": "holly",
+      "full_name": "Holly",
+      "photo_url": "./assets/universe/holly.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Holly",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "holly-kingdon": {
+      "person_id": "holly-kingdon",
+      "full_name": "Holly Kingdon",
+      "photo_url": "./assets/universe/holly-kingdon.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Holly",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "holly-scarfone": {
+      "person_id": "holly-scarfone",
+      "full_name": "Holly Scarfone",
+      "photo_url": "./assets/universe/holly-scarfone.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Holly_Scarfone",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "hunter-parr": {
+      "person_id": "hunter-parr",
+      "full_name": "Hunter Parr",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ines-tazi": {
+      "person_id": "ines-tazi",
+      "full_name": "Ines Tazi",
+      "photo_url": "./assets/universe/ines-tazi.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Perfect_Match",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "iyanna-mcneely": {
+      "person_id": "iyanna-mcneely",
+      "full_name": "Iyanna McNeely",
+      "photo_url": "./assets/universe/iyanna-mcneely.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Iyanna_McNeely",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "izzy-fairthorne": {
+      "person_id": "izzy-fairthorne",
+      "full_name": "Izzy Fairthorne",
+      "photo_url": "./assets/universe/izzy-fairthorne.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Izzy_Fairthorne",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "izzy-zapata": {
+      "person_id": "izzy-zapata",
+      "full_name": "Izzy Zapata",
+      "photo_url": "./assets/universe/izzy-zapata.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Izzy_Zapata",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "j-r": {
+      "person_id": "j-r",
+      "full_name": "J.R.",
+      "photo_url": "./assets/universe/j-r.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Jacob_Morrow_Jr.",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jr-warren": {
+      "person_id": "jr-warren",
+      "full_name": "JR Warren",
+      "photo_url": "./assets/universe/jr-warren.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Jim_Wilson",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jack-bradshaw": {
+      "person_id": "jack-bradshaw",
+      "full_name": "Jack Bradshaw",
+      "photo_url": "./assets/islanders/au/s8_jack.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "short_name_fallback",
+      "candidate_count": 1,
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jack-rogers": {
+      "person_id": "jack-rogers",
+      "full_name": "Jack Rogers",
+      "photo_url": "./assets/islanders/au/s8_jack.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "short_name_fallback",
+      "candidate_count": 1,
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jack-wheldon": {
+      "person_id": "jack-wheldon",
+      "full_name": "Jack Wheldon",
+      "photo_url": "./assets/islanders/au/s8_jack.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jacob": {
+      "person_id": "jacob",
+      "full_name": "Jacob",
+      "photo_url": "./assets/universe/jacob.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Jacob",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "jai-rawling": {
+      "person_id": "jai-rawling",
+      "full_name": "Jai Rawling",
+      "photo_url": "./assets/islanders/au/s8_jai.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jaiden-bacciocco": {
+      "person_id": "jaiden-bacciocco",
+      "full_name": "Jaiden Bacciocco",
+      "photo_url": "./assets/islanders/us/s8_jaiden.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jake-cunningham": {
+      "person_id": "jake-cunningham",
+      "full_name": "Jake Cunningham",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jake-singleton-hill": {
+      "person_id": "jake-singleton-hill",
+      "full_name": "Jake Singleton-Hill",
+      "photo_url": "./assets/universe/jake-singleton-hill.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Jake_Singleton-Hill",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "jalen-olomu-brown": {
+      "person_id": "jalen-olomu-brown",
+      "full_name": "Jalen Olomu-Brown",
+      "photo_url": "./assets/universe/jalen-olomu-brown.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Jalen_Olomu-Brown",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "james-clark": {
+      "person_id": "james-clark",
+      "full_name": "James Clark",
+      "photo_url": "./assets/universe/james-clark.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "james-joey-miller": {
+      "person_id": "james-joey-miller",
+      "full_name": "James Miller",
+      "photo_url": "./assets/universe/james-joey-miller.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/James_Miller",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "james-morris": {
+      "person_id": "james-morris",
+      "full_name": "James Morris",
+      "photo_url": "./assets/universe/james-morris.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Self_Made%3A_Inspired_by_the_Life_of_Madam_C._J._Walker",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jared-elbonray": {
+      "person_id": "jared-elbonray",
+      "full_name": "Jared Elbonray",
+      "photo_url": "./assets/islanders/au/s8_jared.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jarrar-haidar": {
+      "person_id": "jarrar-haidar",
+      "full_name": "Jarrar Haidar",
+      "photo_url": "./assets/islanders/au/s8_jarrar.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jarrette-jones": {
+      "person_id": "jarrette-jones",
+      "full_name": "Jarrette Jones",
+      "photo_url": "./assets/universe/jarrette-jones.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Jarrette_Jones",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "jasmine-chamberlain": {
+      "person_id": "jasmine-chamberlain",
+      "full_name": "Jasmine Chamberlain",
+      "photo_url": "./assets/universe/jasmine-chamberlain.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Jasmine_Chamberlain",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "javen-palmer": {
+      "person_id": "javen-palmer",
+      "full_name": "Javen Palmer",
+      "photo_url": "./assets/universe/javen-palmer.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Javen_Palmer",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "jebin": {
+      "person_id": "jebin",
+      "full_name": "Jebin",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jed-chouman": {
+      "person_id": "jed-chouman",
+      "full_name": "Jed Chouman",
+      "photo_url": "./assets/universe/jed-chouman.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Jed_Chouman",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "jen-terry": {
+      "person_id": "jen-terry",
+      "full_name": "Jen Terry",
+      "photo_url": "./assets/islanders/us/s8_jen.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jessica-batten": {
+      "person_id": "jessica-batten",
+      "full_name": "Jessica Batten",
+      "photo_url": "./assets/universe/jessica-batten.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Jessica_Batten",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "jessica-grace": {
+      "person_id": "jessica-grace",
+      "full_name": "Jessica Grace",
+      "photo_url": "./assets/universe/jessica-grace.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Greenhouse_Academy",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jessica-vestal": {
+      "person_id": "jessica-vestal",
+      "full_name": "Jessica Vestal",
+      "photo_url": "./assets/universe/jessica-vestal.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Jessica_Vestal",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "jimmy-presnell": {
+      "person_id": "jimmy-presnell",
+      "full_name": "Jimmy Presnell",
+      "photo_url": "./assets/universe/jimmy-presnell.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Jimmy_Presnell",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "jimmy-sotos": {
+      "person_id": "jimmy-sotos",
+      "full_name": "Jimmy Sotos",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "joanes": {
+      "person_id": "joanes",
+      "full_name": "Joanes",
+      "photo_url": "./assets/universe/joanes.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_1_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "joey-sasso": {
+      "person_id": "joey-sasso",
+      "full_name": "Joey Sasso",
+      "photo_url": "./assets/universe/joey-sasso.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Perfect_Match",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jonathan-harrold": {
+      "person_id": "jonathan-harrold",
+      "full_name": "Jonathan Harrold",
+      "photo_url": "./assets/universe/jonathan-harrold.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jordan": {
+      "person_id": "jordan",
+      "full_name": "Jordan",
+      "photo_url": "./assets/islanders/au/s8_jordan.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "short_name_fallback",
+      "candidate_count": 1,
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jordan-baker": {
+      "person_id": "jordan-baker",
+      "full_name": "Jordan Baker",
+      "photo_url": "./assets/islanders/au/s8_jordan.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "short_name_fallback",
+      "candidate_count": 1,
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jordan-kaho": {
+      "person_id": "jordan-kaho",
+      "full_name": "Jordan Kaho",
+      "photo_url": "./assets/islanders/au/s8_jordan.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "jordan-taylor": {
+      "person_id": "jordan-taylor",
+      "full_name": "Jordan Taylor",
+      "photo_url": "./assets/islanders/au/s8_jordan.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "short_name_fallback",
+      "candidate_count": 1,
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "joseph-subuola": {
+      "person_id": "joseph-subuola",
+      "full_name": "Joseph Subuola",
+      "photo_url": "./assets/universe/joseph-subuola.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Joseph",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "juliette-porter": {
+      "person_id": "juliette-porter",
+      "full_name": "Juliette Porter",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "justin-assada": {
+      "person_id": "justin-assada",
+      "full_name": "Justin Assada",
+      "photo_url": "./assets/universe/justin-assada.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Justin",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "justine-joy-ndiba": {
+      "person_id": "justine-joy-ndiba",
+      "full_name": "Justine Joy Ndiba",
+      "photo_url": "./assets/universe/justine-joy-ndiba.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Joy",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "kc-chandler": {
+      "person_id": "kc-chandler",
+      "full_name": "KC Chandler",
+      "photo_url": "./assets/islanders/us/s8_kc.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "kal-pasha": {
+      "person_id": "kal-pasha",
+      "full_name": "Kal Pasha",
+      "photo_url": "./assets/universe/kal-pasha.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Kal_Pasha",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "kariselle-snow": {
+      "person_id": "kariselle-snow",
+      "full_name": "Kariselle Snow",
+      "photo_url": "./assets/universe/kariselle-snow.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Perfect_Match",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "kat-shelton": {
+      "person_id": "kat-shelton",
+      "full_name": "Kat Shelton",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "katie-linsky": {
+      "person_id": "katie-linsky",
+      "full_name": "Katie Linsky",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "katisha-atkinson": {
+      "person_id": "katisha-atkinson",
+      "full_name": "Katisha Atkinson",
+      "photo_url": "./assets/universe/katisha-atkinson.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Katisha_Atkinson",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "kayda-bosse": {
+      "person_id": "kayda-bosse",
+      "full_name": "Kayda Bosse",
+      "photo_url": "./assets/islanders/us/s8_kayda.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "kayla-richart": {
+      "person_id": "kayla-richart",
+      "full_name": "Kayla Richart",
+      "photo_url": "./assets/universe/kayla-richart.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Kayla_Richart",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "kaz-bishop": {
+      "person_id": "kaz-bishop",
+      "full_name": "Kaz Bishop",
+      "photo_url": "./assets/universe/kaz-bishop.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Dated_and_Related",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "keanu-wainohu": {
+      "person_id": "keanu-wainohu",
+      "full_name": "Keanu Wainohu",
+      "photo_url": "./assets/islanders/au/s8_keanu.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "kelechi-dyke": {
+      "person_id": "kelechi-dyke",
+      "full_name": "Kelechi Dyke",
+      "photo_url": "./assets/universe/kelechi-dyke.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Kelechi_Dyke",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "kelly-chase": {
+      "person_id": "kelly-chase",
+      "full_name": "Kelly Chase",
+      "photo_url": "./assets/universe/kelly-chase.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Kelly_Chase",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "kenny-barnes": {
+      "person_id": "kenny-barnes",
+      "full_name": "Kenny Barnes",
+      "photo_url": "./assets/universe/kenny-barnes.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Kenny_Barnes",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "kenzie-annis": {
+      "person_id": "kenzie-annis",
+      "full_name": "Kenzie Annis",
+      "photo_url": "./assets/islanders/us/s8_kenzie.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "keyon-harry": {
+      "person_id": "keyon-harry",
+      "full_name": "Keyon Harry",
+      "photo_url": "./assets/islanders/us/s8_keyon.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "kieran-holmes-darby": {
+      "person_id": "kieran-holmes-darby",
+      "full_name": "Kieran Holmes-Darby",
+      "photo_url": "./assets/universe/kieran-holmes-darby.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Kieran_Holmes-Darby",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "killian": {
+      "person_id": "killian",
+      "full_name": "Killian",
+      "photo_url": "./assets/universe/killian.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Damnation",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "komel-waqar": {
+      "person_id": "komel-waqar",
+      "full_name": "Komel Waqar",
+      "photo_url": "./assets/universe/komel-waqar.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "kori-sampson": {
+      "person_id": "kori-sampson",
+      "full_name": "Kori Sampson",
+      "photo_url": "./assets/universe/kori-sampson.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Kori_Sampson",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "kyle-abrams": {
+      "person_id": "kyle-abrams",
+      "full_name": "Kyle Abrams",
+      "photo_url": "./assets/islanders/us/s8_kyle.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "short_name_fallback",
+      "candidate_count": 1,
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "kyle-greene": {
+      "person_id": "kyle-greene",
+      "full_name": "Kyle Greene",
+      "photo_url": "./assets/islanders/us/s8_kyle.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "kyle-neal": {
+      "person_id": "kyle-neal",
+      "full_name": "Kyle Neal",
+      "photo_url": "./assets/islanders/us/s8_kyle.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "short_name_fallback",
+      "candidate_count": 1,
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "kylie-garbourg": {
+      "person_id": "kylie-garbourg",
+      "full_name": "Kylie Garbourg",
+      "photo_url": "./assets/islanders/au/s8_kylie.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "lachlan-lachie-cubis": {
+      "person_id": "lachlan-lachie-cubis",
+      "full_name": "Lachlan \"Lachie\" Cubis",
+      "photo_url": "./assets/islanders/au/s8_lachie.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "lauren-chamblin": {
+      "person_id": "lauren-chamblin",
+      "full_name": "Lauren Chamblin",
+      "photo_url": "./assets/universe/lauren-chamblin.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Lauren_Chamblin",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "lauren-pounds": {
+      "person_id": "lauren-pounds",
+      "full_name": "Lauren Pounds",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "lauren-speed": {
+      "person_id": "lauren-speed",
+      "full_name": "Lauren Speed",
+      "photo_url": "./assets/universe/lauren-speed.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Lauren_Speed",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "laurie-marie": {
+      "person_id": "laurie-marie",
+      "full_name": "Laurie Marie",
+      "photo_url": "./assets/universe/laurie-marie.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "layla-wilson": {
+      "person_id": "layla-wilson",
+      "full_name": "Layla Wilson",
+      "photo_url": "./assets/islanders/au/s8_layla.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "lexi-goldberg": {
+      "person_id": "lexi-goldberg",
+      "full_name": "Lexi Goldberg",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "lexie-skipper": {
+      "person_id": "lexie-skipper",
+      "full_name": "Lexie Skipper",
+      "photo_url": "./assets/universe/lexie-skipper.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Lexie_Skipper",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "lisa-hendrie": {
+      "person_id": "lisa-hendrie",
+      "full_name": "Lisa Hendrie",
+      "photo_url": "./assets/universe/lisa-hendrie.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Lisa_Hendrie",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "lisa-horne": {
+      "person_id": "lisa-horne",
+      "full_name": "Lisa Horne",
+      "photo_url": "./assets/universe/lisa-horne.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Lisa",
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "loll-sturgess": {
+      "person_id": "loll-sturgess",
+      "full_name": "Loll Sturgess",
+      "photo_url": "./assets/universe/loll-sturgess.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "louis-russell": {
+      "person_id": "louis-russell",
+      "full_name": "Louis Russell",
+      "photo_url": "./assets/universe/louis-russell.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Louis_Russell",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "lucy-syed": {
+      "person_id": "lucy-syed",
+      "full_name": "Lucy Syed",
+      "photo_url": "./assets/universe/lucy-syed.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Lucy_Syed",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "luke": {
+      "person_id": "luke",
+      "full_name": "Luke",
+      "photo_url": "./assets/universe/luke.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Luke_Morrow",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "luke-watson": {
+      "person_id": "luke-watson",
+      "full_name": "Luke Watson",
+      "photo_url": "./assets/universe/luke-watson.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "lydia-clyma": {
+      "person_id": "lydia-clyma",
+      "full_name": "Lydia Clyma",
+      "photo_url": "./assets/universe/lydia-clyma.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Lydia_Clyma",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "lydia-james": {
+      "person_id": "lydia-james",
+      "full_name": "Lydia James",
+      "photo_url": "./assets/universe/lydia-james.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Lydia_Gonzalez",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "mackaela-zipf": {
+      "person_id": "mackaela-zipf",
+      "full_name": "Mackaela Zipf",
+      "photo_url": "./assets/islanders/au/s8_mackaela.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "madison-errichiello": {
+      "person_id": "madison-errichiello",
+      "full_name": "Madison Errichiello",
+      "photo_url": "./assets/universe/madison-errichiello.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Madison_Errichiello",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "madison-wyborny": {
+      "person_id": "madison-wyborny",
+      "full_name": "Madison Wyborny",
+      "photo_url": "./assets/universe/madison-wyborny.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Madison_Wyborny",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "madlyn-ballatori": {
+      "person_id": "madlyn-ballatori",
+      "full_name": "Madlyn Ballatori",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "magan-mourad": {
+      "person_id": "magan-mourad",
+      "full_name": "Magan Mourad",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "mal-wright": {
+      "person_id": "mal-wright",
+      "full_name": "Mal Wright",
+      "photo_url": "./assets/universe/mal-wright.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Mark_Wright_(TV_personality)",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_search_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-10T04:44:53.606202+00:00"
+    },
+    "mallory-zapata": {
+      "person_id": "mallory-zapata",
+      "full_name": "Mallory Zapata",
+      "photo_url": "./assets/universe/mallory-zapata.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Mallory_Zapata",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "maria-benkhermaz": {
+      "person_id": "maria-benkhermaz",
+      "full_name": "Maria Benkhermaz",
+      "photo_url": "./assets/universe/maria-benkhermaz.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Maria_Benkh",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "mariah": {
+      "person_id": "mariah",
+      "full_name": "Mariah",
+      "photo_url": "./assets/universe/mariah.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Alfre_Woodard",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "marie-robertson": {
+      "person_id": "marie-robertson",
+      "full_name": "Marie Robertson",
+      "photo_url": "./assets/universe/marie-robertson.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Marie_Robertson",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-10T04:44:53.606202+00:00"
+    },
+    "marissa-george": {
+      "person_id": "marissa-george",
+      "full_name": "Marissa George",
+      "photo_url": "./assets/universe/marissa-george.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_7_%28US%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "marita-prodger": {
+      "person_id": "marita-prodger",
+      "full_name": "Marita Prodger",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "mark-cuevas": {
+      "person_id": "mark-cuevas",
+      "full_name": "Mark Cuevas",
+      "photo_url": "./assets/universe/mark-cuevas.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Mark_Cuevas",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "matt-bolton": {
+      "person_id": "matt-bolton",
+      "full_name": "Matt Bolton",
+      "photo_url": "./assets/universe/matt-bolton.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Matt_Bolton",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "matthew-barnett": {
+      "person_id": "matthew-barnett",
+      "full_name": "Matthew Barnett",
+      "photo_url": "./assets/universe/matthew-barnett.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Matthew_Barnett",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:36:13.012328+00:00"
+    },
+    "matthew-smith": {
+      "person_id": "matthew-smith",
+      "full_name": "Matthew Smith",
+      "photo_url": "./assets/universe/matthew-smith.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Matthew_Smith",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "megan-jupp": {
+      "person_id": "megan-jupp",
+      "full_name": "Megan Jupp",
+      "photo_url": "./assets/universe/megan-jupp.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Megan_Jupp",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "mel-vitale": {
+      "person_id": "mel-vitale",
+      "full_name": "Mel Vitale",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "melanie-moreno": {
+      "person_id": "melanie-moreno",
+      "full_name": "Melanie Moreno",
+      "photo_url": "./assets/islanders/us/s8_melanie.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "melinda-melrose": {
+      "person_id": "melinda-melrose",
+      "full_name": "Melinda Melrose",
+      "photo_url": "./assets/universe/melinda-melrose.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Melinda_Melrose",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "merizel-zel-dos-santos": {
+      "person_id": "merizel-zel-dos-santos",
+      "full_name": "Merizel \"Zel\" dos Santos",
+      "photo_url": "./assets/islanders/au/s8_zel.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "met-emir": {
+      "person_id": "met-emir",
+      "full_name": "Met Emir",
+      "photo_url": "./assets/universe/met-emir.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "micah": {
+      "person_id": "micah",
+      "full_name": "Micah",
+      "photo_url": "./assets/universe/micah.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Paradox",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "micah-lussier": {
+      "person_id": "micah-lussier",
+      "full_name": "Micah Lussier",
+      "photo_url": "./assets/universe/micah-lussier.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Micah_Lussier",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "mike-mitchell": {
+      "person_id": "mike-mitchell",
+      "full_name": "Mike Mitchell",
+      "photo_url": "./assets/universe/mike-mitchell.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Love",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "mildred-bustillo": {
+      "person_id": "mildred-bustillo",
+      "full_name": "Mildred Bustillo",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "mitchell-eason": {
+      "person_id": "mitchell-eason",
+      "full_name": "Mitchell Eason",
+      "photo_url": "./assets/universe/mitchell-eason.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Perfect_Match",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "monica": {
+      "person_id": "monica",
+      "full_name": "Monica",
+      "photo_url": "./assets/universe/monica.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Monica_%28The_Perfect_Find%29",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "monum": {
+      "person_id": "monum",
+      "full_name": "Monum",
+      "photo_url": "./assets/universe/monum.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "nancy-rodriguez": {
+      "person_id": "nancy-rodriguez",
+      "full_name": "Nancy Rodriguez",
+      "photo_url": "./assets/universe/nancy-rodriguez.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Nancy_Rodriguez",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "natalie-nat-maree": {
+      "person_id": "natalie-nat-maree",
+      "full_name": "Natalie \"Nat\" Maree",
+      "photo_url": "./assets/islanders/au/s8_nat.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "natalie-cruz": {
+      "person_id": "natalie-cruz",
+      "full_name": "Natalie Cruz",
+      "photo_url": "./assets/universe/natalie-cruz.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Pulse",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "natalie-lee": {
+      "person_id": "natalie-lee",
+      "full_name": "Natalie Lee",
+      "photo_url": "./assets/universe/natalie-lee.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Natalie_Lee",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "natasha-waters": {
+      "person_id": "natasha-waters",
+      "full_name": "Natasha Waters",
+      "photo_url": "./assets/universe/natasha-waters.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Natasha_Waters",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "nate-ruggles": {
+      "person_id": "nate-ruggles",
+      "full_name": "Nate Ruggles",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "nick": {
+      "person_id": "nick",
+      "full_name": "Nick",
+      "photo_url": "./assets/universe/nick.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Nick",
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "nick-thompson": {
+      "person_id": "nick-thompson",
+      "full_name": "Nick Thompson",
+      "photo_url": "./assets/universe/nick-thompson.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Nick_Thompson",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "nick-uhlenhuth": {
+      "person_id": "nick-uhlenhuth",
+      "full_name": "Nick Uhlenhuth",
+      "photo_url": "./assets/universe/nick-uhlenhuth.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Nick",
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "nicole-o-brien": {
+      "person_id": "nicole-o-brien",
+      "full_name": "Nicole O'Brien",
+      "photo_url": "./assets/universe/nicole-o-brien.png",
+      "source_url": "https://en.wikipedia.org/wiki/Too_Hot_to_Handle_(TV_series)",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "nicole-stevens": {
+      "person_id": "nicole-stevens",
+      "full_name": "Nicole Stevens",
+      "photo_url": "./assets/universe/nicole-stevens.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Nicole_Stevens",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "nieve-ewing": {
+      "person_id": "nieve-ewing",
+      "full_name": "Nieve Ewing",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "nigel-jones": {
+      "person_id": "nigel-jones",
+      "full_name": "Nigel Jones",
+      "photo_url": "./assets/universe/nigel-jones.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Nigel_Jones",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "oliver-oli-spitteler": {
+      "person_id": "oliver-oli-spitteler",
+      "full_name": "Oliver \"Oli\" Spitteler",
+      "photo_url": "./assets/islanders/au/s8_oli.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "olivia-lavelle": {
+      "person_id": "olivia-lavelle",
+      "full_name": "Olivia Lavelle",
+      "photo_url": "./assets/universe/olivia-lavelle.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Olivia_Lavelle",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "olivia-rae": {
+      "person_id": "olivia-rae",
+      "full_name": "Olivia Rae",
+      "photo_url": "./assets/universe/olivia-rae.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Dude",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ollie-sutherland": {
+      "person_id": "ollie-sutherland",
+      "full_name": "Ollie Sutherland",
+      "photo_url": "./assets/universe/ollie-sutherland.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Ollie_Sutherland",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "parmida-keshani": {
+      "person_id": "parmida-keshani",
+      "full_name": "Parmida Keshani",
+      "photo_url": "./assets/islanders/us/s8_parmida.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "patrick-justus": {
+      "person_id": "patrick-justus",
+      "full_name": "Patrick Justus",
+      "photo_url": "./assets/universe/patrick-justus.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Patrick_Justus",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "phoebe-jamieson": {
+      "person_id": "phoebe-jamieson",
+      "full_name": "Phoebe Jamieson",
+      "photo_url": "./assets/islanders/au/s8_phoebe.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "pilar-dizon": {
+      "person_id": "pilar-dizon",
+      "full_name": "Pilar Dizon",
+      "photo_url": "./assets/universe/pilar-dizon.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Amo",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "priyanka-grewal": {
+      "person_id": "priyanka-grewal",
+      "full_name": "Priyanka Grewal",
+      "photo_url": "./assets/universe/priyanka-grewal.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Priya_Grewal",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "quori-tyler-bullock": {
+      "person_id": "quori-tyler-bullock",
+      "full_name": "Quori-Tyler Bullock",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "rachel-recchia": {
+      "person_id": "rachel-recchia",
+      "full_name": "Rachel Recchia",
+      "photo_url": "./assets/universe/rachel-recchia.png",
+      "source_url": "https://en.wikipedia.org/wiki/Rachel",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "rae-williams": {
+      "person_id": "rae-williams",
+      "full_name": "Rae Williams",
+      "photo_url": "./assets/universe/rae-williams.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Burning_Sands",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "raelyn-cheung-sutton": {
+      "person_id": "raelyn-cheung-sutton",
+      "full_name": "Raelyn Cheung-Sutton",
+      "photo_url": "./assets/universe/raelyn-cheung-sutton.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/RaeLynn",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "randall-griffen": {
+      "person_id": "randall-griffen",
+      "full_name": "Randall Griffen",
+      "photo_url": "./assets/universe/randall-griffen.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Paradise_PD",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "raven-ross": {
+      "person_id": "raven-ross",
+      "full_name": "Raven Ross",
+      "photo_url": "./assets/universe/raven-ross.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Raven_Ross",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "ray-gantt": {
+      "person_id": "ray-gantt",
+      "full_name": "Ray Gantt",
+      "photo_url": "./assets/universe/ray-gantt.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Love_Island_USA_season_1",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "reiss-mcmahon": {
+      "person_id": "reiss-mcmahon",
+      "full_name": "Reiss McMahon",
+      "photo_url": "./assets/islanders/au/s8_reiss.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "rhonda-paul": {
+      "person_id": "rhonda-paul",
+      "full_name": "Rhonda Paul",
+      "photo_url": "./assets/universe/rhonda-paul.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Rhonda_Paul",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "ria-prosser": {
+      "person_id": "ria-prosser",
+      "full_name": "Ria Prosser",
+      "photo_url": "./assets/universe/ria-prosser.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Ria_Prosser",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "riah-nyree": {
+      "person_id": "riah-nyree",
+      "full_name": "Riah Nyree",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "richie": {
+      "person_id": "richie",
+      "full_name": "Richie",
+      "photo_url": "./assets/universe/richie.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_1_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ronnie-gunter": {
+      "person_id": "ronnie-gunter",
+      "full_name": "Ronnie Gunter",
+      "photo_url": "./assets/islanders/us/s8_ronnie.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "rory-newbrough": {
+      "person_id": "rory-newbrough",
+      "full_name": "Rory Newbrough",
+      "photo_url": "./assets/universe/rory-newbrough.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Rory_Newbrough",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "ross-b": {
+      "person_id": "ross-b",
+      "full_name": "Ross B",
+      "photo_url": "./assets/universe/ross-b.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Raven_Ross",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ross-millington": {
+      "person_id": "ross-millington",
+      "full_name": "Ross Millington",
+      "photo_url": "./assets/universe/ross-millington.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "roxanne-kaiser": {
+      "person_id": "roxanne-kaiser",
+      "full_name": "Roxanne Kaiser",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ryan-roberts": {
+      "person_id": "ryan-roberts",
+      "full_name": "Ryan Roberts",
+      "photo_url": "./assets/islanders/us/s8_ryan.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "short_name_fallback",
+      "candidate_count": 1,
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ryan-ten-hulscher": {
+      "person_id": "ryan-ten-hulscher",
+      "full_name": "Ryan Ten Hulscher",
+      "photo_url": "./assets/islanders/us/s8_ryan.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ryan-williams": {
+      "person_id": "ryan-williams",
+      "full_name": "Ryan Williams",
+      "photo_url": "./assets/islanders/us/s8_ryan.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "short_name_fallback",
+      "candidate_count": 1,
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "ryann-mccracken": {
+      "person_id": "ryann-mccracken",
+      "full_name": "Ryann McCracken",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "sabrina-egerton": {
+      "person_id": "sabrina-egerton",
+      "full_name": "Sabrina Egerton",
+      "photo_url": "./assets/universe/sabrina-egerton.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Sabrina_Egerton",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "salvador-perez": {
+      "person_id": "salvador-perez",
+      "full_name": "Salvador Perez",
+      "photo_url": "./assets/universe/salvador-perez.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Salvador_Perez",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "sam-klein": {
+      "person_id": "sam-klein",
+      "full_name": "Sam Klein",
+      "photo_url": "./assets/universe/sam-klein.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Sam_Klein",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "sam-mark": {
+      "person_id": "sam-mark",
+      "full_name": "Sam Mark",
+      "photo_url": "./assets/universe/sam-mark.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Mark_Rizal",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "samantha-sammi-poole": {
+      "person_id": "samantha-sammi-poole",
+      "full_name": "Samantha \"Sammi\" Poole",
+      "photo_url": "./assets/islanders/au/s8_sammi.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "sammy-harper": {
+      "person_id": "sammy-harper",
+      "full_name": "Sammy Harper",
+      "photo_url": "./assets/universe/sammy-harper.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Sami_Kierce",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "sandy": {
+      "person_id": "sandy",
+      "full_name": "Sandy",
+      "photo_url": "./assets/universe/sandy.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Sandy_Yoon",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "sandy-gallagher": {
+      "person_id": "sandy-gallagher",
+      "full_name": "Sandy Gallagher",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "sarover-aujla": {
+      "person_id": "sarover-aujla",
+      "full_name": "Sarover Aujla",
+      "photo_url": "./assets/universe/sarover-aujla.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Sarover_Aujla",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "savannah-palacio": {
+      "person_id": "savannah-palacio",
+      "full_name": "Savannah Palacio",
+      "photo_url": "./assets/universe/savannah-palacio.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Savanna",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "scott-van-der-sluis": {
+      "person_id": "scott-van-der-sluis",
+      "full_name": "Scott van-der-Sluis",
+      "photo_url": "./assets/universe/scott-van-der-sluis.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Scott_van-der-Sluis",
+      "source": "wikipedia_thumbnail",
+      "match_type": "external_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "scotty": {
+      "person_id": "scotty",
+      "full_name": "Scotty",
+      "photo_url": "./assets/universe/scotty.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Macon_Blair",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "sean-reifel": {
+      "person_id": "sean-reifel",
+      "full_name": "Sean Reifel",
+      "photo_url": "./assets/islanders/us/s8_sean.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "shaina-hurley": {
+      "person_id": "shaina-hurley",
+      "full_name": "Shaina Hurley",
+      "photo_url": "./assets/universe/shaina-hurley.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Shaina_Hurley",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "shanique-imari": {
+      "person_id": "shanique-imari",
+      "full_name": "Shanique Imari",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "sharlotte-ritchie": {
+      "person_id": "sharlotte-ritchie",
+      "full_name": "Sharlotte Ritchie",
+      "photo_url": "./assets/universe/sharlotte-ritchie.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Sharlotte_Ritchie",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "sharron-townsend": {
+      "person_id": "sharron-townsend",
+      "full_name": "Sharron Townsend",
+      "photo_url": "./assets/universe/sharron-townsend.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Sharron_Townsend",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "shawnee-schein": {
+      "person_id": "shawnee-schein",
+      "full_name": "Shawnee Schein",
+      "photo_url": "./assets/islanders/au/s8_shawnee.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "shayne-jansen": {
+      "person_id": "shayne-jansen",
+      "full_name": "Shayne Jansen",
+      "photo_url": "./assets/universe/shayne-jansen.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Shayne_Jansen",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "shirley-bekker": {
+      "person_id": "shirley-bekker",
+      "full_name": "Shirley Bekker",
+      "photo_url": "./assets/universe/shirley-bekker.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Shirley_Bekker",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "si-bucknell": {
+      "person_id": "si-bucknell",
+      "full_name": "Si Bucknell",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "sikiru-alagbada": {
+      "person_id": "sikiru-alagbada",
+      "full_name": "Sikiru Alagbada",
+      "photo_url": "./assets/universe/sikiru-alagbada.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Sikiru_Alagbada",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "sincere-rhea": {
+      "person_id": "sincere-rhea",
+      "full_name": "Sincere Rhea",
+      "photo_url": "./assets/islanders/us/s8_sincere.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "sol-dean": {
+      "person_id": "sol-dean",
+      "full_name": "Sol Dean",
+      "photo_url": "./assets/islanders/us/s8_sol.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "sophie-tregaskiss": {
+      "person_id": "sophie-tregaskiss",
+      "full_name": "Sophie Tregaskiss",
+      "photo_url": "./assets/universe/sophie-tregaskiss.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Sophie_Tregaskiss",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "sophie-willett": {
+      "person_id": "sophie-willett",
+      "full_name": "Sophie Willett",
+      "photo_url": "./assets/universe/sophie-willett.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Sophie_Willett",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "stevan-ditter": {
+      "person_id": "stevan-ditter",
+      "full_name": "Stevan Ditter",
+      "photo_url": "./assets/universe/stevan-ditter.webp",
+      "source_url": "https://toohottohandle.fandom.com/wiki/Stevan_Ditter",
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "steven-smith": {
+      "person_id": "steven-smith",
+      "full_name": "Steven Smith",
+      "photo_url": "./assets/universe/steven-smith.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Steven_Smith",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "sydney-eugene": {
+      "person_id": "sydney-eugene",
+      "full_name": "Sydney Eugene",
+      "photo_url": "./assets/islanders/us/s8_sydney.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "tara-mason": {
+      "person_id": "tara-mason",
+      "full_name": "Tara Mason",
+      "photo_url": "./assets/universe/tara-mason.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "taylor-burgen": {
+      "person_id": "taylor-burgen",
+      "full_name": "Taylor Burgen",
+      "photo_url": "./assets/universe/taylor-burgen.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Sophie_Tregaskiss",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "tierra-davis": {
+      "person_id": "tierra-davis",
+      "full_name": "Tierra Davis",
+      "photo_url": "./assets/islanders/us/s8_tierra.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "tiff-der": {
+      "person_id": "tiff-der",
+      "full_name": "Tiff Der",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "tino-ellis": {
+      "person_id": "tino-ellis",
+      "full_name": "Tino Ellis",
+      "photo_url": "./assets/islanders/us/s8_tino.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "tolu-ekundare": {
+      "person_id": "tolu-ekundare",
+      "full_name": "Tolu Ekundare",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "tom-jackson": {
+      "person_id": "tom-jackson",
+      "full_name": "Tom Jackson",
+      "photo_url": "./assets/universe/tom-jackson.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "tom-stroud": {
+      "person_id": "tom-stroud",
+      "full_name": "Tom Stroud",
+      "photo_url": "./assets/universe/tom-stroud.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Tom_Stroud",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T18:35:31.777169+00:00"
+    },
+    "trae-taylor": {
+      "person_id": "trae-taylor",
+      "full_name": "Trae Taylor",
+      "photo_url": "./assets/islanders/us/s8_trae.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "trevor-sova": {
+      "person_id": "trevor-sova",
+      "full_name": "Trevor Sova",
+      "photo_url": "./assets/universe/trevor-sova.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Trevor_Sova",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "trey-brunson": {
+      "person_id": "trey-brunson",
+      "full_name": "Trey Brunson",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "trinity-tatum": {
+      "person_id": "trinity-tatum",
+      "full_name": "Trinity Tatum",
+      "photo_url": "./assets/islanders/us/s8_trinity.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "vanessa": {
+      "person_id": "vanessa",
+      "full_name": "Vanessa",
+      "photo_url": "./assets/universe/vanessa.webp",
+      "source_url": "https://netflix.fandom.com/wiki/I_Am_Vanessa_Guillen",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "vanessa-papa": {
+      "person_id": "vanessa-papa",
+      "full_name": "Vanessa Papa",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "westley-baer": {
+      "person_id": "westley-baer",
+      "full_name": "Westley Baer",
+      "photo_url": "./assets/universe/westley-baer.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Westley_Baer",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "weston-richey": {
+      "person_id": "weston-richey",
+      "full_name": "Weston Richey",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "will-richardson": {
+      "person_id": "will-richardson",
+      "full_name": "Will Richardson",
+      "photo_url": "./assets/universe/will-richardson.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Perfect_Match",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "xander-boger": {
+      "person_id": "xander-boger",
+      "full_name": "Xander Boger",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "xanthi-perdikomatis": {
+      "person_id": "xanthi-perdikomatis",
+      "full_name": "Xanthi Perdikomatis",
+      "photo_url": "./assets/universe/xanthi-perdikomatis.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Xanthi",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "yamen-sanders": {
+      "person_id": "yamen-sanders",
+      "full_name": "Yamen Sanders",
+      "photo_url": "./assets/universe/yamen-sanders.jpg",
+      "source_url": "https://en.wikipedia.org/wiki/Yamen",
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "yasmin-toseafa": {
+      "person_id": "yasmin-toseafa",
+      "full_name": "Yasmin Toseafa",
+      "photo_url": "./assets/universe/yasmin-toseafa.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "yolanda": {
+      "person_id": "yolanda",
+      "full_name": "Yolanda",
+      "photo_url": "./assets/universe/yolanda.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "yoly-rojas": {
+      "person_id": "yoly-rojas",
+      "full_name": "Yoly Rojas",
+      "photo_url": "./assets/universe/yoly-rojas.webp",
+      "source_url": "https://netflix.fandom.com/wiki/To_Each%2C_Her_Own",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "zach-georgiou": {
+      "person_id": "zach-georgiou",
+      "full_name": "Zach Georgiou",
+      "photo_url": "./assets/islanders/us/s8_zach.jpg",
+      "source": "fandom_s8_cache",
+      "match_type": "exact_full_name",
+      "status": "reused_islanders",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "zaina": {
+      "person_id": "zaina",
+      "full_name": "Zaina",
+      "photo_url": null,
+      "source": null,
+      "match_type": "none",
+      "status": "missing",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "zanab-jaffrey": {
+      "person_id": "zanab-jaffrey",
+      "full_name": "Zanab Jaffrey",
+      "photo_url": "./assets/universe/zanab-jaffrey.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Zanab_Jaffrey",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "status": "cached",
+      "updated_at_utc": "2026-12-09T00:46:05.312828+00:00"
+    },
+    "zay-wilson": {
+      "person_id": "zay-wilson",
+      "full_name": "Zay Wilson",
+      "photo_url": "./assets/universe/zay-wilson.webp",
+      "source_url": "https://netflix.fandom.com/wiki/Perfect_Match",
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    },
+    "zelania-ann-marie": {
+      "person_id": "zelania-ann-marie",
+      "full_name": "Zelania Ann-Marie",
+      "photo_url": "./assets/universe/zelania-ann-marie.webp",
+      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29",
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "status": "fetched",
+      "updated_at_utc": "2026-12-10T04:56:44.722508+00:00"
+    }
+  }
+}

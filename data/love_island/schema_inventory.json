@@ -1,0 +1,323 @@
+{
+  "data/love_island/au_s8_wiki_tables.json": {
+    "type": "list",
+    "len": 4,
+    "sample_keys": [
+      "index",
+      "rows"
+    ]
+  },
+  "data/love_island/data_pipeline_tracker.json": {
+    "type": "dict",
+    "len": 3,
+    "sample_keys": [
+      "project",
+      "seasons",
+      "categories"
+    ]
+  },
+  "data/love_island/fandom_au_s8_photos.json": {
+    "type": "list",
+    "len": 22,
+    "sample_keys": [
+      "islander_id",
+      "short_name",
+      "full_name",
+      "photo_url",
+      "local_path",
+      "source"
+    ]
+  },
+  "data/love_island/fandom_us_s8_photos.json": {
+    "type": "list",
+    "len": 34,
+    "sample_keys": [
+      "islander_id",
+      "short_name",
+      "full_name",
+      "photo_url",
+      "local_path",
+      "source"
+    ]
+  },
+  "data/love_island/fandom_us_s8_tables.json": {
+    "type": "list",
+    "len": 7,
+    "sample_keys": [
+      "table_index",
+      "row_count",
+      "headers",
+      "rows"
+    ]
+  },
+  "data/love_island/file_map.json": {
+    "type": "dict",
+    "len": 2,
+    "sample_keys": [
+      "scanned_at",
+      "entries"
+    ]
+  },
+  "data/love_island/love_island_episodes.json": {
+    "type": "dict",
+    "len": 5,
+    "sample_keys": [
+      "show_id",
+      "name",
+      "network",
+      "episode_count",
+      "episodes"
+    ]
+  },
+  "data/love_island/love_island_usa_episodes.json": {
+    "type": "dict",
+    "len": 5,
+    "sample_keys": [
+      "show_id",
+      "name",
+      "network",
+      "episode_count",
+      "episodes"
+    ]
+  },
+  "data/love_island/roadmap_plan.json": {
+    "type": "dict",
+    "len": 3,
+    "sample_keys": [
+      "project",
+      "updated_at",
+      "workstreams"
+    ]
+  },
+  "data/love_island/tvmaze_au_s8_episodes.json": {
+    "type": "dict",
+    "len": 2,
+    "sample_keys": [
+      "show",
+      "episodes"
+    ]
+  },
+  "data/love_island/tvmaze_us_s8_episodes.json": {
+    "type": "dict",
+    "len": 2,
+    "sample_keys": [
+      "show",
+      "episodes"
+    ]
+  },
+  "data/love_island/us_s8_wiki_tables.json": {
+    "type": "list",
+    "len": 4,
+    "sample_keys": [
+      "table_index",
+      "row_count",
+      "rows"
+    ]
+  },
+  "site/data/au/episodes.json": {
+    "type": "list",
+    "len": 30,
+    "sample_keys": [
+      "episode_id",
+      "season",
+      "episode_number",
+      "airdate",
+      "title",
+      "summary",
+      "franchise",
+      "days"
+    ]
+  },
+  "site/data/au/events.json": {
+    "type": "list",
+    "len": 117,
+    "sample_keys": [
+      "event_id",
+      "season",
+      "ceremony_order",
+      "week_label",
+      "day_label",
+      "event_day",
+      "islander_short_name",
+      "partner_short_name",
+      "state_code",
+      "raw_cell_text",
+      "franchise"
+    ]
+  },
+  "site/data/au/fandom_final_couples.json": {
+    "type": "list",
+    "len": 0,
+    "sample_keys": []
+  },
+  "site/data/au/fandom_storylines.json": {
+    "type": "list",
+    "len": 0,
+    "sample_keys": []
+  },
+  "site/data/au/islanders.json": {
+    "type": "list",
+    "len": 22,
+    "sample_keys": [
+      "islander_id",
+      "season",
+      "full_name",
+      "short_name",
+      "age",
+      "hometown",
+      "entered_raw",
+      "exited_raw",
+      "entry_day",
+      "exit_day",
+      "outcome_status",
+      "franchise",
+      "occupation"
+    ]
+  },
+  "site/data/au/storylines.json": {
+    "type": "list",
+    "len": 13,
+    "sample_keys": [
+      "id",
+      "franchise",
+      "season",
+      "source",
+      "week_number",
+      "week_label",
+      "category",
+      "summary",
+      "days",
+      "source_row"
+    ]
+  },
+  "site/data/episodes.json": {
+    "type": "list",
+    "len": 36,
+    "sample_keys": [
+      "episode",
+      "airdate",
+      "days",
+      "active_islanders",
+      "coupled",
+      "votes",
+      "dumped",
+      "title"
+    ]
+  },
+  "site/data/events.json": {
+    "type": "list",
+    "len": 442,
+    "sample_keys": [
+      "ceremony_order",
+      "week_label",
+      "day_label",
+      "event_day",
+      "islander_short_name",
+      "partner_short_name",
+      "state_code",
+      "raw_cell_text"
+    ]
+  },
+  "site/data/islanders.json": {
+    "type": "list",
+    "len": 34,
+    "sample_keys": [
+      "islander_id",
+      "season",
+      "full_name",
+      "short_name",
+      "age",
+      "hometown",
+      "entered_raw",
+      "exited_raw",
+      "entry_day",
+      "exit_day",
+      "outcome_status"
+    ]
+  },
+  "site/data/us/episodes.json": {
+    "type": "list",
+    "len": 36,
+    "sample_keys": [
+      "episode_id",
+      "season",
+      "episode_number",
+      "airdate",
+      "title",
+      "summary",
+      "franchise",
+      "days"
+    ]
+  },
+  "site/data/us/events.json": {
+    "type": "list",
+    "len": 442,
+    "sample_keys": [
+      "event_id",
+      "season",
+      "ceremony_order",
+      "week_label",
+      "day_label",
+      "event_day",
+      "islander_short_name",
+      "partner_short_name",
+      "state_code",
+      "raw_cell_text",
+      "franchise"
+    ]
+  },
+  "site/data/us/fandom_final_couples.json": {
+    "type": "list",
+    "len": 7,
+    "sample_keys": [
+      "id",
+      "franchise",
+      "season",
+      "source",
+      "couple",
+      "islanders",
+      "status"
+    ]
+  },
+  "site/data/us/fandom_storylines.json": {
+    "type": "list",
+    "len": 17,
+    "sample_keys": [
+      "id",
+      "franchise",
+      "season",
+      "source",
+      "week_number",
+      "week_label",
+      "category",
+      "summary",
+      "days",
+      "table_index",
+      "source_row"
+    ]
+  },
+  "site/data/us/islanders.json": {
+    "type": "list",
+    "len": 34,
+    "sample_keys": [
+      "islander_id",
+      "season",
+      "full_name",
+      "short_name",
+      "age",
+      "hometown",
+      "entered_raw",
+      "exited_raw",
+      "entry_day",
+      "exit_day",
+      "outcome_status",
+      "franchise",
+      "occupation"
+    ]
+  },
+  "site/data/us/storylines.json": {
+    "type": "list",
+    "len": 0,
+    "sample_keys": []
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "max_observed_day": 32,
+  "pair_ceremonies": [
+    {
+      "islander_a": "Bryce",
+      "islander_b": "Trinity",
+      "ceremony_count": 12
+    },
+    {
+      "islander_a": "Melanie",
+      "islander_b": "Sincere",
+      "ceremony_count": 12
+    },
+    {
+      "islander_a": "Kayda",
+      "islander_b": "Zach",
+      "ceremony_count": 10
+    },
+    {
+      "islander_a": "Aniya",
+      "islander_b": "KC",
+      "ceremony_count": 8
+    },
+    {
+      "islander_a": "Beatriz",
+      "islander_b": "Gabriel",
+      "ceremony_count": 4
+    },
+    {
+      "islander_a": "KC",
+      "islander_b": "Tierra",
+      "ceremony_count": 4
+    },
+    {
+      "islander_a": "Corbin",
+      "islander_b": "Kenzie",
+      "ceremony_count": 4
+    },
+    {
+      "islander_a": "Dylan",
+      "islander_b": "Kenzie",
+      "ceremony_count": 4
+    },
+    {
+      "islander_a": "Gabriel",
+      "islander_b": "Jen",
+      "ceremony_count": 4
+    },
+    {
+      "islander_a": "Corbin",
+      "islander_b": "Parmida",
+      "ceremony_count": 4
+    },
+    {
+      "islander_a": "Caleb",
+      "islander_b": "Jaiden",
+      "ceremony_count": 4
+    },
+    {
+      "islander_a": "Aniya",
+      "islander_b": "Carl",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Beatriz",
+      "islander_b": "Sean",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Kenzie",
+      "islander_b": "Zach",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Caleb",
+      "islander_b": "Kenzie",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Sincere",
+      "islander_b": "Sol",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Caleb",
+      "islander_b": "Sol",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Gal",
+      "islander_b": "Jen",
+      "ceremony_count": 2
+    },
+    {
+      "islander_a": "Amora",
+      "islander_b": "Gal",
+      "ceremony_count": 2
+    }
+  ],
+  "partner_transitions": [
+    {
+      "from_partner": "KC",
+      "to_partner": "Carl",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Sean",
+      "to_partner": "Gabriel",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Aniya",
+      "to_partner": "Tierra",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Zach",
+      "to_partner": "Corbin",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Corbin",
+      "to_partner": "Caleb",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Caleb",
+      "to_partner": "Corbin",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Corbin",
+      "to_partner": "Dylan",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Melanie",
+      "to_partner": "Sol",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Sol",
+      "to_partner": "Melanie",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Kenzie",
+      "to_partner": "Kayda",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Beatriz",
+      "to_partner": "Jen",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Kenzie",
+      "to_partner": "Parmida",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Kenzie",
+      "to_partner": "Sol",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Sol",
+      "to_partner": "Jaiden",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Gabriel",
+      "to_partner": "Gal",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Sincere",
+      "to_partner": "Caleb",
+      "switch_count": 1
+    },
+    {
+      "from_partner": "Jen",
+      "to_partner": "Amora",
+      "switch_count": 1
+    }
+  ]
+}

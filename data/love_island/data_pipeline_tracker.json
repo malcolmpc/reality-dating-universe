@@ -1,0 +1,52 @@
+{
+  "project": "Love Island Data Tracker (US & AU)",
+  "seasons": [
+    8
+  ],
+  "categories": [
+    {
+      "id": "cat_1_extended_wiki",
+      "name": "1. Extended Wiki Data",
+      "status": "completed",
+      "completed": true,
+      "artifacts": [
+        "data/love_island/fandom_us_s8_tables.json",
+        "site/data/us/fandom_storylines.json",
+        "site/data/us/fandom_final_couples.json",
+        "site/data/au/storylines.json",
+        "data/love_island/fandom_us_s8_photos.json",
+        "data/love_island/fandom_au_s8_photos.json",
+        "site/assets/islanders/us/",
+        "site/assets/islanders/au/"
+      ],
+      "notes": "US S8 (17 storylines, 7 final couples, 34/34 photos) and AU S8 (13 storylines, 22/22 photos) fetched and verified."
+    },
+    {
+      "id": "cat_2_tv_metadata",
+      "name": "2. TV Metadata & Episode APIs (TVMaze)",
+      "status": "in_progress",
+      "completed": false,
+      "artifacts": [
+        "data/love_island/tvmaze_us_s8_episodes.json",
+        "data/love_island/tvmaze_au_s8_episodes.json"
+      ],
+      "notes": "Fetched locally (US S8: 36/36 matched; AU S8: 29/30 matched once normalized to YYYY-MM-DD, Ep 30 2026-12-16 pending). Still needs merge into site/data/*/episodes.json."
+    },
+    {
+      "id": "cat_3_community_datasets",
+      "name": "3. Community Datasets",
+      "status": "not_started",
+      "completed": false,
+      "artifacts": [],
+      "notes": "Historical multi-season CSVs/tables for cast demographics, couple histories, and voting trends."
+    },
+    {
+      "id": "cat_4_social_transcripts",
+      "name": "4. Social & Transcript Signals",
+      "status": "not_started",
+      "completed": false,
+      "artifacts": [],
+      "notes": "Episode discussion threads, sentiment/topic shifts, cast mention volume, or subtitle/transcript snippets anchored to airdate_iso."
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "medallion_layer": "bronze",
+  "source_name": "wikipedia_participants_table",
+  "show_key": "LOVE_IS_BLIND",
+  "captured_at_utc": "2026-12-08T23:53:35.169744+00:00",
+  "record_count": 41,
+  "records": [
+    {
+      "season": 1,
+      "full_name": "Lauren Speed",
+      "age": 32,
+      "occupation": "Content Creator",
+      "result": "Married"
+    },
+    {
+      "season": 1,
+      "full_name": "Cameron Hamilton",
+      "age": 28,
+      "occupation": "Data Scientist",
+      "result": "Married"
+    },
+    {
+      "season": 1,
+      "full_name": "Amber Pike",
+      "age": 27,
+      "occupation": "Ex-Tank Mechanic",
+      "result": "Married"
+    },
+    {
+      "season": 1,
+      "full_name": "Matthew Barnett",
+      "age": 27,
+      "occupation": "Engineer",
+      "result": "Married"
+    },
+    {
+      "season": 1,
+      "full_name": "Giannina Gibelli",
+      "age": 25,
+      "occupation": "Business Owner",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Damian Powers",
+      "age": 27,
+      "occupation": "Ex-General Manager",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Jessica Batten",
+      "age": 34,
+      "occupation": "Regional Manager",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Mark Cuevas",
+      "age": 24,
+      "occupation": "Fitness Trainer",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Kelly Chase",
+      "age": 33,
+      "occupation": "Holistic Health and Empowerment Coach",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Kenny Barnes",
+      "age": 27,
+      "occupation": "Sales",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Diamond Jack",
+      "age": 28,
+      "occupation": "Former NBA Dancer",
+      "result": "Split before Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Carlton Morton",
+      "age": 34,
+      "occupation": "Social Media Marketer",
+      "result": "Split before Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Danielle Drouin",
+      "age": 27,
+      "occupation": "Yoga Instructor",
+      "result": "Split before Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Rory Newbrough",
+      "age": 28,
+      "occupation": "Senior Consultant and Content Creator",
+      "result": "Split before Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Lexie Skipper",
+      "age": 26,
+      "occupation": "Sales Manager",
+      "result": "Split before Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Westley Baer",
+      "age": 27,
+      "occupation": "Sales Manager and Life Coach",
+      "result": "Split before Wedding"
+    },
+    {
+      "season": 1,
+      "full_name": "Lauren Chamblin",
+      "short_name": "LC",
+      "age": 26,
+      "occupation": "Recruiter and Account Executive",
+      "result": "Not engaged"
+    },
+    {
+      "season": 2,
+      "full_name": "Iyanna McNeely",
+      "age": 27,
+      "occupation": "Program Coordinator",
+      "result": "Married"
+    },
+    {
+      "season": 2,
+      "full_name": "Jarrette Jones",
+      "age": 32,
+      "occupation": "Project Manager",
+      "result": "Married"
+    },
+    {
+      "season": 2,
+      "full_name": "Danielle Ruhl",
+      "age": 29,
+      "occupation": "Associate Director of Marketing",
+      "result": "Married"
+    },
+    {
+      "season": 2,
+      "full_name": "Nick Thompson",
+      "age": 36,
+      "occupation": "VP of Product Marketing",
+      "result": "Married"
+    },
+    {
+      "season": 2,
+      "full_name": "Natalie Lee",
+      "age": 29,
+      "occupation": "Consulting Manager",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 2,
+      "full_name": "Shayne Jansen",
+      "age": 32,
+      "occupation": "Realtor",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 2,
+      "full_name": "Deepti Vempati",
+      "age": 31,
+      "occupation": "Information Data Analyst",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 2,
+      "full_name": "Abhishek Chatterjee",
+      "short_name": "Shake",
+      "age": 33,
+      "occupation": "Veterinarian and House DJ",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 2,
+      "full_name": "Mallory Zapata",
+      "age": 32,
+      "occupation": "Communications Manager",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 2,
+      "full_name": "Salvador Perez",
+      "age": 31,
+      "occupation": "Executive Assistant",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 2,
+      "full_name": "Shaina Hurley",
+      "age": 32,
+      "occupation": "Freelance Hairstylist",
+      "result": "Split before Wedding"
+    },
+    {
+      "season": 2,
+      "full_name": "Kyle Abrams",
+      "age": 29,
+      "occupation": "Glazier",
+      "result": "Split before Wedding"
+    },
+    {
+      "season": 2,
+      "full_name": "Caitlin McKee",
+      "age": 31,
+      "occupation": "Medical Sales Professional",
+      "result": "Split before Wedding"
+    },
+    {
+      "season": 2,
+      "full_name": "James Miller",
+      "short_name": "Joey",
+      "age": 30,
+      "occupation": "Business Strategy Consultant",
+      "result": "Split before Wedding"
+    },
+    {
+      "season": 3,
+      "full_name": "Alexa Alfia",
+      "age": 29,
+      "occupation": "Insurance Manager",
+      "result": "Married"
+    },
+    {
+      "season": 3,
+      "full_name": "Brennon Lemieux",
+      "age": 32,
+      "occupation": "Sales Manager",
+      "result": "Married"
+    },
+    {
+      "season": 3,
+      "full_name": "Colleen Reed",
+      "age": 25,
+      "occupation": "Ballet Dancer and Digital PR Strategist",
+      "result": "Married"
+    },
+    {
+      "season": 3,
+      "full_name": "Matt Bolton",
+      "age": 27,
+      "occupation": "VP of Aerospace Manufacturing & Co.",
+      "result": "Married"
+    },
+    {
+      "season": 3,
+      "full_name": "Zanab Jaffrey",
+      "age": 31,
+      "occupation": "Flight Attendant",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 3,
+      "full_name": "Cole Barnett",
+      "age": 26,
+      "occupation": "Realtor",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 3,
+      "full_name": "Raven Ross",
+      "age": 27,
+      "occupation": "Pilates Instructor",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 3,
+      "full_name": "Sikiru Alagbada",
+      "short_name": "SK",
+      "age": 34,
+      "occupation": "Data Engineer",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 3,
+      "full_name": "Nancy Rodriguez",
+      "age": 31,
+      "occupation": "Speech Pathologist and Real Estate Investor",
+      "result": "Split at Wedding"
+    },
+    {
+      "season": 3,
+      "full_name": "Bartise Bowden",
+      "age": 25,
+      "occupation": "Accountant",
+      "result": "Split at Wedding"
+    }
+  ]
+}

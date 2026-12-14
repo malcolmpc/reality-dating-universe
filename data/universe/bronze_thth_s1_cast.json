@@ -1,0 +1,136 @@
+{
+  "medallion_layer": "bronze",
+  "source_name": "wikipedia_season_cast",
+  "show_key": "TOO_HOT_TO_HANDLE",
+  "captured_at_utc": "2026-12-08T23:53:35.167550+00:00",
+  "record_count": 14,
+  "records": [
+    {
+      "season": 1,
+      "full_name": "Bryce Hirschberg",
+      "age": 29,
+      "residence": "Venice, California",
+      "entered": "Episode 3",
+      "exited": "Episode 8",
+      "status": "Winner"
+    },
+    {
+      "season": 1,
+      "full_name": "Chloe Veitch",
+      "age": 21,
+      "residence": "Essex, England",
+      "entered": "Episode 1",
+      "exited": "Episode 8",
+      "status": "Winner"
+    },
+    {
+      "season": 1,
+      "full_name": "David Birtwistle",
+      "age": 28,
+      "residence": "London, England",
+      "entered": "Episode 1",
+      "exited": "Episode 8",
+      "status": "Winner"
+    },
+    {
+      "season": 1,
+      "full_name": "Francesca Farago",
+      "age": 27,
+      "residence": "Vancouver, British Columbia, Canada",
+      "entered": "Episode 1",
+      "exited": "Episode 8",
+      "status": "Winner"
+    },
+    {
+      "season": 1,
+      "full_name": "Harry Jowsey",
+      "age": 22,
+      "residence": "Gold Coast, Queensland, Australia",
+      "entered": "Episode 1",
+      "exited": "Episode 8",
+      "status": "Winner"
+    },
+    {
+      "season": 1,
+      "full_name": "Kelechi Dyke",
+      "short_name": "Kelz",
+      "age": 27,
+      "residence": "London, England",
+      "entered": "Episode 1",
+      "exited": "Episode 8",
+      "status": "Winner"
+    },
+    {
+      "season": 1,
+      "full_name": "Lydia Clyma",
+      "age": 22,
+      "residence": "Portsmouth, England",
+      "entered": "Episode 6",
+      "exited": "Episode 8",
+      "status": "Winner"
+    },
+    {
+      "season": 1,
+      "full_name": "Nicole O'Brien",
+      "age": 23,
+      "residence": "County Cork, Ireland",
+      "entered": "Episode 1",
+      "exited": "Episode 8",
+      "status": "Winner"
+    },
+    {
+      "season": 1,
+      "full_name": "Rhonda Paul",
+      "age": 27,
+      "residence": "Atlanta, Georgia, United States",
+      "entered": "Episode 1",
+      "exited": "Episode 8",
+      "status": "Winner"
+    },
+    {
+      "season": 1,
+      "full_name": "Sharron Townsend",
+      "age": 25,
+      "residence": "Camden, New Jersey, USA",
+      "entered": "Episode 1",
+      "exited": "Episode 8",
+      "status": "Winner"
+    },
+    {
+      "season": 1,
+      "full_name": "Kori Sampson",
+      "age": 23,
+      "residence": "Plymouth, England",
+      "entered": "Episode 6",
+      "exited": "Episode 8",
+      "status": "Eliminated"
+    },
+    {
+      "season": 1,
+      "full_name": "Madison Wyborny",
+      "age": 20,
+      "residence": "Los Angeles, California, USA",
+      "entered": "Episode 6",
+      "exited": "Episode 8",
+      "status": "Eliminated"
+    },
+    {
+      "season": 1,
+      "full_name": "Matthew Smith",
+      "age": 29,
+      "residence": "Highlands Ranch, Colorado, USA",
+      "entered": "Episode 1",
+      "exited": "Episode 6",
+      "status": "Quit"
+    },
+    {
+      "season": 1,
+      "full_name": "Haley Cureton",
+      "age": 20,
+      "residence": "Jacksonville, Florida, USA",
+      "entered": "Episode 1",
+      "exited": "Episode 6",
+      "status": "Eliminated"
+    }
+  ]
+}

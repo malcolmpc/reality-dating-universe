@@ -1,0 +1,813 @@
+{
+  "medallion_layer": "bronze",
+  "source_name": "wikipedia_participants_table",
+  "show_key": "LOVE_IS_BLIND",
+  "captured_at_utc": "2026-12-09T16:17:07.776033+00:00",
+  "record_count": 92,
+  "records": [
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Jasmine Chamberlain",
+      "age": 29,
+      "occupation": "Mental Health Nurse",
+      "hometown": "London, England",
+      "result": "Married"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Bobby Johnson",
+      "age": 33,
+      "occupation": "Luxury Shopping Guide",
+      "hometown": "Staffordshire, England",
+      "result": "Married"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Nicole Stevens",
+      "age": 29,
+      "occupation": "Head of Brand and Marketing",
+      "hometown": "Surrey, England",
+      "result": "Split after the Reunion"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Benaiah Grunewald Brydie",
+      "age": 33,
+      "occupation": "Structural Landscaper",
+      "hometown": "Preston, England",
+      "result": "Split after the Reunion"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Sabrina Egerton",
+      "age": 35,
+      "occupation": "Director of Marketing and Communications",
+      "hometown": "Belfast, Northern Ireland",
+      "result": "Split after the Wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Steven Smith",
+      "age": 37,
+      "occupation": "Gym Owner",
+      "hometown": "London, England",
+      "result": "Split after the Wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Demi Brown",
+      "age": 30,
+      "occupation": "Safeguarding and Attendance Manager",
+      "hometown": "London, England",
+      "result": "Split at the altar"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Ollie Sutherland",
+      "age": 33,
+      "occupation": "Software Sales",
+      "hometown": "London, England",
+      "result": "Split at the altar"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Catherine Richards",
+      "age": 29,
+      "occupation": "Dental Nurse",
+      "hometown": "Jersey, Channel Islands",
+      "result": "Split at the altar"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Freddie Powell",
+      "age": 32,
+      "occupation": "Funeral Director",
+      "hometown": "Bolton, England",
+      "result": "Split at the altar"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Maria Benkhermaz",
+      "age": 30,
+      "occupation": "Makeup Artist",
+      "hometown": "Southampton, England",
+      "result": "Split at the altar"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Tom Stroud",
+      "age": 38,
+      "occupation": "PR and Advertising Consultant",
+      "hometown": "London, England",
+      "result": "Split at the altar"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Sam Klein",
+      "age": 31,
+      "occupation": "Product Design Manager",
+      "hometown": "London, England",
+      "result": "Briefly engaged to Nicole; split before the wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Olivia Lavelle",
+      "age": 28,
+      "occupation": "Creative Project Director",
+      "hometown": "London, England",
+      "result": "Briefly engaged off-camera, split before the wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Conor Griffin",
+      "age": 31,
+      "occupation": "Health Food Business Owner",
+      "hometown": "Dublin, Republic of Ireland",
+      "result": "Briefly engaged off-camera, split before the wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Aaron Murrell",
+      "age": 33,
+      "occupation": "Chicken Restaurateur",
+      "hometown": "Milton Keynes, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Charlie Mawson",
+      "age": 34,
+      "occupation": "Gym General Manager",
+      "hometown": "Hertfordshire, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Ella Liliana",
+      "age": 27,
+      "occupation": "Social Worker",
+      "hometown": "Derbyshire, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Elle",
+      "age": 27,
+      "occupation": "Graphic Designer",
+      "hometown": "London, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Jake Singleton-Hill",
+      "age": 32,
+      "occupation": "Civil Engineer",
+      "hometown": "Leicestershire, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Joanes",
+      "age": 31,
+      "occupation": "Resident Service Manager",
+      "hometown": "Luton, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Jordan Baker",
+      "age": 32,
+      "occupation": "Fashion Tech Founder",
+      "hometown": "Surrey, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Lisa Hendrie",
+      "age": 34,
+      "occupation": "Baby Photographer",
+      "hometown": "Edinburgh, Scotland",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Natasha Waters",
+      "age": 32,
+      "occupation": "Careers Coordinator",
+      "hometown": "Cheshire, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Priyanka Grewal",
+      "short_name": "Priya",
+      "age": 37,
+      "occupation": "Procurement Manager",
+      "hometown": "Berkshire, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Ria Prosser",
+      "age": 34,
+      "occupation": "Commercial Contracts Manager",
+      "hometown": "London, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Richie",
+      "age": 30,
+      "occupation": "Sports Turf Maintenance Director",
+      "hometown": "Gloucestershire, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Ryan Williams",
+      "age": 31,
+      "occupation": "Techno DJ and Cellist",
+      "hometown": "Edinburgh, Scotland",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Sharlotte Ritchie",
+      "age": 35,
+      "occupation": "Global Communications Director",
+      "hometown": "London, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 1,
+      "full_name": "Shirley Bekker",
+      "age": 27,
+      "occupation": "Junior Doctor",
+      "hometown": "London, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Kieran Holmes-Darby",
+      "age": 28,
+      "occupation": "Gaming Entrepreneur",
+      "hometown": "London, England",
+      "result": "Married"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Megan Jupp",
+      "age": 28,
+      "occupation": "Dance and Fitness Instructor",
+      "hometown": "London, England",
+      "result": "Married"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Ashleigh Berry",
+      "age": 30,
+      "occupation": "Cabin Crew Manager",
+      "hometown": "Surrey, England",
+      "result": "Split after the wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Billy Jervis",
+      "age": 35,
+      "occupation": "Army Physical Trainer",
+      "hometown": "Bangor, Northern Ireland",
+      "result": "Split after the wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Kal Pasha",
+      "age": 32,
+      "occupation": "Gym Owner",
+      "hometown": "Wigan, England",
+      "result": "Split after the wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Sarover Aujla",
+      "age": 29,
+      "occupation": "Medical Company Owner",
+      "hometown": "Buckinghamshire, England",
+      "result": "Split after the wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Bardha Krasniqi",
+      "age": 32,
+      "occupation": "Sales and Marketing Director",
+      "hometown": "London, England",
+      "result": "Split at the altar"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Jed Chouman",
+      "age": 31,
+      "occupation": "Configuration Manager",
+      "hometown": "Essex, England",
+      "result": "Split at the altar"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Katisha Atkinson",
+      "age": 31,
+      "occupation": "Nanny and Makeup Artist",
+      "hometown": "Dumfries, Scotland",
+      "result": "Split before the wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Javen Palmer",
+      "age": 28,
+      "occupation": "Health Coach",
+      "hometown": "Kent, England",
+      "result": "Split before the wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Aanu",
+      "age": 29,
+      "occupation": "Singer",
+      "hometown": "Essex, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Amy Jane",
+      "age": 33,
+      "occupation": "Primary School Teacher",
+      "hometown": "Brecon, Wales",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Charlie Antony",
+      "age": 28,
+      "occupation": "Electrical Engineer",
+      "hometown": "Essex, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Chris O'Byrne",
+      "age": 33,
+      "occupation": "Project Manager",
+      "hometown": "Sussex, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Christine Hogan",
+      "age": 35,
+      "occupation": "Human Resources Operations Lead",
+      "hometown": "Athlacca, Republic of Ireland",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Danielle Kelly",
+      "age": 33,
+      "occupation": "Estate Agent",
+      "hometown": "Portsmouth, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Demola Mann",
+      "age": 31,
+      "occupation": "Financial Analyst",
+      "hometown": "Essex, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Holly Kingdon",
+      "age": 30,
+      "occupation": "Private Chef",
+      "hometown": "London, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Jack Rogers",
+      "age": 33,
+      "occupation": "App Creator and Founder",
+      "hometown": "London, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "James Clark",
+      "age": 36,
+      "occupation": "Real Estate Manager",
+      "hometown": "Skegness, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Jordan",
+      "age": 29,
+      "occupation": "Lift Engineer",
+      "hometown": "Bristol, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Laurie Marie",
+      "age": 37,
+      "occupation": "Interior Stylist",
+      "hometown": "London, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Loll Sturgess",
+      "age": 31,
+      "occupation": "Sales Account Manager",
+      "hometown": "Bedfordshire, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Patrick Justus",
+      "age": 33,
+      "occupation": "Human Design Coach",
+      "hometown": "London, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Ross B",
+      "age": 32,
+      "occupation": "Builder",
+      "hometown": "Dunstable, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Ross Millington",
+      "age": 30,
+      "occupation": "Barber Shop Owner",
+      "hometown": "Cheshire, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Sophie Willett",
+      "age": 28,
+      "occupation": "Senior Commercial Manager",
+      "hometown": "Manchester, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Tara Mason",
+      "age": 33,
+      "occupation": "Café Owner",
+      "hometown": "Wicklow, Republic of Ireland",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Tom Jackson",
+      "age": 35,
+      "occupation": "Retired Pub Landlord",
+      "hometown": "London, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Yolanda",
+      "age": 26,
+      "occupation": "Specialist Occupational Therapist",
+      "hometown": "Hampshire, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Sophie Tregaskiss",
+      "age": 27,
+      "occupation": "Operations Team Leader",
+      "hometown": "Greater Manchester, England",
+      "result": "Married"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Taylor Burgen",
+      "age": 31,
+      "occupation": "Head of Sales",
+      "hometown": "Hertfordshire, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Ciara Murphy",
+      "age": 29,
+      "occupation": "Pilates Instructor",
+      "hometown": "London, England",
+      "result": "Married"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Ajay Cheema",
+      "age": 33,
+      "occupation": "Fitness Coach",
+      "hometown": "London, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Faye Domaille",
+      "age": 28,
+      "occupation": "Executive Assistant",
+      "hometown": "London, England",
+      "result": "Married"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Jack Bradshaw",
+      "age": 30,
+      "occupation": "Chef",
+      "hometown": "Cornwall, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Francesca Emmanuel",
+      "age": 29,
+      "occupation": "HR Associate",
+      "hometown": "London, England",
+      "result": "Married"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Joseph Subuola",
+      "age": 33,
+      "occupation": "Senior Project Manager",
+      "hometown": "London, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Cuba Riggs",
+      "age": 29,
+      "occupation": "Yoga and Fitness Instructor",
+      "hometown": "London, England",
+      "result": "Split before the wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Ryan Roberts",
+      "age": 33,
+      "occupation": "Public Speaker and Entrepreneur",
+      "hometown": "Manchester, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Yasmin Toseafa",
+      "age": 32,
+      "occupation": "Physician Associate",
+      "hometown": "London, England",
+      "result": "Split before the wedding"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Jordan Taylor",
+      "age": 29,
+      "occupation": "Teacher",
+      "hometown": "Birmingham, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Alex Begyinah",
+      "age": 33,
+      "occupation": "Business Management Manager",
+      "hometown": "Birmingham, England",
+      "result": "Not engaged"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Blue Braithwaite",
+      "age": 32,
+      "occupation": "Plasterer",
+      "hometown": "London, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Chevanique T",
+      "age": 29,
+      "occupation": "Sexual Health Nurse",
+      "hometown": "Birmingham, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "George Morgan",
+      "age": 32,
+      "occupation": "Bank Relationship Manager and Wine Bar Owner",
+      "hometown": "Derby, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Hannah Connolly",
+      "age": 27,
+      "occupation": "Chartered Accountant",
+      "hometown": "Leeds, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Jacob",
+      "age": 32,
+      "occupation": "Business Owner",
+      "hometown": "Colchester, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Jonathan Harrold",
+      "age": 32,
+      "occupation": "Tech Recruiter",
+      "hometown": "Hertfordshire, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Katie Linsky",
+      "age": 30,
+      "occupation": "Project Manager",
+      "hometown": "Doncaster, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Komel Waqar",
+      "age": 34,
+      "occupation": "Senior Finance Officer",
+      "hometown": "Glasgow, Scotland"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Luke Watson",
+      "age": 29,
+      "occupation": "Planning Officer",
+      "hometown": "Doncaster, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Lydia James",
+      "age": 31,
+      "occupation": "Senior Product Manager",
+      "hometown": "Cardiff, Wales"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Met Emir",
+      "age": 35,
+      "occupation": "Technology Recruiter",
+      "hometown": "London"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Mike Mitchell",
+      "age": 31,
+      "occupation": "Teaching Assistant",
+      "hometown": "Preston, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Monum",
+      "age": 29,
+      "occupation": "Audiologist",
+      "hometown": "Bury, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Nieve Ewing",
+      "age": 27,
+      "occupation": "Car Salesperson",
+      "hometown": "Perth, Scotland"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Sammy Harper",
+      "age": 31,
+      "occupation": "Wellbeing Coach and Entrepreneur",
+      "hometown": "Manchester, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Si Bucknell",
+      "age": 36,
+      "occupation": "Motorsport Technician",
+      "hometown": "Gloucestershire, England"
+    },
+    {
+      "edition": "UK",
+      "season": 3,
+      "full_name": "Zelania Ann-Marie",
+      "age": 29,
+      "occupation": "Marketing Manager",
+      "hometown": "London, England"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Demola Ayilara",
+      "age": 31,
+      "occupation": "Financial Analyst",
+      "hometown": "Essex, England"
+    },
+    {
+      "edition": "UK",
+      "season": 2,
+      "full_name": "Holly",
+      "age": 30,
+      "occupation": "Private Chef",
+      "hometown": "London, England"
+    }
+  ]
+}

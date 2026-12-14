@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>People — Reality Universe</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <h1>Reality Universe</h1>
+      <p class="universe-subtitle">Cast members, shows &amp; appearances</p>
+    </div>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="./index.html">Home</a>
+      <a href="./people.html" class="is-active">People</a>
+      <a href="./shows.html">Shows</a>
+      <a href="./relationships.html">Relationships</a>
+    </nav>
+  </header>
+
+  <main class="site-main universe-view">
+    <header class="universe-header">
+      <div>
+        <h2>People</h2>
+        <p id="people-count" class="universe-subtitle">Loading cast...</p>
+      </div>
+    </header>
+
+    <div class="universe-controls">
+      <div id="franchise-filters" class="universe-filters" role="group" aria-label="Filter by show"></div>
+      <div class="universe-search-row">
+        <input
+          id="people-search"
+          type="search"
+          class="universe-search"
+          placeholder="Search name, show, or season..."
+          aria-label="Search cast members"
+        />
+        <label class="universe-toggle">
+          <input id="crossovers-only" type="checkbox" />
+          <span>Crossovers only</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="universe-layout">
+      <div id="cast-list" class="universe-cast-list"></div>
+      <aside id="profile-panel" class="universe-profile-panel" aria-live="polite">
+        <p class="universe-muted">Click a cast member to view their appearances.</p>
+      </aside>
+    </div>
+  </main>
+
+  <script type="module">
+    const params = new URLSearchParams(window.location.search);
+    const state = {
+      cast: [],
+      franchise: params.get("franchise") || "ALL",
+      query: params.get("q") || "",
+      crossoversOnly: params.get("crossovers") === "1",
+      selectedId: params.get("person") || null,
+    };
+
+    const countEl = document.getElementById("people-count");
+    const filtersEl = document.getElementById("franchise-filters");
+    const listEl = document.getElementById("cast-list");
+    const panelEl = document.getElementById("profile-panel");
+    const searchEl = document.getElementById("people-search");
+    const crossEl = document.getElementById("crossovers-only");
+
+    function esc(v) {
+      return String(v ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#39;");
+    }
+
+    function formatShow(code) {
+      if (!code || code === "ALL") return "All Shows";
+      return String(code)
+        .split("_")
+        .filter(Boolean)
+        .map((p) => (["US", "AU", "UK"].includes(p) ? p : p[0] + p.slice(1).toLowerCase()))
+        .join(" ");
+    }
+
+    function personShows(person) {
+      const s = new Set(person?.metrics?.franchises_seen || []);
+      for (const a of person?.appearances || []) if (a?.franchise) s.add(a.franchise);
+      if (person?.origin_franchise) s.add(person.origin_franchise);
+      return Array.from(s);
+    }
+
+    function filteredCast() {
+      const q = state.query.trim().toLowerCase();
+      return state.cast.filter((p) => {
+        if (state.crossoversOnly && !p?.metrics?.is_crossover) return false;
+        if (state.franchise !== "ALL" && !personShows(p).includes(state.franchise)) return false;
+        if (q) {
+          const text = [
+            p.full_name,
+            p.short_name,
+            p.origin_franchise,
+            ...(p.appearances || []).map((a) => `${a.franchise} S${a.season} ${a.outcome_status || ""}`),
+          ]
+            .filter(Boolean)
+            .join(" ")
+            .toLowerCase();
+          if (!text.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderFilters() {
+      const shows = new Set();
+      for (const p of state.cast) for (const f of personShows(p)) shows.add(f);
+      const list = ["ALL", ...Array.from(shows).sort((a, b) => formatShow(a).localeCompare(formatShow(b)))];
+
+      filtersEl.innerHTML = list
+        .map(
+          (f) =>
+            `<button type="button" class="universe-chip ${state.franchise === f ? "is-active" : ""}" data-show="${esc(f)}">${esc(formatShow(f))}</button>`
+        )
+        .join("");
+
+      filtersEl.querySelectorAll("[data-show]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.franchise = btn.getAttribute("data-show") || "ALL";
+          render();
+        });
+      });
+    }
+
+    function renderProfile() {
+      const person = state.cast.find((p) => p.person_id === state.selectedId);
+      if (!person) {
+        panelEl.innerHTML = `<p class="universe-muted">Click a cast member to view their appearances.</p>`;
+        return;
+      }
+
+      const apps = [...(person.appearances || [])].sort((a, b) => (Number(a.season) || 0) - (Number(b.season) || 0));
+      panelEl.innerHTML = `
+        <div class="universe-profile-header">
+          <div>
+            <h3>${esc(person.full_name)}</h3>
+            <p class="universe-card-meta">${esc(formatShow(person.origin_franchise || "Origin N/A"))}${person.latest_age != null ? ` · Age ${esc(person.latest_age)}` : ""}</p>
+          </div>
+          <button type="button" id="close-profile" class="universe-close-btn" aria-label="Close">&times;</button>
+        </div>
+        <div class="universe-profile-section">
+          <h4>Appearances (${apps.length})</h4>
+          <ul class="universe-appearance-list">
+            ${apps
+              .map(
+                (a) => `<li class="universe-appearance-item">
+                  <div class="universe-app-header">
+                    <strong>${esc(formatShow(a.franchise))}${a.season != null ? ` S${esc(a.season)}` : ""}</strong>
+                    <span>${esc(a.outcome_status || "")}</span>
+                  </div>
+                </li>`
+              )
+              .join("") || `<li class="universe-muted">No appearances recorded.</li>`}
+          </ul>
+        </div>
+      `;
+
+      document.getElementById("close-profile")?.addEventListener("click", () => {
+        state.selectedId = null;
+        renderProfile();
+        renderList();
+      });
+    }
+
+    function renderList() {
+      const items = filteredCast();
+      countEl.textContent = `Showing ${items.length} of ${state.cast.length} cast members`;
+
+      listEl.innerHTML = items.length
+        ? items
+            .map((p) => {
+              const selected = p.person_id === state.selectedId ? "is-selected" : "";
+              return `
+                <article class="universe-card ${selected}" data-id="${esc(p.person_id)}" tabindex="0" role="button">
+                  <div class="universe-card-top">
+                    <div>
+                      <h3 class="universe-card-name">${esc(p.full_name)}</h3>
+                      <p class="universe-card-meta">${esc(formatShow(p.origin_franchise || "Origin N/A"))}${p.latest_age != null ? ` · Age ${esc(p.latest_age)}` : ""}</p>
+                    </div>
+                    ${p?.metrics?.is_crossover ? `<span class="universe-badge">Crossover</span>` : ""}
+                  </div>
+                </article>
+              `;
+            })
+            .join("")
+        : `<p class="universe-muted">No cast members match those filters.</p>`;
+
+      listEl.querySelectorAll("[data-id]").forEach((card) => {
+        const pick = () => {
+          state.selectedId = card.getAttribute("data-id");
+          renderList();
+          renderProfile();
+        };
+        card.addEventListener("click", pick);
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            pick();
+          }
+        });
+      });
+    }
+
+    function render() {
+      renderFilters();
+      renderList();
+      renderProfile();
+    }
+
+    searchEl.value = state.query;
+    crossEl.checked = state.crossoversOnly;
+    searchEl.addEventListener("input", (e) => {
+      state.query = e.target.value || "";
+      renderList();
+    });
+    crossEl.addEventListener("change", (e) => {
+      state.crossoversOnly = Boolean(e.target.checked);
+      renderList();
+    });
+
+    try {
+      const res = await fetch("./data/universe/cast.json", { cache: "no-store" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      state.cast = await res.json();
+      render();
+    } catch {
+      countEl.textContent = "Could not load cast data.";
+      listEl.innerHTML = `<p class="universe-muted">Could not load ./data/universe/cast.json.</p>`;
+    }
+  </script>
+</body>
+</html>

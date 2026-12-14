@@ -1,0 +1,163 @@
+{
+  "build_au_s8_db.py": {
+    "urls": [],
+    "io_strings": [
+      "data/love_island/au_s8_wiki_tables.json",
+      "data/love_island/love_island.sqlite"
+    ]
+  },
+  "build_s8_db.py": {
+    "urls": [],
+    "io_strings": [
+      "data/love_island",
+      "love_island.sqlite",
+      "love_island_usa_episodes.json",
+      "n/a",
+      "us_s8_wiki_tables.json"
+    ]
+  },
+  "episode_report.py": {
+    "urls": [],
+    "io_strings": [
+      "data/love_island",
+      "love_island.sqlite",
+      "s8_episode_report.csv",
+      "us_s8_wiki_tables.json"
+    ]
+  },
+  "episodes_grabber.py": {
+    "urls": [
+      "https://api.tvmaze.com/search/shows",
+      "https://api.tvmaze.com/shows/"
+    ],
+    "io_strings": [
+      "/episodes",
+      "_episodes.json",
+      "data/love_island",
+      "https://api.tvmaze.com/search/shows",
+      "https://api.tvmaze.com/shows/"
+    ]
+  },
+  "export_web_data.py": {
+    "urls": [],
+    "io_strings": [
+      " -> site/data/",
+      "/: ",
+      "data/love_island/au_s8_wiki_tables.json",
+      "data/love_island/fandom_us_s8_tables.json",
+      "data/love_island/love_island.sqlite",
+      "episodes.json",
+      "events.json",
+      "fandom_final_couples.json",
+      "fandom_storylines.json",
+      "islanders.json",
+      "site/data",
+      "storylines.json"
+    ]
+  },
+  "fetch_islander_photos.py": {
+    "urls": [
+      "https://loveisland.fandom.com/api.php"
+    ],
+    "io_strings": [
+      "/",
+      "/revision/latest.*$",
+      "CavinOpsLoveIslandTracker/1.0 (local dev)",
+      "Download images locally into site/assets/islanders/",
+      "Love_Island_Australia_(Season_8)/Gallery",
+      "Love_Island_USA_(Season_8)/Gallery",
+      "_photos.json",
+      "data/love_island",
+      "https://loveisland.fandom.com/api.php",
+      "islanders.json",
+      "site/assets/islanders",
+      "site/data"
+    ]
+  },
+  "fetch_tvmaze_episodes.py": {
+    "urls": [
+      "https://api.tvmaze.com/shows/",
+      "https://api.tvmaze.com/singlesearch/shows?q="
+    ],
+    "io_strings": [
+      "/episodes",
+      "CavinOpsLoveIslandTracker/1.0 (local dev)",
+      "_episodes.json",
+      "data/love_island",
+      "episodes.json",
+      "https://api.tvmaze.com/shows/",
+      "https://api.tvmaze.com/singlesearch/shows?q=",
+      "site/data"
+    ]
+  },
+  "generate_project_state.py": {
+    "urls": [],
+    "io_strings": [
+      "\n* **Workspace:** `~/small-company/apps/love-island` (Python `.venv`)\n* **Scope:** Multi-franchise *Love Island* (US & AU, currently Season 8) web data tracker combining SQLite core data and static JSON exports under `site/data/`.\n\n---\n\n## 1. Current Execution State (Ground Truth)\n\n| Franchise / Season | Wiki Episodes | TVMaze Episodes | Normalized Date Matches | Unmatched Dates | Cast Photos Cached |\n| :--- | :---: | :---: | :---: | :--- | :---: |\n| **US Season 8** | ",
+      " / TVMaze-only: ",
+      " |\n\n### Key State Notes\n* **Date formats differ between sources:** Wiki episode JSONs store human-readable dates (e.g., `\"26 October 2026\"`), while TVMaze uses ISO `YYYY-MM-DD` (`\"2026-10-26\"`). Always normalize both sides to `YYYY-MM-DD` before comparing or joining.\n* **Cast photo matching fixes applied:** `fetch_islander_photos.py` extracts formal given name, quoted nickname, `short_name`, and last name to match season gallery files, and falls back to MediaWiki `pageimages` + `opensearch` (resolving cases like `Ryan Ten Hulscher` -> `Ryan Hulscher`). Local images live under `site/assets/islanders/{us,au}/`.\n* **Pending export/merge step:** `export_web_data.py` has not yet been re-run to merge normalized TVMaze episode metadata (`airdate_iso`, `tvmaze` object) or photo paths into `site/data/*/episodes.json` and `site/data/*/islanders.json`.\n\n---\n\n## 2. Pipeline Architecture & Key Files\n\n* **TVMaze Fetcher:** Fetches episode lists, synopses, runtimes, `airstamp` values, and images into `data/love_island/tvmaze_{us,au}_s8_episodes.json`.\n* **Cast Photo Fetcher (`fetch_islander_photos.py`):** Pulls Fandom season gallery files and individual page images, writes `data/love_island/fandom_{us,au}_s8_photos.json`, and downloads local images with `--download`.\n* **Web Exporter (`export_web_data.py`):** Exports SQLite + extended Fandom/wiki data to static JSON files in `site/data/{us,au}/`.\n* **Progress Tracker (`data/love_island/data_pipeline_tracker.json`):** JSON record of the 4 data categories and their artifacts.\n\n---\n\n## 3. Four Data Categories Roadmap\n\n1. **Extended Wiki Data (Done for S8):** Storylines, final couples, and Fandom cast photos (`fandom_storylines.json`, `fandom_final_couples.json`, `storylines.json`, `fandom_*_s8_photos.json`).\n2. **TV Metadata & Episode APIs (Fetched; Merge Pending):** TVMaze episode metadata (`tvmaze_*_s8_episodes.json`); next step is normalizing dates and merging into `episodes.json` exports.\n3. **Community Datasets (Not Started):** Historical multi-season CSVs/tables (cast demographics, couple histories, public votes) normalized to `short_name` and `season` keys.\n4. **Social & Transcript Signals (Not Started):** Episode discussion threads, sentiment/topic shifts, mention counts, or transcripts anchored to `airdate_iso` + 24\u201348h windows in isolated JSON files.\n",
+      "/",
+      "PROJECT_STATE.md",
+      "_episodes.json",
+      "_photos.json",
+      "episodes.json"
+    ]
+  },
+  "preview_tables.py": {
+    "urls": [],
+    "io_strings": [
+      "data/love_island/us_s8_tables_preview.md",
+      "data/love_island/us_s8_wiki_tables.json"
+    ]
+  },
+  "scrape_au_s8.py": {
+    "urls": [
+      "https://en.wikipedia.org/wiki/Love_Island_Australia_season_8"
+    ],
+    "io_strings": [
+      "Mozilla/5.0 (LoveIslandPipeline/1.0)",
+      "data/love_island/au_s8_wiki_tables.json",
+      "https://en.wikipedia.org/wiki/Love_Island_Australia_season_8"
+    ]
+  },
+  "scrape_wiki_tables.py": {
+    "urls": [
+      "/api.php?action=parse&page="
+    ],
+    "io_strings": [
+      "/api.php?action=parse&page=",
+      "/wiki/",
+      "://",
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "_tables.json",
+      "data/love_island",
+      "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+    ]
+  },
+  "starter.py": {
+    "urls": [
+      "https://en.wikipedia.org/wiki/Love_Island_USA_season_8"
+    ],
+    "io_strings": [
+      "Mozilla/5.0 (compatible; Season8Pipeline/1.0)",
+      "data/love_island/us_s8_wiki_tables.json",
+      "https://en.wikipedia.org/wiki/Love_Island_USA_season_8"
+    ]
+  },
+  "update_file_map.py": {
+    "urls": [],
+    "io_strings": [
+      ".db",
+      ".md",
+      ".sqlite",
+      "/",
+      "Config / Other",
+      "Frontend / Site File",
+      "PROJECT_STATE.md",
+      "Staging / Raw Data",
+      "file_map.json",
+      "site/assets/",
+      "site/data/"
+    ]
+  }
+}
