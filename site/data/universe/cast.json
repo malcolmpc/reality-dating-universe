@@ -488,12 +488,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "https://photos.cavinops.com/universe/aaron-murrell.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/aaron-murrell.webp",
     "photo_meta": {
-      "source": "wikipedia_thumbnail",
-      "match_type": "wikipedia_exact_fetch",
-      "r2_key": "universe/aaron-murrell.jpg",
-      "updated_at_utc": "2026-12-15T04:07:36.261369+00:00"
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/aaron-murrell.webp",
+      "updated_at_utc": "2026-12-15T06:56:16.474086+00:00"
     },
     "appearances": [
       {
@@ -534,12 +534,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": "https://photos.cavinops.com/universe/person-aaron-owen-3cd6e4.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/person-aaron-owen-3cd6e4.webp",
     "photo_meta": {
-      "source": "wikipedia_thumbnail",
-      "match_type": "wikipedia_exact_fetch",
-      "r2_key": "universe/person-aaron-owen-3cd6e4.jpg",
-      "updated_at_utc": "2026-12-15T04:07:36.261369+00:00"
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-aaron-owen-3cd6e4.webp",
+      "updated_at_utc": "2026-12-15T06:56:16.474086+00:00"
     },
     "appearances": [
       {
@@ -597,12 +597,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": "https://photos.cavinops.com/universe/person-aaron-simpson-92888d.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/person-aaron-simpson-92888d.webp",
     "photo_meta": {
-      "source": "wikipedia_thumbnail",
-      "match_type": "wikipedia_exact_fetch",
-      "r2_key": "universe/person-aaron-simpson-92888d.jpg",
-      "updated_at_utc": "2026-12-15T04:07:36.261369+00:00"
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-aaron-simpson-92888d.webp",
+      "updated_at_utc": "2026-12-15T06:56:16.474086+00:00"
     },
     "appearances": [
       {
@@ -660,12 +660,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": "https://photos.cavinops.com/universe/person-aaron-waters-04607e.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/person-aaron-waters-04607e.webp",
     "photo_meta": {
-      "source": "wikipedia_thumbnail",
-      "match_type": "wikipedia_exact_fetch",
-      "r2_key": "universe/person-aaron-waters-04607e.jpg",
-      "updated_at_utc": "2026-12-15T04:35:45.164759+00:00"
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-aaron-waters-04607e.webp",
+      "updated_at_utc": "2026-12-15T06:56:16.474086+00:00"
     },
     "appearances": [
       {
@@ -759,12 +759,12 @@
     "latest_age": 27,
     "origin_franchise": "TWENTYSOMETHINGS:_AUSTIN",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "https://photos.cavinops.com/universe/abbey-humphreys.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/abbey-humphreys.webp",
     "photo_meta": {
-      "source": "wikipedia_thumbnail",
-      "match_type": "wikipedia_exact_fetch",
-      "r2_key": "universe/abbey-humphreys.jpg",
-      "updated_at_utc": "2026-12-15T04:35:45.164759+00:00"
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/abbey-humphreys.webp",
+      "updated_at_utc": "2026-12-15T06:56:16.474086+00:00"
     },
     "appearances": [
       {
@@ -877,12 +877,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "https://photos.cavinops.com/universe/abhishek-chatterjee.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/abhishek-chatterjee.webp",
     "photo_meta": {
-      "source": "wikipedia_thumbnail",
-      "match_type": "wikipedia_exact_fetch",
-      "r2_key": "universe/abhishek-chatterjee.jpg",
-      "updated_at_utc": "2026-12-15T04:35:45.164759+00:00"
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/abhishek-chatterjee.webp",
+      "updated_at_utc": "2026-12-15T06:56:16.474086+00:00"
     },
     "appearances": [
       {
@@ -1077,12 +1077,12 @@
     "latest_age": 22,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ace-greene-504320.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-ace-greene-504320.webp",
+      "updated_at_utc": "2026-12-15T06:56:16.474086+00:00"
     },
     "appearances": [
       {
