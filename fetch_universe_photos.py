@@ -396,10 +396,12 @@ def main() -> None:
             continue
 
         prev = existing_meta.get(pid)
-        if prev and prev.get("photo_url") and prev.get("status") in {"fetched", "cached"}:
-            prev_url = str(prev["photo_url"])
-            disk_file = Path("site") / prev_url.lstrip("./")
-            if prev_url.startswith("http") or (disk_file.exists() and disk_file.stat().st_size > 0):
+        if prev and prev.get("status") in {"fetched", "cached"}:
+            prev_url = str(prev.get("photo_url") or "")
+            has_r2 = bool(prev.get("r2_key")) or prev_url.startswith(("http://", "https://"))
+            disk_file = Path("site") / prev_url.lstrip("./") if prev_url else None
+            has_local = bool(disk_file and disk_file.exists() and disk_file.stat().st_size > 0)
+            if has_r2 or has_local:
                 people_out[pid] = {**prev, "status": "cached"}
                 stats["cached"] += 1
                 continue
@@ -412,17 +414,10 @@ def main() -> None:
         if args.limit > 0 and external_fetches_done >= args.limit:
             if prev:
                 people_out[pid] = {**prev, "updated_at_utc": now_iso}
-            else:
-                people_out[pid] = {
-                    "person_id": pid,
-                    "full_name": name,
-                    "photo_url": None,
-                    "source": None,
-                    "match_type": "none",
-                    "status": "missing",
-                    "updated_at_utc": now_iso,
-                }
-            stats["missing"] += 1
+                if prev.get("status") == "missing":
+                    stats["missing"] += 1
+                elif prev.get("status") in {"fetched", "cached"}:
+                    stats["cached"] += 1
             continue
 
         external_fetches_done += 1
