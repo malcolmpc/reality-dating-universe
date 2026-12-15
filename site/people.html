@@ -35,20 +35,24 @@
           id="people-search"
           type="search"
           class="universe-search"
-          placeholder="Search name, show, or season..."
+          placeholder="Search name, show, hometown, or occupation..."
           aria-label="Search cast members"
         />
         <label class="universe-toggle">
           <input id="crossovers-only" type="checkbox" />
           <span>Crossovers only</span>
         </label>
+        <label class="universe-toggle">
+          <input id="photos-only" type="checkbox" />
+          <span>Has photo</span>
+        </label>
       </div>
     </div>
 
     <div class="universe-layout">
-      <div id="cast-list" class="universe-cast-list"></div>
+      <div id="cast-list" class="universe-card-grid"></div>
       <aside id="profile-panel" class="universe-profile-panel" aria-live="polite">
-        <p class="universe-muted">Click a cast member to view their appearances.</p>
+        <p class="universe-muted">Click a contestant card to view their full profile and appearances.</p>
       </aside>
     </div>
   </main>
@@ -60,6 +64,7 @@
       franchise: params.get("franchise") || "ALL",
       query: params.get("q") || "",
       crossoversOnly: params.get("crossovers") === "1",
+      photosOnly: params.get("photos") === "1",
       selectedId: params.get("person") || null,
     };
 
@@ -69,6 +74,7 @@
     const panelEl = document.getElementById("profile-panel");
     const searchEl = document.getElementById("people-search");
     const crossEl = document.getElementById("crossovers-only");
+    const photosEl = document.getElementById("photos-only");
 
     function esc(v) {
       return String(v ?? "")
@@ -88,6 +94,70 @@
         .join(" ");
     }
 
+    function resolvePhotoSrc(photoUrl) {
+      if (!photoUrl) return "";
+      const trimmed = String(photoUrl).trim();
+      if (!trimmed) return "";
+      if (/^https?:\/\//i.test(trimmed)) return trimmed;
+      if (trimmed.startsWith("./") || trimmed.startsWith("/")) return trimmed;
+      return `./${trimmed.replace(/^site\//, "")}`;
+    }
+
+    function getInitials(name) {
+      const parts = String(name || "")
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean);
+      if (!parts.length) return "?";
+      return parts
+        .slice(0, 2)
+        .map((p) => p[0].toUpperCase())
+        .join("");
+    }
+
+    function hueForKey(key) {
+      let hash = 0;
+      const s = String(key || "");
+      for (let i = 0; i < s.length; i++) hash = (hash * 31 + s.charCodeAt(i)) >>> 0;
+      return hash % 360;
+    }
+
+    function renderCardMedia(person) {
+      const src = resolvePhotoSrc(person?.photo_url);
+      const initials = esc(getInitials(person?.full_name));
+      const hue = hueForKey(person?.origin_franchise || person?.person_id);
+      const showLabel = esc(formatShow(person?.origin_franchise || "Universe"));
+      const crossoverBadge = person?.metrics?.is_crossover
+        ? `<span class="contestant-pill contestant-pill--crossover">Crossover</span>`
+        : "";
+
+      const fallbackMarkup = `
+        <div class="contestant-card-placeholder" style="--card-hue: ${hue};">
+          <span class="contestant-card-initials">${initials}</span>
+        </div>
+      `;
+
+      const imgMarkup = src
+        ? `<img
+            src="${esc(src)}"
+            alt="${esc(person.full_name)}"
+            loading="lazy"
+            onerror="this.parentElement.classList.add('is-fallback'); this.remove();"
+          />`
+        : "";
+
+      return `
+        <div class="contestant-card-media ${src ? "" : "is-fallback"}">
+          ${imgMarkup}
+          ${fallbackMarkup}
+          <div class="contestant-card-badges">
+            <span class="contestant-pill">${showLabel}</span>
+            ${crossoverBadge}
+          </div>
+        </div>
+      `;
+    }
+
     function personShows(person) {
       const s = new Set(person?.metrics?.franchises_seen || []);
       for (const a of person?.appearances || []) if (a?.franchise) s.add(a.franchise);
@@ -99,12 +169,15 @@
       const q = state.query.trim().toLowerCase();
       return state.cast.filter((p) => {
         if (state.crossoversOnly && !p?.metrics?.is_crossover) return false;
+        if (state.photosOnly && !resolvePhotoSrc(p?.photo_url)) return false;
         if (state.franchise !== "ALL" && !personShows(p).includes(state.franchise)) return false;
         if (q) {
           const text = [
             p.full_name,
             p.short_name,
             p.origin_franchise,
+            p.hometown,
+            p.occupation,
             ...(p.appearances || []).map((a) => `${a.franchise} S${a.season} ${a.outcome_status || ""}`),
           ]
             .filter(Boolean)
@@ -137,21 +210,44 @@
     }
 
     function renderProfile() {
-      const person = state.cast.find((p) => p.person_id === state.selectedId);
+      const person = state.cast.find((p) => String(p.person_id) === String(state.selectedId));
       if (!person) {
-        panelEl.innerHTML = `<p class="universe-muted">Click a cast member to view their appearances.</p>`;
+        panelEl.innerHTML = `<p class="universe-muted">Click a contestant card to view their full profile and appearances.</p>`;
         return;
       }
 
+      const src = resolvePhotoSrc(person.photo_url);
+      const initials = esc(getInitials(person.full_name));
+      const hue = hueForKey(person.origin_franchise || person.person_id);
       const apps = [...(person.appearances || [])].sort((a, b) => (Number(a.season) || 0) - (Number(b.season) || 0));
+
+      const bioFacts = [
+        person.latest_age != null ? `Age ${person.latest_age}` : null,
+        person.occupation || null,
+        person.hometown || null,
+      ].filter(Boolean);
+
       panelEl.innerHTML = `
+        <div class="contestant-detail-hero">
+          <div class="contestant-detail-portrait ${src ? "" : "is-fallback"}" style="--card-hue: ${hue};">
+            ${
+              src
+                ? `<img src="${esc(src)}" alt="${esc(person.full_name)}" onerror="this.parentElement.classList.add('is-fallback'); this.remove();" />`
+                : ""
+            }
+            <span class="contestant-card-initials">${initials}</span>
+          </div>
+          <button type="button" id="close-profile" class="universe-close-btn contestant-detail-close" aria-label="Close">&times;</button>
+        </div>
+
         <div class="universe-profile-header">
           <div>
             <h3>${esc(person.full_name)}</h3>
-            <p class="universe-card-meta">${esc(formatShow(person.origin_franchise || "Origin N/A"))}${person.latest_age != null ? ` · Age ${esc(person.latest_age)}` : ""}</p>
+            <p class="universe-card-meta">${esc(formatShow(person.origin_franchise || "Origin N/A"))}</p>
+            ${bioFacts.length ? `<p class="contestant-detail-bio">${esc(bioFacts.join(" · "))}</p>` : ""}
           </div>
-          <button type="button" id="close-profile" class="universe-close-btn" aria-label="Close">&times;</button>
         </div>
+
         <div class="universe-profile-section">
           <h4>Appearances (${apps.length})</h4>
           <ul class="universe-appearance-list">
@@ -168,12 +264,6 @@
           </ul>
         </div>
       `;
-
-      document.getElementById("close-profile")?.addEventListener("click", () => {
-        state.selectedId = null;
-        renderProfile();
-        renderList();
-      });
     }
 
     function renderList() {
@@ -183,37 +273,70 @@
       listEl.innerHTML = items.length
         ? items
             .map((p) => {
-              const selected = p.person_id === state.selectedId ? "is-selected" : "";
+              const selected = String(p.person_id) === String(state.selectedId) ? "is-selected" : "";
+              const apps = [...(p.appearances || [])].sort(
+                (a, b) => (Number(a.season) || 0) - (Number(b.season) || 0)
+              );
+              const subParts = [
+                p.latest_age != null ? `Age ${p.latest_age}` : null,
+                p.occupation || p.hometown || null,
+              ].filter(Boolean);
+
+              const seasonChips = apps
+                .slice(0, 3)
+                .map(
+                  (a) =>
+                    `<span class="contestant-season-chip">${esc(formatShow(a.franchise))}${
+                      a.season != null ? ` S${esc(a.season)}` : ""
+                    }</span>`
+                )
+                .join("");
+
               return `
-                <article class="universe-card ${selected}" data-id="${esc(p.person_id)}" tabindex="0" role="button">
-                  <div class="universe-card-top">
-                    <div>
-                      <h3 class="universe-card-name">${esc(p.full_name)}</h3>
-                      <p class="universe-card-meta">${esc(formatShow(p.origin_franchise || "Origin N/A"))}${p.latest_age != null ? ` · Age ${esc(p.latest_age)}` : ""}</p>
-                    </div>
-                    ${p?.metrics?.is_crossover ? `<span class="universe-badge">Crossover</span>` : ""}
+                <article class="contestant-card ${selected}" data-id="${esc(p.person_id)}" tabindex="0" role="button">
+                  ${renderCardMedia(p)}
+                  <div class="contestant-card-body">
+                    <h3 class="contestant-card-name">${esc(p.full_name)}</h3>
+                    <p class="contestant-card-sub">${esc(subParts.join(" · ") || "Cast Member")}</p>
+                    ${seasonChips ? `<div class="contestant-card-seasons">${seasonChips}</div>` : ""}
                   </div>
                 </article>
               `;
             })
             .join("")
         : `<p class="universe-muted">No cast members match those filters.</p>`;
-
-      listEl.querySelectorAll("[data-id]").forEach((card) => {
-        const pick = () => {
-          state.selectedId = card.getAttribute("data-id");
-          renderList();
-          renderProfile();
-        };
-        card.addEventListener("click", pick);
-        card.addEventListener("keydown", (e) => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            pick();
-          }
-        });
-      });
     }
+
+    function selectContestant(id) {
+      if (!id) return;
+      state.selectedId = String(id);
+      renderList();
+      renderProfile();
+      if (window.innerWidth < 900) {
+        panelEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    }
+
+    listEl.addEventListener("click", (e) => {
+      const card = e.target.closest("[data-id]");
+      if (!card) return;
+      selectContestant(card.getAttribute("data-id"));
+    });
+
+    listEl.addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      const card = e.target.closest("[data-id]");
+      if (!card) return;
+      e.preventDefault();
+      selectContestant(card.getAttribute("data-id"));
+    });
+
+    panelEl.addEventListener("click", (e) => {
+      if (!e.target.closest("#close-profile")) return;
+      state.selectedId = null;
+      renderProfile();
+      renderList();
+    });
 
     function render() {
       renderFilters();
@@ -223,12 +346,17 @@
 
     searchEl.value = state.query;
     crossEl.checked = state.crossoversOnly;
+    photosEl.checked = state.photosOnly;
     searchEl.addEventListener("input", (e) => {
       state.query = e.target.value || "";
       renderList();
     });
     crossEl.addEventListener("change", (e) => {
       state.crossoversOnly = Boolean(e.target.checked);
+      renderList();
+    });
+    photosEl.addEventListener("change", (e) => {
+      state.photosOnly = Boolean(e.target.checked);
       renderList();
     });
 
