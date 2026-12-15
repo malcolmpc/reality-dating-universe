@@ -1140,12 +1140,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/adam-bevis.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/adam-bevis.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -1197,12 +1197,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-adam-collard-a7c65b.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-adam-collard-a7c65b.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -1295,12 +1295,12 @@
     "latest_age": 27,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-adam-farrugia-20cb7e.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-adam-farrugia-20cb7e.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -1358,12 +1358,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-adam-jukes-4a3b6b.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-adam-jukes-4a3b6b.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -1421,12 +1421,12 @@
     "latest_age": 31,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-adam-maxted-941da9.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-adam-maxted-941da9.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -1521,12 +1521,12 @@
     "latest_age": 26,
     "origin_franchise": "LOVE_ISLAND_AU",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/au/s8_adz.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/adonijah-adz-allen.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/adonijah-adz-allen.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -1854,12 +1854,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-aisha-campbell-8fed16.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-aisha-campbell-8fed16.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -1980,12 +1980,12 @@
     "latest_age": 28,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/aja-johnson.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/aja-johnson.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -2037,12 +2037,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/ajay-cheema.webp",
+    "photo_url": "https://photos.cavinops.com/universe/ajay-cheema.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Ajay_Cheema"
+      "r2_key": "universe/ajay-cheema.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -2082,12 +2082,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-al-perkins-579438.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-al-perkins-579438.jpg",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -2271,12 +2271,12 @@
     "latest_age": 21,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_alannah.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/alannah-keyser.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/alannah-keyser.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -2352,12 +2352,12 @@
     "latest_age": 24,
     "origin_franchise": "DATED_AND_RELATED",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/alara-taneri.webp",
+    "photo_url": "https://photos.cavinops.com/universe/alara-taneri.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/Dated_and_Related"
+      "r2_key": "universe/alara-taneri.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -2407,12 +2407,12 @@
     "latest_age": 28,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/alejandra-toro.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/alejandra-toro.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
@@ -2464,12 +2464,12 @@
     "latest_age": 23,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/alex.webp",
+    "photo_url": "https://photos.cavinops.com/universe/alex.webp",
     "photo_meta": {
-      "status": "cached",
-      "source": "fandom_toohottohandle",
-      "match_type": "fandom_wiki_fetch",
-      "source_url": "https://toohottohandle.fandom.com/wiki/Alex"
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/alex.webp",
+      "updated_at_utc": "2026-12-15T21:12:09.184999+00:00"
     },
     "appearances": [
       {
