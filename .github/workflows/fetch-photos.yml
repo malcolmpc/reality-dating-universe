@@ -67,17 +67,54 @@ jobs:
           fi
           python fetch_universe_photos.py "${ARGS[@]}"
 
-      - name: Commit updated universe_photos.json manifest
+      - name: Sync R2 photo URLs into Gold cast.json
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          cast_path = Path("site/data/universe/cast.json")
+          meta_path = Path("data/universe/universe_photos.json")
+
+          if not cast_path.exists() or not meta_path.exists():
+              print("[SYNC] Missing cast.json or universe_photos.json; skipping sync.")
+              raise SystemExit(0)
+
+          cast = json.loads(cast_path.read_text(encoding="utf-8"))
+          people_meta = json.loads(meta_path.read_text(encoding="utf-8")).get("people", {})
+
+          updated = 0
+          for person in cast:
+              pid = person.get("person_id")
+              info = people_meta.get(pid)
+              if not info:
+                  continue
+              url = info.get("photo_url")
+              if url and str(url).startswith(("http://", "https://")) and person.get("photo_url") != url:
+                  person["photo_url"] = url
+                  person["photo_meta"] = {
+                      "source": info.get("source"),
+                      "match_type": info.get("match_type"),
+                      "r2_key": info.get("r2_key"),
+                      "updated_at_utc": info.get("updated_at_utc"),
+                  }
+                  updated += 1
+
+          cast_path.write_text(json.dumps(cast, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+          print(f"[SYNC] Updated {updated} cast records in {cast_path}")
+          PY
+
+      - name: Commit updated manifest and Gold cast.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data/universe/universe_photos.json
+          git add data/universe/universe_photos.json site/data/universe/cast.json
           if git diff --cached --quiet; then
-            echo "No changes to data/universe/universe_photos.json."
+            echo "No manifest or cast.json changes to commit."
             exit 0
           fi
 
-          git commit -m "Update universe photo manifest [skip ci]"
+          git commit -m "Sync R2 photo URLs into universe manifest and cast.json [skip ci]"
           git pull --rebase origin main
           git push origin main
