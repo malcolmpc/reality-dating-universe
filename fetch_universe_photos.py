@@ -16,12 +16,33 @@ FANDOM_PHOTO_FILES = (
     Path("data/love_island/fandom_au_s8_photos.json"),
 )
 
+# Show-specific Fandom wikis checked first (in priority order per franchise)
 FRANCHISE_WIKIS: dict[str, list[str]] = {
+    "LOVE_ISLAND": ["loveisland", "love-island-itv"],
+    "LOVE_ISLAND_US": ["loveisland", "love-island-itv"],
+    "LOVE_ISLAND_UK": ["love-island-itv", "loveisland"],
+    "LOVE_ISLAND_AU": ["loveisland", "love-island-itv"],
     "LOVE_IS_BLIND": ["loveisblind", "netflix"],
+    "LOVE_IS_BLIND_UK": ["loveisblind", "netflix"],
+    "LOVE_IS_BLIND_US": ["loveisblind", "netflix"],
     "TOO_HOT_TO_HANDLE": ["toohottohandle", "netflix"],
     "THE_ULTIMATUM": ["netflix", "loveisblind", "toohottohandle"],
     "PERFECT_MATCH": ["perfectmatch", "netflix", "loveisblind", "toohottohandle"],
+    "TEMPTATION_ISLAND": ["temptationisland", "netflix"],
 }
+
+BAD_IMAGE_TOKENS = (
+    "logo",
+    "banner",
+    "icon",
+    "map",
+    "flag",
+    "stub",
+    "poster",
+    "title_card",
+    "wordmark",
+    "emblem",
+)
 
 USER_AGENT = "RealityUniversePipeline/1.0 (local-dev@localhost)"
 
@@ -37,6 +58,18 @@ def normalize_web_path(local_path: str) -> str:
     if cleaned.startswith("site/"):
         return "./" + cleaned.removeprefix("site/")
     return "./" + cleaned.lstrip("/")
+
+
+def is_junk_image_url(url: str | None, rejected_url: str | None = None) -> bool:
+    if not url:
+        return True
+    cleaned = url.strip()
+    if rejected_url and cleaned == rejected_url.strip():
+        return True
+    lower = cleaned.lower()
+    if lower.endswith(".svg") or ".svg?" in lower or "/svg/" in lower:
+        return True
+    return any(tok in lower for tok in BAD_IMAGE_TOKENS)
 
 
 def get_r2_config() -> tuple[object | None, str | None, str | None]:
@@ -157,18 +190,27 @@ def candidate_wikis_for_person(person: dict) -> list[str]:
         franchises.insert(0, origin)
 
     for franchise in franchises:
-        for wiki in FRANCHISE_WIKIS.get(str(franchise).upper(), []):
+        f_upper = str(franchise).upper()
+        for wiki in FRANCHISE_WIKIS.get(f_upper, []):
             if wiki not in ordered:
                 ordered.append(wiki)
+        # Also try prefix match for variant franchise strings like LOVE_ISLAND_US_S8
+        for key, wikis in FRANCHISE_WIKIS.items():
+            if f_upper.startswith(key + "_"):
+                for wiki in wikis:
+                    if wiki not in ordered:
+                        ordered.append(wiki)
 
-    for fallback_wiki in ("netflix", "loveisblind", "toohottohandle", "perfectmatch"):
+    for fallback_wiki in ("loveisblind", "toohottohandle", "perfectmatch", "netflix"):
         if fallback_wiki not in ordered:
             ordered.append(fallback_wiki)
 
     return ordered
 
 
-def _fetch_wiki_summary_by_title(page_title: str) -> tuple[str | None, str | None]:
+def _fetch_wiki_summary_by_title(
+    page_title: str, rejected_url: str | None = None
+) -> tuple[str | None, str | None]:
     encoded = quote(page_title.strip().replace(" ", "_"))
     url = f"https://en.wikipedia.org/api/rest_v1/page/summary/{encoded}"
     req = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
@@ -182,14 +224,19 @@ def _fetch_wiki_summary_by_title(page_title: str) -> tuple[str | None, str | Non
         return None, None
 
     thumb = (data.get("thumbnail") or {}).get("source")
+    if is_junk_image_url(thumb, rejected_url):
+        return None, None
+
     page_url = ((data.get("content_urls") or {}).get("desktop") or {}).get("page")
     return thumb, page_url
 
 
-def fetch_wikipedia_thumbnail(full_name: str, short_name: str = "") -> tuple[str | None, str | None, str]:
+def fetch_wikipedia_thumbnail(
+    full_name: str, rejected_url: str | None = None
+) -> tuple[str | None, str | None, str]:
     clean_full = (full_name or "").strip()
     if clean_full:
-        thumb, page_url = _fetch_wiki_summary_by_title(clean_full)
+        thumb, page_url = _fetch_wiki_summary_by_title(clean_full, rejected_url)
         if thumb:
             return thumb, page_url, "wikipedia_exact_fetch"
 
@@ -203,7 +250,7 @@ def fetch_wikipedia_thumbnail(full_name: str, short_name: str = "") -> tuple[str
                 results = json.loads(resp.read().decode("utf-8"))
             titles = results[1] if isinstance(results, list) and len(results) > 1 else []
             for title in titles:
-                thumb, page_url = _fetch_wiki_summary_by_title(str(title))
+                thumb, page_url = _fetch_wiki_summary_by_title(str(title), rejected_url)
                 if thumb:
                     return thumb, page_url, "wikipedia_search_fetch"
         except Exception:
@@ -212,7 +259,9 @@ def fetch_wikipedia_thumbnail(full_name: str, short_name: str = "") -> tuple[str
     return None, None, "none"
 
 
-def _fandom_pageimage_for_title(title: str, wiki_slug: str) -> tuple[str | None, str | None]:
+def _fandom_pageimage_for_title(
+    title: str, wiki_slug: str, rejected_url: str | None = None
+) -> tuple[str | None, str | None]:
     api_url = (
         f"https://{wiki_slug}.fandom.com/api.php"
         f"?action=query&format=json&prop=pageimages&piprop=thumbnail|original"
@@ -232,18 +281,20 @@ def _fandom_pageimage_for_title(title: str, wiki_slug: str) -> tuple[str | None,
         thumb = (page.get("thumbnail") or {}).get("source")
         orig = (page.get("original") or {}).get("source")
         img_url = thumb or orig
-        if img_url:
+        if img_url and not is_junk_image_url(img_url, rejected_url):
             page_title = str(page.get("title") or title).replace(" ", "_")
             page_url = f"https://{wiki_slug}.fandom.com/wiki/{quote(page_title)}"
             return img_url, page_url
     return None, None
 
 
-def fetch_fandom_wiki_image(full_name: str, short_name: str, wiki_slug: str) -> tuple[str | None, str | None, str]:
+def fetch_fandom_wiki_image(
+    full_name: str, short_name: str, wiki_slug: str, rejected_url: str | None = None
+) -> tuple[str | None, str | None, str]:
     for candidate in (full_name.strip(), short_name.strip()):
         if not candidate:
             continue
-        img_url, page_url = _fandom_pageimage_for_title(candidate, wiki_slug)
+        img_url, page_url = _fandom_pageimage_for_title(candidate, wiki_slug, rejected_url)
         if img_url:
             return img_url, page_url, "fandom_wiki_fetch"
 
@@ -261,7 +312,7 @@ def fetch_fandom_wiki_image(full_name: str, short_name: str, wiki_slug: str) -> 
                 title = str(hit.get("title") or "").strip()
                 if not title:
                     continue
-                img_url, page_url = _fandom_pageimage_for_title(title, wiki_slug)
+                img_url, page_url = _fandom_pageimage_for_title(title, wiki_slug, rejected_url)
                 if img_url:
                     return img_url, page_url, "fandom_search_fetch"
         except Exception:
@@ -270,18 +321,27 @@ def fetch_fandom_wiki_image(full_name: str, short_name: str, wiki_slug: str) -> 
     return None, None, "none"
 
 
-def find_external_image(person: dict) -> tuple[str | None, str | None, str | None, str | None]:
+def find_external_image(
+    person: dict, rejected_url: str | None = None
+) -> tuple[str | None, str | None, str | None, str | None]:
     name = person.get("full_name") or ""
     short = person.get("short_name") or ""
-    thumb_url, page_url, wiki_match_type = fetch_wikipedia_thumbnail(name, short)
-    if thumb_url:
-        return thumb_url, page_url, "wikipedia_thumbnail", wiki_match_type
 
+    # 1. Fandom wikis first (prioritized by show/franchise)
     for wiki_slug in candidate_wikis_for_person(person):
-        img_url, wiki_page_url, fandom_match_type = fetch_fandom_wiki_image(name, short, wiki_slug)
+        img_url, wiki_page_url, fandom_match_type = fetch_fandom_wiki_image(
+            name, short, wiki_slug, rejected_url=rejected_url
+        )
         if img_url:
             return img_url, wiki_page_url, f"fandom_{wiki_slug}", fandom_match_type
         time.sleep(0.15)
+
+    # 2. Wikipedia exact full_name / reality TV search fallback
+    thumb_url, page_url, wiki_match_type = fetch_wikipedia_thumbnail(
+        name, rejected_url=rejected_url
+    )
+    if thumb_url:
+        return thumb_url, page_url, "wikipedia_thumbnail", wiki_match_type
 
     return None, None, None, None
 
@@ -293,6 +353,9 @@ def download_image(url: str, dest_base: Path) -> tuple[Path | None, str]:
             content_type = (resp.headers.get("Content-Type") or "").lower()
             raw = resp.read()
     except Exception:
+        return None, "image/jpeg"
+
+    if "svg" in content_type or url.lower().endswith(".svg"):
         return None, "image/jpeg"
 
     if not raw or len(raw) < 256:
@@ -317,7 +380,7 @@ def main() -> None:
     parser.add_argument(
         "--retry-missing",
         action="store_true",
-        help="Re-attempt external lookups for entries previously marked missing.",
+        help="Re-attempt external lookups for entries previously marked missing or flagged_bad_match.",
     )
     parser.add_argument(
         "--limit",
@@ -363,47 +426,55 @@ def main() -> None:
         pid = person["person_id"]
         name = person["full_name"]
         short = person.get("short_name", "")
-
-        exact_match = by_full.get(slug(name))
-        if exact_match:
-            people_out[pid] = {
-                "person_id": pid,
-                "full_name": name,
-                "photo_url": normalize_web_path(exact_match["local_path"]),
-                "source": "fandom_s8_cache",
-                "match_type": "exact_full_name",
-                "status": "reused_islanders",
-                "updated_at_utc": now_iso,
-            }
-            stats["reused_exact"] += 1
-            continue
-
-        short_candidates = by_short.get(slug(short), []) if slug(short) else []
-        chosen = pick_best_short_candidate(person, short_candidates)
-        if chosen:
-            people_out[pid] = {
-                "person_id": pid,
-                "full_name": name,
-                "photo_url": normalize_web_path(chosen["local_path"]),
-                "source": "fandom_s8_cache",
-                "match_type": "short_name_fallback",
-                "candidate_count": len(short_candidates),
-                "status": "reused_islanders",
-                "updated_at_utc": now_iso,
-            }
-            stats["reused_short_fallback"] += 1
-            continue
-
         prev = existing_meta.get(pid)
-        if prev and prev.get("status") in {"fetched", "cached"}:
-            prev_url = str(prev.get("photo_url") or "")
-            has_r2 = bool(prev.get("r2_key")) or prev_url.startswith(("http://", "https://"))
-            disk_file = Path("site") / prev_url.lstrip("./") if prev_url else None
-            has_local = bool(disk_file and disk_file.exists() and disk_file.stat().st_size > 0)
-            if has_r2 or has_local:
-                people_out[pid] = {**prev, "status": "cached"}
-                stats["cached"] += 1
+        is_flagged = bool(prev and prev.get("status") == "flagged_bad_match")
+        rejected_url = str(prev.get("previous_photo_url") or prev.get("photo_url") or "") if is_flagged else None
+
+        if not is_flagged:
+            exact_match = by_full.get(slug(name))
+            if exact_match:
+                people_out[pid] = {
+                    "person_id": pid,
+                    "full_name": name,
+                    "photo_url": normalize_web_path(exact_match["local_path"]),
+                    "source": "fandom_s8_cache",
+                    "match_type": "exact_full_name",
+                    "status": "reused_islanders",
+                    "updated_at_utc": now_iso,
+                }
+                stats["reused_exact"] += 1
                 continue
+
+            short_candidates = by_short.get(slug(short), []) if slug(short) else []
+            chosen = pick_best_short_candidate(person, short_candidates)
+            if chosen:
+                people_out[pid] = {
+                    "person_id": pid,
+                    "full_name": name,
+                    "photo_url": normalize_web_path(chosen["local_path"]),
+                    "source": "fandom_s8_cache",
+                    "match_type": "short_name_fallback",
+                    "candidate_count": len(short_candidates),
+                    "status": "reused_islanders",
+                    "updated_at_utc": now_iso,
+                }
+                stats["reused_short_fallback"] += 1
+                continue
+
+            if prev and prev.get("status") in {"fetched", "cached"}:
+                prev_url = str(prev.get("photo_url") or "")
+                has_r2 = bool(prev.get("r2_key")) or prev_url.startswith(("http://", "https://"))
+                disk_file = Path("site") / prev_url.lstrip("./") if prev_url else None
+                has_local = bool(disk_file and disk_file.exists() and disk_file.stat().st_size > 0)
+                if has_r2 or has_local:
+                    people_out[pid] = {**prev, "status": "cached"}
+                    stats["cached"] += 1
+                    continue
+
+        if is_flagged and not args.retry_missing:
+            people_out[pid] = {**prev, "updated_at_utc": now_iso}
+            stats["missing"] += 1
+            continue
 
         if prev and prev.get("status") == "missing" and not args.retry_missing:
             people_out[pid] = {**prev, "updated_at_utc": now_iso}
@@ -413,14 +484,16 @@ def main() -> None:
         if args.limit > 0 and external_fetches_done >= args.limit:
             if prev:
                 people_out[pid] = {**prev, "updated_at_utc": now_iso}
-                if prev.get("status") == "missing":
+                if prev.get("status") in {"missing", "flagged_bad_match"}:
                     stats["missing"] += 1
                 elif prev.get("status") in {"fetched", "cached"}:
                     stats["cached"] += 1
             continue
 
         external_fetches_done += 1
-        img_url, page_url, source_name, match_type = find_external_image(person)
+        img_url, page_url, source_name, match_type = find_external_image(
+            person, rejected_url=rejected_url
+        )
         saved_file, mime = download_image(img_url, UNIVERSE_ASSETS_DIR / pid) if img_url else (None, "image/jpeg")
         if saved_file:
             object_key = f"universe/{saved_file.name}"
