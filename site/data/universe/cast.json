@@ -6,12 +6,12 @@
     "latest_age": 23,
     "origin_franchise": "TEMPTATION_ISLAND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/a-k-s-rt-s.png",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/a-k-s-rt-s.png",
+      "updated_at_utc": "2026-12-15T04:06:20.305594+00:00"
     },
     "appearances": [
       {
@@ -133,12 +133,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/aaliyah-cosby.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/aaliyah-cosby.jpg",
+      "updated_at_utc": "2026-12-15T04:06:20.305594+00:00"
     },
     "appearances": [
       {
@@ -190,12 +190,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/aanu.webp",
+    "photo_url": "https://photos.cavinops.com/universe/aanu.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_loveisblind",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29"
+      "r2_key": "universe/aanu.webp",
+      "updated_at_utc": "2026-12-15T04:06:20.305594+00:00"
     },
     "appearances": [
       {
@@ -236,12 +236,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-aaron-badibo-b91f2b.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-aaron-badibo-b91f2b.jpg",
+      "updated_at_utc": "2026-12-15T04:06:20.305594+00:00"
     },
     "appearances": [
       {
@@ -299,12 +299,12 @@
     "latest_age": 27,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-aaron-deacon-shaw-702b38.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-aaron-deacon-shaw-702b38.jpg",
+      "updated_at_utc": "2026-12-15T04:06:20.305594+00:00"
     },
     "appearances": [
       {
@@ -362,12 +362,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-aaron-evans-fc8575.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-aaron-evans-fc8575.jpg",
+      "updated_at_utc": "2026-12-15T04:07:36.261369+00:00"
     },
     "appearances": [
       {
@@ -425,12 +425,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-aaron-francis-f0ebd4.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-aaron-francis-f0ebd4.jpg",
+      "updated_at_utc": "2026-12-15T04:07:36.261369+00:00"
     },
     "appearances": [
       {
@@ -488,12 +488,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/aaron-murrell.webp",
+    "photo_url": "https://photos.cavinops.com/universe/aaron-murrell.jpg",
     "photo_meta": {
-      "status": "cached",
-      "source": "fandom_loveisblind",
-      "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Aaron_Murrell"
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/aaron-murrell.jpg",
+      "updated_at_utc": "2026-12-15T04:07:36.261369+00:00"
     },
     "appearances": [
       {
@@ -534,12 +534,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-aaron-owen-3cd6e4.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-aaron-owen-3cd6e4.jpg",
+      "updated_at_utc": "2026-12-15T04:07:36.261369+00:00"
     },
     "appearances": [
       {
@@ -597,12 +597,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-aaron-simpson-92888d.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-aaron-simpson-92888d.jpg",
+      "updated_at_utc": "2026-12-15T04:07:36.261369+00:00"
     },
     "appearances": [
       {
@@ -660,12 +660,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-aaron-waters-04607e.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-aaron-waters-04607e.jpg",
+      "updated_at_utc": "2026-12-15T04:35:45.164759+00:00"
     },
     "appearances": [
       {
@@ -759,12 +759,12 @@
     "latest_age": 27,
     "origin_franchise": "TWENTYSOMETHINGS:_AUSTIN",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/abbey-humphreys.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/abbey-humphreys.jpg",
     "photo_meta": {
-      "status": "fetched",
       "source": "wikipedia_thumbnail",
       "match_type": "wikipedia_exact_fetch",
-      "source_url": "https://en.wikipedia.org/wiki/Abbey"
+      "r2_key": "universe/abbey-humphreys.jpg",
+      "updated_at_utc": "2026-12-15T04:35:45.164759+00:00"
     },
     "appearances": [
       {
@@ -814,12 +814,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-abby-miller-6f49f0.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-abby-miller-6f49f0.webp",
+      "updated_at_utc": "2026-12-15T04:35:45.164759+00:00"
     },
     "appearances": [
       {
@@ -877,12 +877,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/abhishek-chatterjee.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/abhishek-chatterjee.jpg",
     "photo_meta": {
-      "status": "cached",
       "source": "wikipedia_thumbnail",
-      "match_type": "external_fetch",
-      "source_url": "https://en.wikipedia.org/wiki/Abhishek_Chatterjee"
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/abhishek-chatterjee.jpg",
+      "updated_at_utc": "2026-12-15T04:35:45.164759+00:00"
     },
     "appearances": [
       {
