@@ -187,16 +187,15 @@ def _fetch_wiki_summary_by_title(page_title: str) -> tuple[str | None, str | Non
 
 
 def fetch_wikipedia_thumbnail(full_name: str, short_name: str = "") -> tuple[str | None, str | None, str]:
-    candidates = [n.strip() for n in (full_name, short_name) if n and n.strip()]
-    for candidate in candidates:
-        thumb, page_url = _fetch_wiki_summary_by_title(candidate)
+    clean_full = (full_name or "").strip()
+    if clean_full:
+        thumb, page_url = _fetch_wiki_summary_by_title(clean_full)
         if thumb:
             return thumb, page_url, "wikipedia_exact_fetch"
 
-    if full_name.strip():
         search_url = (
             "https://en.wikipedia.org/w/api.php"
-            f"?action=opensearch&search={quote(full_name.strip() + ' reality TV')}&limit=2&namespace=0&format=json"
+            f"?action=opensearch&search={quote(clean_full + ' reality TV')}&limit=2&namespace=0&format=json"
         )
         req = Request(search_url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
         try:
