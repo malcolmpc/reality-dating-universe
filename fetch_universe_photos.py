@@ -1,6 +1,9 @@
+cd ~/small-company/apps/love-island
+cat <<'EOF' > fetch_universe_photos.py
 import argparse
 from datetime import datetime, timezone
 import json
+import os
 from pathlib import Path
 import re
 import time
@@ -36,6 +39,54 @@ def normalize_web_path(local_path: str) -> str:
     if cleaned.startswith("site/"):
         return "./" + cleaned.removeprefix("site/")
     return "./" + cleaned.lstrip("/")
+
+
+def get_r2_config() -> tuple[object | None, str | None, str | None]:
+    bucket = (os.environ.get("R2_BUCKET") or "").strip()
+    endpoint = (os.environ.get("R2_ENDPOINT_URL") or "").strip()
+    access_key = (os.environ.get("R2_ACCESS_KEY_ID") or "").strip()
+    secret_key = (os.environ.get("R2_SECRET_ACCESS_KEY") or "").strip()
+    public_base = (os.environ.get("R2_PUBLIC_BASE_URL") or "").strip().rstrip("/")
+
+    if not all([bucket, endpoint, access_key, secret_key]):
+        return None, None, public_base or None
+
+    try:
+        import boto3  # type: ignore
+    except ImportError as exc:
+        raise RuntimeError(
+            "R2 environment variables are set, but 'boto3' is not installed. Run: pip install boto3"
+        ) from exc
+
+    client = boto3.client(
+        "s3",
+        endpoint_url=endpoint,
+        aws_access_key_id=access_key,
+        aws_secret_access_key=secret_key,
+        region_name="auto",
+    )
+    return client, bucket, public_base or None
+
+
+def upload_file_to_r2(
+    r2_client: object | None,
+    bucket: str | None,
+    public_base: str | None,
+    local_file: Path,
+    object_key: str,
+    content_type: str,
+) -> tuple[str | None, str | None]:
+    if r2_client is None or not bucket:
+        return None, None
+
+    r2_client.upload_file(  # type: ignore[attr-defined]
+        str(local_file),
+        bucket,
+        object_key,
+        ExtraArgs={"ContentType": content_type},
+    )
+    r2_url = f"{public_base}/{object_key}" if public_base else None
+    return r2_url, object_key
 
 
 def build_fandom_indexes() -> tuple[dict[str, dict], dict[str, list[dict]]]:
@@ -238,27 +289,30 @@ def find_external_image(person: dict) -> tuple[str | None, str | None, str | Non
     return None, None, None, None
 
 
-def download_image(url: str, dest_base: Path) -> str | None:
+def download_image(url: str, dest_base: Path) -> tuple[Path | None, str]:
     req = Request(url, headers={"User-Agent": USER_AGENT})
     try:
         with urlopen(req, timeout=15) as resp:
             content_type = (resp.headers.get("Content-Type") or "").lower()
             raw = resp.read()
     except Exception:
-        return None
+        return None, "image/jpeg"
 
     if not raw or len(raw) < 256:
-        return None
+        return None, "image/jpeg"
 
     ext = ".jpg"
+    mime = "image/jpeg"
     if "png" in content_type or url.lower().endswith(".png"):
         ext = ".png"
+        mime = "image/png"
     elif "webp" in content_type or url.lower().endswith(".webp"):
         ext = ".webp"
+        mime = "image/webp"
 
     dest = dest_base.with_suffix(ext)
     dest.write_bytes(raw)
-    return normalize_web_path(dest.as_posix())
+    return dest, mime
 
 
 def main() -> None:
@@ -268,6 +322,12 @@ def main() -> None:
         action="store_true",
         help="Re-attempt external lookups for entries previously marked missing.",
     )
+    parser.add_argument(
+        "--limit",
+        type=int,
+        default=0,
+        help="Max number of new external portraits to fetch in this run (0 = unlimited).",
+    )
     args = parser.parse_args()
 
     if not CAST_PATH.exists():
@@ -275,6 +335,10 @@ def main() -> None:
 
     UNIVERSE_ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     OUT_META_PATH.parent.mkdir(parents=True, exist_ok=True)
+
+    r2_client, r2_bucket, r2_public_base = get_r2_config()
+    if r2_client:
+        print(f"[PHOTOS] R2 upload enabled -> bucket={r2_bucket} public_base={r2_public_base or '(none)'}")
 
     cast = json.loads(CAST_PATH.read_text(encoding="utf-8"))
     by_full, by_short = build_fandom_indexes()
@@ -292,9 +356,11 @@ def main() -> None:
         "reused_exact": 0,
         "reused_short_fallback": 0,
         "fetched": 0,
+        "uploaded_r2": 0,
         "cached": 0,
         "missing": 0,
     }
+    external_fetches_done = 0
 
     for person in cast:
         pid = person["person_id"]
@@ -333,8 +399,9 @@ def main() -> None:
 
         prev = existing_meta.get(pid)
         if prev and prev.get("photo_url") and prev.get("status") in {"fetched", "cached"}:
-            disk_file = Path("site") / prev["photo_url"].lstrip("./")
-            if disk_file.exists() and disk_file.stat().st_size > 0:
+            prev_url = str(prev["photo_url"])
+            disk_file = Path("site") / prev_url.lstrip("./")
+            if prev_url.startswith("http") or (disk_file.exists() and disk_file.stat().st_size > 0):
                 people_out[pid] = {**prev, "status": "cached"}
                 stats["cached"] += 1
                 continue
@@ -344,19 +411,47 @@ def main() -> None:
             stats["missing"] += 1
             continue
 
+        if args.limit > 0 and external_fetches_done >= args.limit:
+            if prev:
+                people_out[pid] = {**prev, "updated_at_utc": now_iso}
+            else:
+                people_out[pid] = {
+                    "person_id": pid,
+                    "full_name": name,
+                    "photo_url": None,
+                    "source": None,
+                    "match_type": "none",
+                    "status": "missing",
+                    "updated_at_utc": now_iso,
+                }
+            stats["missing"] += 1
+            continue
+
+        external_fetches_done += 1
         img_url, page_url, source_name, match_type = find_external_image(person)
-        saved_web_path = download_image(img_url, UNIVERSE_ASSETS_DIR / pid) if img_url else None
-        if saved_web_path:
-            people_out[pid] = {
+        saved_file, mime = download_image(img_url, UNIVERSE_ASSETS_DIR / pid) if img_url else (None, "image/jpeg")
+        if saved_file:
+            object_key = f"universe/{saved_file.name}"
+            r2_url, uploaded_key = upload_file_to_r2(
+                r2_client, r2_bucket, r2_public_base, saved_file, object_key, mime
+            )
+            if uploaded_key:
+                stats["uploaded_r2"] += 1
+
+            entry: dict = {
                 "person_id": pid,
                 "full_name": name,
-                "photo_url": saved_web_path,
+                "photo_url": r2_url or normalize_web_path(saved_file.as_posix()),
+                "local_path": normalize_web_path(saved_file.as_posix()),
                 "source_url": page_url or img_url,
                 "source": source_name,
                 "match_type": match_type,
                 "status": "fetched",
                 "updated_at_utc": now_iso,
             }
+            if uploaded_key:
+                entry["r2_key"] = uploaded_key
+            people_out[pid] = entry
             stats["fetched"] += 1
         else:
             people_out[pid] = {
@@ -384,3 +479,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+EOF
