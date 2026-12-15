@@ -1,5 +1,3 @@
-cd ~/small-company/apps/love-island
-cat <<'EOF' > fetch_universe_photos.py
 import argparse
 from datetime import datetime, timezone
 import json
@@ -479,4 +477,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-EOF
