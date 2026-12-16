@@ -887,3 +887,39 @@
   font-size: 0.85rem;
   opacity: 0.85;
 }
+/* Slide-over contestant profile drawer */
+.universe-profile-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 10, 18, 0.58);
+  backdrop-filter: blur(2px);
+  z-index: 95;
+}
+
+.universe-profile-panel.universe-profile-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(440px, 94vw);
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  padding: 1rem;
+  background: rgba(15, 23, 42, 0.96);
+  color: #f8fafc;
+  border-left: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 16px 0 0 16px;
+  overflow-y: auto;
+  z-index: 100;
+  transform: translateX(104%);
+  transition: transform 0.22s ease;
+  box-shadow: -16px 0 40px rgba(2, 6, 23, 0.55);
+}
+
+.universe-profile-panel.universe-profile-drawer.is-open {
+  transform: translateX(0);
+}
+
+body.has-drawer-open {
+  overflow: hidden;
+}
