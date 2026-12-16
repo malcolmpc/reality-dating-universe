@@ -923,3 +923,104 @@
 body.has-drawer-open {
   overflow: hidden;
 }
+
+/* Slide-over contestant profile drawer & expanded details */
+.universe-profile-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 10, 18, 0.58);
+  backdrop-filter: blur(2px);
+  z-index: 95;
+}
+
+.universe-profile-panel.universe-profile-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(440px, 94vw);
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  padding: 1rem;
+  background: rgba(15, 23, 42, 0.96);
+  color: #f8fafc;
+  border-left: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 16px 0 0 16px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
+  z-index: 100;
+  transform: translateX(104%);
+  transition: transform 0.22s ease;
+  box-shadow: -16px 0 40px rgba(2, 6, 23, 0.55);
+}
+
+.universe-profile-panel.universe-profile-drawer.is-open {
+  transform: translateX(0);
+}
+
+.universe-detail-grid {
+  margin: 0.4rem 0 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.universe-detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.universe-detail-row dt {
+  opacity: 0.72;
+  font-weight: 600;
+}
+
+.universe-detail-row dd {
+  margin: 0;
+  text-align: right;
+}
+
+.universe-app-meta {
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+/* Relationship items inside contestant profile drawer */
+.universe-rel-item--clickable {
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.universe-rel-item--clickable:hover {
+  border-color: rgba(244, 114, 182, 0.55);
+  background: rgba(244, 114, 182, 0.08);
+}
+
+.universe-rel-jump {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #f472b6;
+}
+
+/* Season dropdown select control */
+.universe-select {
+  padding: 0.5rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(15, 23, 42, 0.9);
+  color: #f8fafc;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.universe-select:focus {
+  outline: 2px solid #f472b6;
+  outline-offset: 1px;
+}

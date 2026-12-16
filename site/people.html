@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>People — Reality Universe</title>
   <link rel="stylesheet" href="./styles.css" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
 </head>
 <body>
   <header class="site-header">
@@ -38,6 +39,9 @@
           placeholder="Search name, show, hometown, or occupation..."
           aria-label="Search cast members"
         />
+        <select id="season-filter" class="universe-select" aria-label="Filter by season">
+          <option value="ALL">All Seasons</option>
+        </select>
         <label class="universe-toggle">
           <input id="crossovers-only" type="checkbox" />
           <span>Crossovers only</span>
@@ -49,29 +53,68 @@
       </div>
     </div>
 
-    <div class="universe-layout">
-      <div id="cast-list" class="universe-card-grid"></div>
-      <aside id="profile-panel" class="universe-profile-panel" aria-live="polite">
-        <p class="universe-muted">Click a contestant card to view their full profile and appearances.</p>
-      </aside>
-    </div>
+    <div id="cast-list" class="universe-card-grid"></div>
   </main>
+
+  <div id="profile-backdrop" class="universe-profile-backdrop" hidden></div>
+  <aside
+    id="profile-panel"
+    class="universe-profile-panel universe-profile-drawer"
+    aria-label="Contestant profile"
+    aria-hidden="true"
+    aria-live="polite"
+  ></aside>
 
   <script type="module">
     const params = new URLSearchParams(window.location.search);
+    const rawSeasonParam = params.get("season");
     const state = {
       cast: [],
+      edges: [],
       franchise: params.get("franchise") || "ALL",
+      season: rawSeasonParam && /^\d+$/.test(rawSeasonParam) ? Number(rawSeasonParam) : "ALL",
       query: params.get("q") || "",
       crossoversOnly: params.get("crossovers") === "1",
       photosOnly: params.get("photos") === "1",
       selectedId: params.get("person") || null,
     };
 
+    const DISPLAY_LABELS = {
+      LOVE_ISLAND_US: "Love Island USA",
+      LOVE_ISLAND_UK: "Love Island UK",
+      LOVE_ISLAND_AU: "Love Island Australia",
+      LOVE_ISLAND_ALL_STARS: "Love Island: All Stars",
+      LOVE_IS_BLIND_US: "Love Is Blind USA",
+      LOVE_IS_BLIND_UK: "Love Is Blind UK",
+      THE_ULTIMATUM: "The Ultimatum",
+      THE_CIRCLE_US: "The Circle USA",
+      THE_CIRCLE_FR: "The Circle France",
+      TOO_HOT_TO_HANDLE: "Too Hot to Handle",
+      PERFECT_MATCH: "Perfect Match",
+      TEMPTATION_ISLAND: "Temptation Island",
+      THE_MOLE: "The Mole",
+      BUILDING_THE_BAND: "Building the Band",
+      DATED_AND_RELATED: "Dated and Related",
+      MARRIED_AT_FIRST_SIGHT_AUSTRALIA: "Married at First Sight Australia",
+      SELLING_TAMPA: "Selling Tampa",
+      SEXY_BEASTS: "Sexy Beasts",
+      SIESTA_KEY: "Siesta Key",
+      SOCIAL_MEDIA_PERSONALITY: "Social Media Personality",
+      SQUID_GAME_THE_CHALLENGE: "Squid Game: The Challenge",
+      SURVIVING_PARADISE: "Surviving Paradise",
+      THE_BACHELOR: "The Bachelor",
+      THE_BACHELORETTE: "The Bachelorette",
+      THE_TRUST_A_GAME_OF_GREED: "The Trust: A Game of Greed",
+      TWENTYSOMETHINGS_AUSTIN: "Twentysomethings: Austin",
+      VANDERPUMP_RULES: "Vanderpump Rules",
+    };
+
     const countEl = document.getElementById("people-count");
     const filtersEl = document.getElementById("franchise-filters");
+    const seasonEl = document.getElementById("season-filter");
     const listEl = document.getElementById("cast-list");
     const panelEl = document.getElementById("profile-panel");
+    const backdropEl = document.getElementById("profile-backdrop");
     const searchEl = document.getElementById("people-search");
     const crossEl = document.getElementById("crossovers-only");
     const photosEl = document.getElementById("photos-only");
@@ -87,11 +130,18 @@
 
     function formatShow(code) {
       if (!code || code === "ALL") return "All Shows";
+      if (DISPLAY_LABELS[code]) return DISPLAY_LABELS[code];
       return String(code)
         .split("_")
         .filter(Boolean)
-        .map((p) => (["US", "AU", "UK"].includes(p) ? p : p[0] + p.slice(1).toLowerCase()))
+        .map((p) => (["US", "AU", "UK", "FR"].includes(p) ? p : p[0] + p.slice(1).toLowerCase()))
         .join(" ");
+    }
+
+    function formatShowSeason(code, season) {
+      const label = formatShow(code);
+      const num = Number(season);
+      return Number.isInteger(num) && num > 0 ? `${label} · S${num}` : label;
     }
 
     function resolvePhotoSrc(photoUrl) {
@@ -120,6 +170,19 @@
       const s = String(key || "");
       for (let i = 0; i < s.length; i++) hash = (hash * 31 + s.charCodeAt(i)) >>> 0;
       return hash % 360;
+    }
+
+    function syncUrlParams() {
+      const next = new URLSearchParams();
+      if (state.franchise !== "ALL") next.set("franchise", state.franchise);
+      if (state.season !== "ALL") next.set("season", String(state.season));
+      if (state.query.trim()) next.set("q", state.query.trim());
+      if (state.crossoversOnly) next.set("crossovers", "1");
+      if (state.photosOnly) next.set("photos", "1");
+      if (state.selectedId) next.set("person", String(state.selectedId));
+      const qs = next.toString();
+      const target = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+      window.history.replaceState(null, "", target);
     }
 
     function renderCardMedia(person) {
@@ -158,11 +221,111 @@
       `;
     }
 
+    function personShowSeasons(person) {
+      const pairs = [];
+      for (const a of person?.appearances || []) {
+        if (!a?.franchise) continue;
+        const s = Number(a.season);
+        pairs.push({
+          franchise: a.franchise,
+          season: Number.isInteger(s) && s > 0 ? s : null,
+        });
+      }
+      if (!pairs.length && person?.origin_franchise) {
+        const s = Number(person.origin_season);
+        pairs.push({
+          franchise: person.origin_franchise,
+          season: Number.isInteger(s) && s > 0 ? s : null,
+        });
+      }
+      return pairs;
+    }
+
     function personShows(person) {
       const s = new Set(person?.metrics?.franchises_seen || []);
-      for (const a of person?.appearances || []) if (a?.franchise) s.add(a.franchise);
+      for (const pair of personShowSeasons(person)) s.add(pair.franchise);
       if (person?.origin_franchise) s.add(person.origin_franchise);
       return Array.from(s);
+    }
+
+    function availableSeasonsForFranchise(franchise) {
+      const seasons = new Set();
+      for (const p of state.cast) {
+        for (const pair of personShowSeasons(p)) {
+          if (franchise !== "ALL" && pair.franchise !== franchise) continue;
+          if (pair.season != null) seasons.add(pair.season);
+        }
+      }
+      return Array.from(seasons).sort((a, b) => a - b);
+    }
+
+    function getPersonRelationships(person) {
+      const pid = String(person?.person_id || "");
+      const nameLower = String(person?.full_name || "").trim().toLowerCase();
+      const byId = new Map(state.cast.map((p) => [String(p.person_id), p]));
+      const items = [];
+
+      for (const link of person?.crossover_links || []) {
+        if (!link) continue;
+        if (typeof link === "string") {
+          items.push({ title: link, meta: "Crossover link" });
+          continue;
+        }
+        const fromLabel = formatShowSeason(link.from_franchise, link.from_season);
+        const toLabel = formatShowSeason(link.to_franchise, link.to_season);
+        const otherId = link.other_person_id || link.target_person_id || link.target_id;
+        const otherPerson = otherId ? byId.get(String(otherId)) : null;
+        const otherName = link.target_name || link.other_person_name || otherPerson?.full_name || "";
+        const relType = link.link_type || link.relationship_type || link.type || "Crossover";
+
+        items.push({
+          title: otherName ? `${otherName} (${relType})` : `${fromLabel} → ${toLabel}`,
+          meta: otherName
+            ? `${relType} · ${[fromLabel, toLabel].filter(Boolean).join(" → ")}`
+            : relType,
+          targetPersonId: otherPerson ? String(otherPerson.person_id) : null,
+        });
+      }
+
+      for (const edge of state.edges || []) {
+        if (!edge || typeof edge !== "object") continue;
+        const sourceId = String(edge.source_id ?? edge.from_person_id ?? edge.person_id ?? edge.a_id ?? "");
+        const targetId = String(edge.target_id ?? edge.to_person_id ?? edge.other_person_id ?? edge.b_id ?? "");
+        const sourceName = String(edge.source_name ?? edge.from_name ?? edge.person_a ?? "").trim();
+        const targetName = String(edge.target_name ?? edge.to_name ?? edge.person_b ?? "").trim();
+
+        const matchesId = pid && (sourceId === pid || targetId === pid);
+        const matchesName =
+          !matchesId &&
+          nameLower &&
+          (sourceName.toLowerCase() === nameLower || targetName.toLowerCase() === nameLower);
+
+        if (!matchesId && !matchesName) continue;
+
+        const isSource = matchesId ? sourceId === pid : sourceName.toLowerCase() === nameLower;
+        const otherId = isSource ? targetId : sourceId;
+        const otherPerson = otherId ? byId.get(otherId) : null;
+        const otherName = (isSource ? targetName : sourceName) || otherPerson?.full_name || "Connected Person";
+        const relType = edge.relationship_type || edge.edge_type || edge.link_type || edge.type || "Connection";
+        const contextBits = [
+          edge.franchise ? formatShowSeason(edge.franchise, edge.season) : "",
+          edge.status || edge.outcome_status || "",
+        ].filter(Boolean);
+
+        items.push({
+          title: `${otherName} — ${relType}`,
+          meta: contextBits.join(" · ") || "Relationship edge",
+          targetPersonId: otherPerson ? String(otherPerson.person_id) : null,
+        });
+      }
+
+      const seen = new Set();
+      return items.filter((it) => {
+        const key = `${it.title}|${it.meta}`;
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
     }
 
     function filteredCast() {
@@ -170,15 +333,31 @@
       return state.cast.filter((p) => {
         if (state.crossoversOnly && !p?.metrics?.is_crossover) return false;
         if (state.photosOnly && !resolvePhotoSrc(p?.photo_url)) return false;
-        if (state.franchise !== "ALL" && !personShows(p).includes(state.franchise)) return false;
+
+        const pairs = personShowSeasons(p);
+        if (state.franchise !== "ALL" && state.season !== "ALL") {
+          const matchesPair = pairs.some(
+            (pair) => pair.franchise === state.franchise && pair.season === state.season
+          );
+          if (!matchesPair) return false;
+        } else if (state.franchise !== "ALL") {
+          if (!personShows(p).includes(state.franchise)) return false;
+        } else if (state.season !== "ALL") {
+          const matchesSeason = pairs.some((pair) => pair.season === state.season);
+          if (!matchesSeason) return false;
+        }
+
         if (q) {
           const text = [
             p.full_name,
             p.short_name,
             p.origin_franchise,
+            p.origin_label,
             p.hometown,
             p.occupation,
-            ...(p.appearances || []).map((a) => `${a.franchise} S${a.season} ${a.outcome_status || ""}`),
+            ...(p.appearances || []).map(
+              (a) => `${formatShow(a.franchise)} S${a.season} ${a.role_or_wave || ""} ${a.outcome_status || ""}`
+            ),
           ]
             .filter(Boolean)
             .join(" ")
@@ -204,27 +383,68 @@
       filtersEl.querySelectorAll("[data-show]").forEach((btn) => {
         btn.addEventListener("click", () => {
           state.franchise = btn.getAttribute("data-show") || "ALL";
+          const validSeasons = availableSeasonsForFranchise(state.franchise);
+          if (state.season !== "ALL" && !validSeasons.includes(state.season)) {
+            state.season = "ALL";
+          }
           render();
         });
       });
+
+      const validSeasons = availableSeasonsForFranchise(state.franchise);
+      if (state.season !== "ALL" && !validSeasons.includes(state.season)) {
+        state.season = "ALL";
+      }
+
+      seasonEl.innerHTML = [
+        `<option value="ALL">All Seasons (${validSeasons.length})</option>`,
+        ...validSeasons.map((s) => `<option value="${s}">Season ${s} (S${s})</option>`),
+      ].join("");
+      seasonEl.value = state.season === "ALL" ? "ALL" : String(state.season);
+    }
+
+    function closeProfile() {
+      state.selectedId = null;
+      panelEl.classList.remove("is-open");
+      panelEl.setAttribute("aria-hidden", "true");
+      backdropEl.hidden = true;
+      syncUrlParams();
+      renderList();
     }
 
     function renderProfile() {
       const person = state.cast.find((p) => String(p.person_id) === String(state.selectedId));
       if (!person) {
-        panelEl.innerHTML = `<p class="universe-muted">Click a contestant card to view their full profile and appearances.</p>`;
+        panelEl.classList.remove("is-open");
+        panelEl.setAttribute("aria-hidden", "true");
+        backdropEl.hidden = true;
+        panelEl.innerHTML = "";
         return;
       }
 
       const src = resolvePhotoSrc(person.photo_url);
       const initials = esc(getInitials(person.full_name));
       const hue = hueForKey(person.origin_franchise || person.person_id);
-      const apps = [...(person.appearances || [])].sort((a, b) => (Number(a.season) || 0) - (Number(b.season) || 0));
+      const apps = [...(person.appearances || [])].sort(
+        (a, b) => (Number(a.season) || 0) - (Number(b.season) || 0)
+      );
+      const seenShows = personShows(person).map(formatShow);
+      const relItems = getPersonRelationships(person);
+      const originDisplay =
+        person.origin_label || formatShowSeason(person.origin_franchise, person.origin_season);
 
-      const bioFacts = [
-        person.latest_age != null ? `Age ${person.latest_age}` : null,
-        person.occupation || null,
-        person.hometown || null,
+      const detailRows = [
+        person.short_name && person.short_name !== person.full_name
+          ? ["Known As", person.short_name]
+          : null,
+        person.latest_age != null ? ["Age", String(person.latest_age)] : null,
+        person.hometown ? ["Hometown", person.hometown] : null,
+        person.occupation ? ["Occupation", person.occupation] : null,
+        ["Origin", originDisplay],
+        seenShows.length ? ["Shows Seen", seenShows.join(", ")] : null,
+        person.metrics?.is_crossover != null
+          ? ["Crossover", person.metrics.is_crossover ? "Yes" : "No"]
+          : null,
       ].filter(Boolean);
 
       panelEl.innerHTML = `
@@ -243,32 +463,98 @@
         <div class="universe-profile-header">
           <div>
             <h3>${esc(person.full_name)}</h3>
-            <p class="universe-card-meta">${esc(formatShow(person.origin_franchise || "Origin N/A"))}</p>
-            ${bioFacts.length ? `<p class="contestant-detail-bio">${esc(bioFacts.join(" · "))}</p>` : ""}
+            <p class="universe-card-meta">${esc(originDisplay)}</p>
           </div>
+        </div>
+
+        <div class="universe-profile-section">
+          <h4>Contestant Details</h4>
+          <dl class="universe-detail-grid">
+            ${detailRows
+              .map(
+                ([label, val]) => `
+                  <div class="universe-detail-row">
+                    <dt>${esc(label)}</dt>
+                    <dd>${esc(val)}</dd>
+                  </div>
+                `
+              )
+              .join("")}
+          </dl>
         </div>
 
         <div class="universe-profile-section">
           <h4>Appearances (${apps.length})</h4>
           <ul class="universe-appearance-list">
-            ${apps
-              .map(
-                (a) => `<li class="universe-appearance-item">
-                  <div class="universe-app-header">
-                    <strong>${esc(formatShow(a.franchise))}${a.season != null ? ` S${esc(a.season)}` : ""}</strong>
-                    <span>${esc(a.outcome_status || "")}</span>
-                  </div>
-                </li>`
-              )
-              .join("") || `<li class="universe-muted">No appearances recorded.</li>`}
+            ${
+              apps
+                .map((a) => {
+                  const seasonText = a.season != null ? `Season ${esc(a.season)}` : "";
+                  const metaBits = [
+                    seasonText,
+                    a.role_or_wave ? `Role/Wave: ${esc(a.role_or_wave)}` : "",
+                    a.partner_name ? `Partner: ${esc(a.partner_name)}` : "",
+                  ].filter(Boolean);
+
+                  return `
+                    <li class="universe-appearance-item">
+                      <div class="universe-app-header">
+                        <strong>${esc(formatShow(a.franchise))}</strong>
+                        <span>${esc(a.outcome_status || "Status N/A")}</span>
+                      </div>
+                      ${metaBits.length ? `<div class="universe-app-meta">${metaBits.join(" · ")}</div>` : ""}
+                    </li>
+                  `;
+                })
+                .join("") || `<li class="universe-muted">No appearances recorded.</li>`
+            }
+          </ul>
+        </div>
+
+        <div class="universe-profile-section">
+          <h4>Relationships &amp; Crossover Links (${relItems.length})</h4>
+          <ul class="universe-appearance-list">
+            ${
+              relItems
+                .map((item) => {
+                  const jumpAttr = item.targetPersonId
+                    ? `data-jump-person="${esc(item.targetPersonId)}"`
+                    : "";
+                  const interactiveClass = item.targetPersonId ? "universe-rel-item--clickable" : "";
+                  return `
+                    <li class="universe-appearance-item ${interactiveClass}" ${jumpAttr}>
+                      <div class="universe-app-header">
+                        <strong>${esc(item.title)}</strong>
+                        ${item.targetPersonId ? `<span class="universe-rel-jump">View &rarr;</span>` : ""}
+                      </div>
+                      ${item.meta ? `<div class="universe-app-meta">${esc(item.meta)}</div>` : ""}
+                    </li>
+                  `;
+                })
+                .join("") || `<li class="universe-muted">No relationship or crossover links recorded.</li>`
+            }
           </ul>
         </div>
       `;
+
+      panelEl.scrollTop = 0;
+      panelEl.classList.add("is-open");
+      panelEl.setAttribute("aria-hidden", "false");
+      backdropEl.hidden = false;
     }
 
     function renderList() {
       const items = filteredCast();
-      countEl.textContent = `Showing ${items.length} of ${state.cast.length} cast members`;
+      const filterSuffix = [
+        state.franchise !== "ALL" ? formatShow(state.franchise) : null,
+        state.season !== "ALL" ? `S${state.season}` : null,
+      ]
+        .filter(Boolean)
+        .join(" · ");
+
+      countEl.textContent = filterSuffix
+        ? `Showing ${items.length} of ${state.cast.length} cast members (${filterSuffix})`
+        : `Showing ${items.length} of ${state.cast.length} cast members`;
 
       listEl.innerHTML = items.length
         ? items
@@ -286,9 +572,7 @@
                 .slice(0, 3)
                 .map(
                   (a) =>
-                    `<span class="contestant-season-chip">${esc(formatShow(a.franchise))}${
-                      a.season != null ? ` S${esc(a.season)}` : ""
-                    }</span>`
+                    `<span class="contestant-season-chip">${esc(formatShowSeason(a.franchise, a.season))}</span>`
                 )
                 .join("");
 
@@ -310,11 +594,9 @@
     function selectContestant(id) {
       if (!id) return;
       state.selectedId = String(id);
+      syncUrlParams();
       renderList();
       renderProfile();
-      if (window.innerWidth < 900) {
-        panelEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      }
     }
 
     listEl.addEventListener("click", (e) => {
@@ -332,14 +614,25 @@
     });
 
     panelEl.addEventListener("click", (e) => {
-      if (!e.target.closest("#close-profile")) return;
-      state.selectedId = null;
-      renderProfile();
-      renderList();
+      if (e.target.closest("#close-profile")) {
+        closeProfile();
+        return;
+      }
+      const jumpEl = e.target.closest("[data-jump-person]");
+      if (jumpEl) {
+        selectContestant(jumpEl.getAttribute("data-jump-person"));
+      }
+    });
+
+    backdropEl.addEventListener("click", closeProfile);
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && state.selectedId) closeProfile();
     });
 
     function render() {
       renderFilters();
+      syncUrlParams();
       renderList();
       renderProfile();
     }
@@ -347,23 +640,47 @@
     searchEl.value = state.query;
     crossEl.checked = state.crossoversOnly;
     photosEl.checked = state.photosOnly;
+
+    seasonEl.addEventListener("change", (e) => {
+      const val = e.target.value;
+      state.season = val === "ALL" ? "ALL" : Number(val);
+      syncUrlParams();
+      renderList();
+    });
+
     searchEl.addEventListener("input", (e) => {
       state.query = e.target.value || "";
+      syncUrlParams();
       renderList();
     });
+
     crossEl.addEventListener("change", (e) => {
       state.crossoversOnly = Boolean(e.target.checked);
+      syncUrlParams();
       renderList();
     });
+
     photosEl.addEventListener("change", (e) => {
       state.photosOnly = Boolean(e.target.checked);
+      syncUrlParams();
       renderList();
     });
 
     try {
-      const res = await fetch("./data/universe/cast.json", { cache: "no-store" });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      state.cast = await res.json();
+      const [castRes, edgesRes] = await Promise.all([
+        fetch("./data/universe/cast.json", { cache: "no-store" }),
+        fetch("./data/universe/crossover_edges.json", { cache: "no-store" }).catch(() => null),
+      ]);
+      if (!castRes.ok) throw new Error(`HTTP ${castRes.status}`);
+      state.cast = await castRes.json();
+      if (edgesRes && edgesRes.ok) {
+        const edgesPayload = await edgesRes.json();
+        state.edges = Array.isArray(edgesPayload)
+          ? edgesPayload
+          : Array.isArray(edgesPayload?.edges)
+            ? edgesPayload.edges
+            : [];
+      }
       render();
     } catch {
       countEl.textContent = "Could not load cast data.";
