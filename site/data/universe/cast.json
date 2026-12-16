@@ -4396,12 +4396,12 @@
     "latest_age": 31,
     "origin_franchise": "LOVE_IS_BLIND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/amanda-peterson.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/amanda-peterson.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -4456,12 +4456,12 @@
     "latest_age": 25,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-amaya-espinal-be9413.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-amaya-espinal-be9413.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -4522,12 +4522,12 @@
     "latest_age": 24,
     "origin_franchise": "LOVE_ISLAND_UK",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-amber-beckford-b2782c.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_love-island-itv",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-amber-beckford-b2782c.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -4588,12 +4588,12 @@
     "latest_age": 20,
     "origin_franchise": "LOVE_ISLAND_UK",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-amber-davies-bdc4ab.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_love-island-itv",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-amber-davies-bdc4ab.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -4744,12 +4744,12 @@
     "latest_age": 21,
     "origin_franchise": "LOVE_ISLAND_UK",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-amber-gill-1c38e5.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_love-island-itv",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-amber-gill-1c38e5.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -4810,12 +4810,12 @@
     "latest_age": 31,
     "origin_franchise": "LOVE_IS_BLIND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/amber-grant.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/amber-grant.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -4930,12 +4930,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_IS_BLIND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/amber-pike.webp",
+    "photo_url": "https://photos.cavinops.com/universe/amber-pike.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Amber_Pike"
+      "r2_key": "universe/amber-pike.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5007,12 +5007,12 @@
     "latest_age": 34,
     "origin_franchise": "LOVE_IS_BLIND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/amber-wilder.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/amber-wilder.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5067,12 +5067,12 @@
     "latest_age": 19,
     "origin_franchise": "LOVE_ISLAND_UK",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-amber-wise-7c6dc5.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_love-island-itv",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-amber-wise-7c6dc5.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5133,12 +5133,12 @@
     "latest_age": 18,
     "origin_franchise": "LOVE_ISLAND_UK",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-amelia-peters-4a6f16.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_love-island-itv",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-amelia-peters-4a6f16.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5199,12 +5199,12 @@
     "latest_age": 23,
     "origin_franchise": "LOVE_ISLAND_AU",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-amelia-plummer-bac12f.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-amelia-plummer-bac12f.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5325,12 +5325,12 @@
     "latest_age": null,
     "origin_franchise": "TEMPTATION_ISLAND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/amor-a-prueba.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/amor-a-prueba.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5408,12 +5408,12 @@
     "latest_age": 21,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-amora-cache-robinson-ce563a.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-amora-cache-robinson-ce563a.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5474,12 +5474,12 @@
     "latest_age": 21,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_amora.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/amora-robinson.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/amora-robinson.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5523,12 +5523,12 @@
     "latest_age": 34,
     "origin_franchise": "LOVE_IS_BLIND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/amy-cai.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/amy-cai.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5583,12 +5583,12 @@
     "latest_age": 28,
     "origin_franchise": "LOVE_IS_BLIND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/amy-cort-s.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/amy-cort-s.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5643,12 +5643,12 @@
     "latest_age": 25,
     "origin_franchise": "LOVE_ISLAND_UK",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-amy-day-26707e.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_love-island-itv",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-amy-day-26707e.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5709,12 +5709,12 @@
     "latest_age": 26,
     "origin_franchise": "LOVE_ISLAND_UK",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-amy-hart-d58e25.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_love-island-itv",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-amy-hart-d58e25.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5775,12 +5775,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/amy-jane.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/amy-jane.webp",
     "photo_meta": {
-      "status": "cached",
-      "source": "wikipedia_thumbnail",
-      "match_type": "external_fetch",
-      "source_url": "https://en.wikipedia.org/wiki/Amy_Jane"
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/amy-jane.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5884,12 +5884,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_ISLAND_UK",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-andrada-pop-7c6578.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_love-island-itv",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-andrada-pop-7c6578.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
@@ -5950,12 +5950,12 @@
     "latest_age": 28,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-andre-brunelli-f76755.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-andre-brunelli-f76755.webp",
+      "updated_at_utc": "2026-12-16T18:30:27.203044+00:00"
     },
     "appearances": [
       {
