@@ -20,7 +20,7 @@
   {
     "link_id": 3,
     "person_id": "bartise-bowden",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 3,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -47,7 +47,7 @@
   {
     "link_id": 6,
     "person_id": "joey-sasso",
-    "from_franchise": "THE_CIRCLE_US",
+    "from_franchise": "THE_CIRCLE",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -65,7 +65,7 @@
   {
     "link_id": 8,
     "person_id": "lauren-chamblin",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -74,7 +74,7 @@
   {
     "link_id": 9,
     "person_id": "nick-uhlenhuth",
-    "from_franchise": "THE_CIRCLE_US",
+    "from_franchise": "THE_CIRCLE",
     "from_season": 3,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -83,7 +83,7 @@
   {
     "link_id": 10,
     "person_id": "shayne-jansen",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 2,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -92,7 +92,7 @@
   {
     "link_id": 11,
     "person_id": "abbey-humphreys",
-    "from_franchise": "TWENTYSOMETHINGS_AUSTIN",
+    "from_franchise": "TWENTYSOMETHINGS:_AUSTIN",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -101,7 +101,7 @@
   {
     "link_id": 12,
     "person_id": "damian-powers",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -119,7 +119,7 @@
   {
     "link_id": 14,
     "person_id": "diamond-jack",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -128,7 +128,7 @@
   {
     "link_id": 15,
     "person_id": "ines-tazi",
-    "from_franchise": "THE_CIRCLE_FR",
+    "from_franchise": "THE_CIRCLE_FRANCE",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -137,7 +137,7 @@
   {
     "link_id": 16,
     "person_id": "mitchell-eason",
-    "from_franchise": "THE_CIRCLE_US",
+    "from_franchise": "THE_CIRCLE",
     "from_season": 2,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -173,7 +173,7 @@
   {
     "link_id": 20,
     "person_id": "savannah-palacio",
-    "from_franchise": "THE_CIRCLE_US",
+    "from_franchise": "THE_CIRCLE",
     "from_season": 2,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -191,7 +191,7 @@
   {
     "link_id": 22,
     "person_id": "calvin-crooks",
-    "from_franchise": "THE_CIRCLE_US",
+    "from_franchise": "THE_CIRCLE",
     "from_season": 3,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -200,7 +200,7 @@
   {
     "link_id": 23,
     "person_id": "zay-wilson",
-    "from_franchise": "THE_ULTIMATUM",
+    "from_franchise": "THE_ULTIMATUM:_MARRY_OR_MOVE_ON",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 1,
@@ -236,7 +236,7 @@
   {
     "link_id": 27,
     "person_id": "bryton-constantin",
-    "from_franchise": "SQUID_GAME_THE_CHALLENGE",
+    "from_franchise": "SQUID_GAME:_THE_CHALLENGE",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 2,
@@ -272,7 +272,7 @@
   {
     "link_id": 31,
     "person_id": "micah-lussier",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 4,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 2,
@@ -290,7 +290,7 @@
   {
     "link_id": 33,
     "person_id": "tolu-ekundare",
-    "from_franchise": "THE_TRUST_A_GAME_OF_GREED",
+    "from_franchise": "THE_TRUST:_A_GAME_OF_GREED",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 2,
@@ -299,7 +299,7 @@
   {
     "link_id": 34,
     "person_id": "izzy-zapata",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 5,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 2,
@@ -308,7 +308,7 @@
   {
     "link_id": 35,
     "person_id": "jessica-vestal",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 6,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 2,
@@ -371,7 +371,7 @@
   {
     "link_id": 42,
     "person_id": "jake-cunningham",
-    "from_franchise": "THE_ULTIMATUM",
+    "from_franchise": "THE_ULTIMATUM:_MARRY_OR_MOVE_ON",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 2,
@@ -389,7 +389,7 @@
   {
     "link_id": 44,
     "person_id": "xanthi-perdikomatis",
-    "from_franchise": "THE_CIRCLE_US",
+    "from_franchise": "THE_CIRCLE",
     "from_season": 5,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 2,
@@ -398,7 +398,7 @@
   {
     "link_id": 45,
     "person_id": "trevor-sova",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 6,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 2,
@@ -425,7 +425,7 @@
   {
     "link_id": 48,
     "person_id": "amber-desiree-smith",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 6,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 3,
@@ -434,7 +434,7 @@
   {
     "link_id": 49,
     "person_id": "ollie-sutherland",
-    "from_franchise": "LOVE_IS_BLIND_UK",
+    "from_franchise": "LOVE_IS_BLIND:_UK",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 3,
@@ -443,7 +443,7 @@
   {
     "link_id": 50,
     "person_id": "freddie-powell",
-    "from_franchise": "LOVE_IS_BLIND_UK",
+    "from_franchise": "LOVE_IS_BLIND:_UK",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 3,
@@ -461,7 +461,7 @@
   {
     "link_id": 52,
     "person_id": "madison-errichiello",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 8,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 3,
@@ -479,7 +479,7 @@
   {
     "link_id": 54,
     "person_id": "ray-gantt",
-    "from_franchise": "LOVE_ISLAND_US",
+    "from_franchise": "LOVE_ISLAND_USA",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 3,
@@ -488,7 +488,7 @@
   {
     "link_id": 55,
     "person_id": "sandy-gallagher",
-    "from_franchise": "THE_ULTIMATUM",
+    "from_franchise": "THE_ULTIMATUM:_MARRY_OR_MOVE_ON",
     "from_season": 3,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 3,
@@ -497,7 +497,7 @@
   {
     "link_id": 56,
     "person_id": "carrington-rodriguez",
-    "from_franchise": "LOVE_ISLAND_US",
+    "from_franchise": "LOVE_ISLAND_USA",
     "from_season": 2,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 3,
@@ -506,7 +506,7 @@
   {
     "link_id": 57,
     "person_id": "jr-warren",
-    "from_franchise": "THE_ULTIMATUM",
+    "from_franchise": "THE_ULTIMATUM:_MARRY_OR_MOVE_ON",
     "from_season": 3,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 3,
@@ -542,7 +542,7 @@
   {
     "link_id": 61,
     "person_id": "justine-joy-ndiba",
-    "from_franchise": "LOVE_ISLAND_US",
+    "from_franchise": "LOVE_ISLAND_USA",
     "from_season": 2,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 3,
@@ -596,7 +596,7 @@
   {
     "link_id": 67,
     "person_id": "quori-tyler-bullock",
-    "from_franchise": "THE_CIRCLE_US",
+    "from_franchise": "THE_CIRCLE",
     "from_season": 6,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 3,
@@ -614,7 +614,7 @@
   {
     "link_id": 69,
     "person_id": "sophie-willett",
-    "from_franchise": "LOVE_IS_BLIND_UK",
+    "from_franchise": "LOVE_IS_BLIND:_UK",
     "from_season": 2,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 4,
@@ -641,7 +641,7 @@
   {
     "link_id": 72,
     "person_id": "marissa-george",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 7,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 4,
@@ -668,7 +668,7 @@
   {
     "link_id": 75,
     "person_id": "yamen-sanders",
-    "from_franchise": "LOVE_ISLAND_US",
+    "from_franchise": "LOVE_ISLAND_USA",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 4,
@@ -686,7 +686,7 @@
   {
     "link_id": 77,
     "person_id": "jimmy-presnell",
-    "from_franchise": "LOVE_IS_BLIND_US",
+    "from_franchise": "LOVE_IS_BLIND",
     "from_season": 6,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 4,
@@ -704,7 +704,7 @@
   {
     "link_id": 79,
     "person_id": "weston-richey",
-    "from_franchise": "LOVE_ISLAND_US",
+    "from_franchise": "LOVE_ISLAND_USA",
     "from_season": 1,
     "to_franchise": "PERFECT_MATCH",
     "to_season": 4,

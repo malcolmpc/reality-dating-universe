@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T18:51:32.270528+00:00",
+  "generated_at_utc": "2026-12-17T19:08:05.689696+00:00",
   "repo_root": "/home/malcolmcavin/small-company/apps/love-island",
   "scripts": [
     {
@@ -134,7 +134,7 @@
       "path": "build_love_island_relationships.py",
       "kind": "python",
       "stage": "Silver Transform",
-      "line_count": 535,
+      "line_count": 607,
       "summary": "Silver Transform script (build_love_island_relationships.py)",
       "docstring": "",
       "functions": [
@@ -160,9 +160,15 @@
         "people",
         "appearances",
         "relationship_edges",
-        "islanders"
+        "islanders",
+        "couples"
       ],
-      "reads": [],
+      "reads": [
+        "data/love_island/events.json",
+        "data/love_island/fandom_final_couples.json",
+        "data/love_island/final_couples.json",
+        "data/universe/bronze_universe_tables.json"
+      ],
       "writes": [
         "data/love_island/love_island.sqlite",
         "data/universe/silver_love_island_edges.json"
@@ -1721,6 +1727,12 @@
     },
     {
       "from": "build_universe_relationships.py",
+      "to": "build_love_island_relationships.py",
+      "via": "data/universe/bronze_universe_tables.json",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_relationships.py",
       "to": "episode_report.py",
       "via": "data/love_island/love_island.sqlite",
       "type": "artifact"
@@ -2005,6 +2017,12 @@
       "from": "export_web_data.py",
       "to": "update_file_map.py",
       "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "fetch_universe_pairings.py",
+      "to": "build_love_island_relationships.py",
+      "via": "data/universe/bronze_universe_tables.json",
       "type": "artifact"
     },
     {
@@ -2293,12 +2311,30 @@
       "consumers": []
     },
     {
+      "path": "data/love_island/events.json",
+      "exists": false,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "build_love_island_relationships.py"
+      ]
+    },
+    {
       "path": "data/love_island/fandom_au_s8_photos.json",
       "exists": true,
       "info": "22 records",
       "producers": [],
       "consumers": [
         "fetch_universe_photos.py"
+      ]
+    },
+    {
+      "path": "data/love_island/fandom_final_couples.json",
+      "exists": false,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "build_love_island_relationships.py"
       ]
     },
     {
@@ -2318,6 +2354,15 @@
         "export_web_data.py"
       ],
       "consumers": []
+    },
+    {
+      "path": "data/love_island/final_couples.json",
+      "exists": false,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "build_love_island_relationships.py"
+      ]
     },
     {
       "path": "data/love_island/love_island.sqlite",
@@ -2470,7 +2515,9 @@
         "build_universe_relationships.py",
         "fetch_universe_pairings.py"
       ],
-      "consumers": []
+      "consumers": [
+        "build_love_island_relationships.py"
+      ]
     },
     {
       "path": "data/universe/completeness_by_franchise.csv",

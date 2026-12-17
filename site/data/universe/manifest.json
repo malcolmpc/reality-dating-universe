@@ -1,7 +1,7 @@
 {
   "medallion_layer": "gold",
   "scope": "reality_universe",
-  "built_at_utc": "2026-12-14T21:43:51.484597+00:00",
+  "built_at_utc": "2026-12-17T19:08:02.507955+00:00",
   "row_counts": {
     "people": 1588,
     "appearances": 1812,
@@ -15,17 +15,17 @@
       "people_short_name_nulls": 0,
       "people_age_nulls": 75,
       "people_origin_franchise_nulls": 0,
-      "people_photo_url_nulls": 1293
+      "people_photo_url_nulls": 1224
     }
   },
   "upstream_lineage": {
     "sqlite_db": {
       "path": "data/love_island/love_island.sqlite",
-      "sha256": "a5f40900a020d93a2aa0c875a54bb1ea69604a9159637f4325092d07929df6c5"
+      "sha256": "e73cdf01f681c86d8a1ed854550baf9f99792f1d750a88206908d1307fefb1f6"
     },
     "universe_photos": {
       "path": "data/universe/universe_photos.json",
-      "sha256": "aff78d50e1fccf2f9dbd2fca3712e6850c65f82d9c60625bed792564a1f63c05"
+      "sha256": "5759b9ea2409339fd4856d536e87e807e563f500d92584dad667823d0ad3f962"
     },
     "perfect_match_cast": {
       "path": "data/universe/bronze_perfect_match_cast.json",
