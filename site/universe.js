@@ -1,3 +1,75 @@
+
+const CANONICAL_SHOW_MAP = {
+  LOVE_ISLAND: "LOVE_ISLAND_US",
+  LOVE_ISLAND_US: "LOVE_ISLAND_US",
+  LOVE_ISLAND_USA: "LOVE_ISLAND_US",
+  "LOVE ISLAND (US)": "LOVE_ISLAND_US",
+  "LOVE ISLAND USA": "LOVE_ISLAND_US",
+  LOVE_ISLAND_UK: "LOVE_ISLAND_UK",
+  "LOVE ISLAND (UK)": "LOVE_ISLAND_UK",
+  LOVE_ISLAND_AU: "LOVE_ISLAND_AU",
+  "LOVE ISLAND (AU)": "LOVE_ISLAND_AU",
+  "LOVE ISLAND: ALL STARS": "LOVE_ISLAND_ALL_STARS",
+  LOVE_IS_BLIND: "LOVE_IS_BLIND_US",
+  "LOVE_IS_BLIND:_UK": "LOVE_IS_BLIND_UK",
+  "THE_ULTIMATUM:_MARRY_OR_MOVE_ON": "THE_ULTIMATUM",
+  THE_CIRCLE: "THE_CIRCLE_US",
+  THE_CIRCLE_FRANCE: "THE_CIRCLE_FR",
+  "SQUID_GAME:_THE_CHALLENGE": "SQUID_GAME_THE_CHALLENGE",
+  "THE_TRUST:_A_GAME_OF_GREED": "THE_TRUST_A_GAME_OF_GREED",
+};
+
+const CANONICAL_SHOW_LABELS = {
+  LOVE_ISLAND_US: "Love Island USA",
+  LOVE_ISLAND_UK: "Love Island UK",
+  LOVE_ISLAND_AU: "Love Island Australia",
+  LOVE_ISLAND_ALL_STARS: "Love Island: All Stars",
+  LOVE_IS_BLIND_US: "Love Is Blind USA",
+  LOVE_IS_BLIND_UK: "Love Is Blind UK",
+  THE_ULTIMATUM: "The Ultimatum",
+  THE_CIRCLE_US: "The Circle USA",
+  THE_CIRCLE_FR: "The Circle France",
+  TOO_HOT_TO_HANDLE: "Too Hot to Handle",
+  PERFECT_MATCH: "Perfect Match",
+  TEMPTATION_ISLAND: "Temptation Island",
+  THE_MOLE: "The Mole",
+  BUILDING_THE_BAND: "Building the Band",
+  DATED_AND_RELATED: "Dated and Related",
+  MARRIED_AT_FIRST_SIGHT_AUSTRALIA: "Married at First Sight Australia",
+  SELLING_TAMPA: "Selling Tampa",
+  SEXY_BEASTS: "Sexy Beasts",
+  SIESTA_KEY: "Siesta Key",
+  SOCIAL_MEDIA_PERSONALITY: "Social Media Personality",
+  SQUID_GAME_THE_CHALLENGE: "Squid Game: The Challenge",
+  SURVIVING_PARADISE: "Surviving Paradise",
+  THE_BACHELOR: "The Bachelor",
+  THE_BACHELORETTE: "The Bachelorette",
+  THE_TRUST_A_GAME_OF_GREED: "The Trust: A Game of Greed",
+  TWENTYSOMETHINGS_AUSTIN: "Twentysomethings: Austin",
+  VANDERPUMP_RULES: "Vanderpump Rules",
+};
+
+function normalizeUniverseShow(raw) {
+  if (!raw) return "";
+  const trimmed = String(raw).trim();
+  if (CANONICAL_SHOW_MAP[trimmed]) return CANONICAL_SHOW_MAP[trimmed];
+  const upper = trimmed.toUpperCase();
+  if (CANONICAL_SHOW_MAP[upper]) return CANONICAL_SHOW_MAP[upper];
+  const slug = upper.replace(/[^A-Z0-9]+/g, "_").replace(/^_+|_+$/g, "");
+  return CANONICAL_SHOW_MAP[slug] || slug;
+}
+
+function formatUniverseShow(code) {
+  if (!code || code === "ALL") return "All Shows";
+  const norm = normalizeUniverseShow(code);
+  if (CANONICAL_SHOW_LABELS[norm]) return CANONICAL_SHOW_LABELS[norm];
+  return norm
+    .split("_")
+    .filter(Boolean)
+    .map((p) => (["US", "UK", "AU", "FR"].includes(p) ? p : p[0] + p.slice(1).toLowerCase()))
+    .join(" ");
+}
+
 const UNIVERSE_PATHS = {
   cast: "./data/universe/cast.json",
   edges: "./data/universe/crossover_edges.json",
@@ -95,14 +167,17 @@ function formatAppearanceTitle(app) {
 
 function getPersonFranchises(person) {
   const seen = new Set();
+  if (person?.origin_franchise) {
+    const n = normalizeUniverseShow(person.origin_franchise);
+    if (n) seen.add(n);
+  }
   for (const fr of person?.metrics?.franchises_seen || []) {
-    if (fr) seen.add(fr);
+    const n = normalizeUniverseShow(fr);
+    if (n) seen.add(n);
   }
   for (const app of person?.appearances || []) {
-    if (app?.franchise) seen.add(app.franchise);
-  }
-  if (person?.origin_franchise) {
-    seen.add(person.origin_franchise);
+    const n = normalizeUniverseShow(app?.franchise);
+    if (n) seen.add(n);
   }
   return Array.from(seen);
 }
@@ -402,20 +477,25 @@ function renderFeedSection() {
 }
 
 function renderFilters(filterContainer, franchises) {
-  filterContainer.innerHTML = franchises
-    .map((fr) => {
-      const active = state.selectedFranchise === fr ? "is-active" : "";
-      return `<button type="button" class="universe-chip ${active}" data-franchise="${escapeHtml(fr)}">${escapeHtml(formatFranchiseLabel(fr))}</button>`;
-    })
-    .join("");
-
-  filterContainer.querySelectorAll("[data-franchise]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.selectedFranchise = btn.getAttribute("data-franchise") || "ALL";
-      state.directoryMode = "cast";
-      renderAll();
-    });
-  });
+  if (!filterContainer) return;
+  const byLabel = new Map();
+  for (const fr of franchises || []) {
+    const norm = normalizeUniverseShow(fr);
+    if (!norm || norm === "ALL") continue;
+    const label = formatUniverseShow(norm);
+    if (!byLabel.has(label)) {
+      byLabel.set(label, norm);
+    }
+  }
+  const uniqueShows = Array.from(byLabel.entries()).sort((a, b) => a[0].localeCompare(b[0]));
+  const buttons = [
+    `<button type="button" class="universe-chip ${state.selectedFranchise === "ALL" ? "is-active" : ""}" data-franchise="ALL">All Shows</button>`,
+    ...uniqueShows.map(
+      ([label, code]) =>
+        `<button type="button" class="universe-chip ${state.selectedFranchise === code ? "is-active" : ""}" data-franchise="${code}">${label}</button>`
+    ),
+  ];
+  filterContainer.innerHTML = buttons.join("");
 }
 
 function renderCastList(listContainer, filtered) {

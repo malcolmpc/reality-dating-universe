@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pipeline &amp; Data Lineage Explorer — Reality Universe</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1120;
+      --panel: #111827;
+      --panel-2: #1e293b;
+      --border: rgba(148, 163, 184, 0.22);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #f472b6;
+      --blue: #38bdf8;
+      --emerald: #34d399;
+      --amber: #fbbf24;
+      --purple: #c084fc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    header {
+      padding: 1.15rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.92);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.25rem;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      margin: 0.2rem 0 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+    input[type="search"], select {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.45rem 0.7rem;
+      font: inherit;
+      font-size: 0.88rem;
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(340px, 1fr);
+      gap: 1rem;
+      padding: 1rem 1.5rem 2rem;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+    .flow-banner {
+      grid-column: 1 / -1;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+    }
+    .flow-lanes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.65rem;
+      margin-top: 0.6rem;
+    }
+    .lane-card {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.65rem 0.75rem;
+      cursor: pointer;
+      text-align: left;
+      color: inherit;
+      font: inherit;
+      transition: border-color 0.15s, transform 0.12s;
+    }
+    .lane-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .lane-card.is-active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    .lane-title { font-weight: 600; font-size: 0.85rem; display: flex; justify-content: space-between; }
+    .lane-desc { font-size: 0.76rem; color: var(--muted); margin-top: 0.25rem; }
+
+    .script-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 0.75rem;
+      align-content: start;
+    }
+    .script-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 0.85rem;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .script-card:hover { border-color: var(--blue); }
+    .script-card.is-selected {
+      border-color: var(--accent);
+      background: rgba(244, 114, 182, 0.08);
+    }
+    .script-card.is-upstream { border-color: var(--emerald); }
+    .script-card.is-downstream { border-color: var(--amber); }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      align-items: center;
+      margin-bottom: 0.45rem;
+    }
+    .badge {
+      font-size: 0.72rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--blue);
+      font-weight: 600;
+    }
+    .badge--rel-up { background: rgba(52, 211, 153, 0.16); color: var(--emerald); }
+    .badge--rel-down { background: rgba(251, 191, 36, 0.16); color: var(--amber); }
+    .script-name {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin: 0;
+      word-break: break-all;
+    }
+    .script-summary {
+      margin: 0.35rem 0 0.6rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .io-mini {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      font-size: 0.75rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .io-in { color: var(--emerald); }
+    .io-out { color: var(--amber); }
+
+    .inspector {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      position: sticky;
+      top: 1rem;
+      max-height: calc(100vh - 2rem);
+      overflow-y: auto;
+    }
+    .inspector h2 {
+      margin: 0 0 0.25rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 1.05rem;
+      word-break: break-all;
+    }
+    .section {
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+    .section h3 {
+      margin: 0 0 0.45rem;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.76rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+    }
+    .pill--btn {
+      cursor: pointer;
+      color: var(--text);
+    }
+    .pill--btn:hover { border-color: var(--accent); }
+    .artifact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .artifact-item {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.45rem 0.65rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      align-items: center;
+    }
+    .cmd-box {
+      background: #020617;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.55rem 0.7rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      color: #e2e8f0;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Pipeline &amp; Data Lineage Explorer</h1>
+      <p id="meta-line" class="subtitle">Loading lineage graph...</p>
+    </div>
+    <div class="toolbar">
+      <input id="search-input" type="search" placeholder="Filter script, table, or file path..." />
+      <select id="stage-select">
+        <option value="ALL">All Medallion Stages</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="flow-banner">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+        <strong style="font-size:0.88rem;">Medallion Architecture Flow (Click a stage to filter)</strong>
+        <span style="font-size:0.78rem; color:var(--muted);">Green = Upstream producer · Amber = Downstream consumer</span>
+      </div>
+      <div id="flow-lanes" class="flow-lanes"></div>
+    </section>
+
+    <section id="script-grid" class="script-grid"></section>
+
+    <aside id="inspector" class="inspector">
+      <p class="subtitle">Select any script card on the left to inspect its inputs, outputs, SQLite tables, CLI flags, and connected scripts.</p>
+    </aside>
+  </main>
+
+  <script type="module">
+    const STAGES = [
+      { key: "Bronze Ingestion", desc: "Raw show scrapers → data/universe/bronze_*.json" },
+      { key: "Silver Transform", desc: "Normalized SQLite tables (people, appearances, links)" },
+      { key: "Media & Enrichment", desc: "Fandom/Wiki portrait lookup → Cloudflare R2 & manifest" },
+      { key: "Gold Export", desc: "Static JSON payloads → site/data/universe/*.json" },
+      { key: "Taxonomy, Audit & QA", desc: "Show/season keys, completeness audits & QA tools" },
+      { key: "CI/CD Workflow", desc: "GitHub Actions scheduled & manual automation" },
+    ];
+
+    const state = {
+      data: null,
+      stage: "ALL",
+      query: "",
+      selectedId: null,
+    };
+
+    const metaEl = document.getElementById("meta-line");
+    const lanesEl = document.getElementById("flow-lanes");
+    const gridEl = document.getElementById("script-grid");
+    const inspectorEl = document.getElementById("inspector");
+    const searchEl = document.getElementById("search-input");
+    const stageEl = document.getElementById("stage-select");
+
+    function esc(v) {
+      return String(v ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    function relatedMaps(scriptId) {
+      const upstream = new Map();
+      const downstream = new Map();
+      if (!scriptId || !state.data) return { upstream, downstream };
+      for (const e of state.data.edges || []) {
+        if (e.to === scriptId) {
+          const list = upstream.get(e.from) || [];
+          list.push(e.via);
+          upstream.set(e.from, list);
+        }
+        if (e.from === scriptId) {
+          const list = downstream.get(e.to) || [];
+          list.push(e.via);
+          downstream.set(e.to, list);
+        }
+      }
+      return { upstream, downstream };
+    }
+
+    function renderLanes() {
+      const counts = new Map();
+      for (const s of state.data.scripts) {
+        counts.set(s.stage, (counts.get(s.stage) || 0) + 1);
+      }
+
+      lanesEl.innerHTML = STAGES.map((st) => {
+        const cnt = counts.get(st.key) || 0;
+        const active = state.stage === st.key ? "is-active" : "";
+        return `
+          <button type="button" class="lane-card ${active}" data-stage="${esc(st.key)}">
+            <div class="lane-title">
+              <span>${esc(st.key)}</span>
+              <span>${cnt}</span>
+            </div>
+            <div class="lane-desc">${esc(st.desc)}</div>
+          </button>
+        `;
+      }).join("");
+
+      lanesEl.querySelectorAll("[data-stage]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const clicked = btn.getAttribute("data-stage");
+          state.stage = state.stage === clicked ? "ALL" : clicked;
+          stageEl.value = state.stage;
+          render();
+        });
+      });
+    }
+
+    function filteredScripts() {
+      const q = state.query.trim().toLowerCase();
+      return state.data.scripts.filter((s) => {
+        if (state.stage !== "ALL" && s.stage !== state.stage) return false;
+        if (!q) return true;
+        const hay = [
+          s.path,
+          s.stage,
+          s.summary,
+          ...(s.reads || []),
+          ...(s.writes || []),
+          ...(s.tables_touched || []),
+          ...(s.local_imports || []),
+        ]
+          .join(" ")
+          .toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    function renderGrid() {
+      const items = filteredScripts();
+      const { upstream, downstream } = relatedMaps(state.selectedId);
+
+      gridEl.innerHTML = items.length
+        ? items
+            .map((s) => {
+              const isSelected = s.id === state.selectedId;
+              const isUp = upstream.has(s.id);
+              const isDown = downstream.has(s.id);
+              const cls = [
+                "script-card",
+                isSelected ? "is-selected" : "",
+                isUp ? "is-upstream" : "",
+                isDown ? "is-downstream" : "",
+              ]
+                .filter(Boolean)
+                .join(" ");
+
+              const relBadge = isUp
+                ? `<span class="badge badge--rel-up">Feeds Selected</span>`
+                : isDown
+                  ? `<span class="badge badge--rel-down">Consumes Selected</span>`
+                  : "";
+
+              return `
+                <article class="${cls}" data-script-id="${esc(s.id)}">
+                  <div class="badge-row">
+                    <span class="badge">${esc(s.stage)}</span>
+                    ${relBadge}
+                    <span style="margin-left:auto; font-size:0.72rem; color:var(--muted);">${s.line_count}L</span>
+                  </div>
+                  <h3 class="script-name">${esc(s.path)}</h3>
+                  <p class="script-summary">${esc(s.summary)}</p>
+                  <div class="io-mini">
+                    ${s.reads.length ? `<div class="io-in">IN: ${esc(s.reads.slice(0, 2).join(", "))}${s.reads.length > 2 ? ` (+${s.reads.length - 2})` : ""}</div>` : ""}
+                    ${s.writes.length ? `<div class="io-out">OUT: ${esc(s.writes.slice(0, 2).join(", "))}${s.writes.length > 2 ? ` (+${s.writes.length - 2})` : ""}</div>` : ""}
+                  </div>
+                </article>
+              `;
+            })
+            .join("")
+        : `<p class="subtitle">No scripts match your current filter.</p>`;
+
+      gridEl.querySelectorAll("[data-script-id]").forEach((card) => {
+        card.addEventListener("click", () => {
+          state.selectedId = card.getAttribute("data-script-id");
+          render();
+        });
+      });
+    }
+
+    function renderInspector() {
+      const script = state.data.scripts.find((s) => s.id === state.selectedId);
+      if (!script) {
+        inspectorEl.innerHTML = `<p class="subtitle">Select any script card on the left to inspect its inputs, outputs, SQLite tables, CLI flags, and connected scripts.</p>`;
+        return;
+      }
+
+      const artifactMap = new Map((state.data.artifacts || []).map((a) => [a.path, a]));
+      const { upstream, downstream } = relatedMaps(script.id);
+
+      const renderArtifactList = (paths, emptyMsg) =>
+        paths.length
+          ? `<ul class="artifact-list">${paths
+              .map((p) => {
+                const info = artifactMap.get(p);
+                const badge = info?.info
+                  ? `<span style="color:var(--emerald);">${esc(info.info)}</span>`
+                  : info?.exists
+                    ? `<span style="color:var(--blue);">exists</span>`
+                    : "";
+                return `<li class="artifact-item"><span>${esc(p)}</span>${badge}</li>`;
+              })
+              .join("")}</ul>`
+          : `<p class="subtitle">${esc(emptyMsg)}</p>`;
+
+      const renderNeighborButtons = (map, emptyMsg) =>
+        map.size
+          ? `<ul class="pill-list">${Array.from(map.entries())
+              .map(
+                ([otherId, vias]) =>
+                  `<li><button type="button" class="pill pill--btn" data-jump-script="${esc(otherId)}" title="Via: ${esc(vias.join(", "))}">${esc(otherId)}</button></li>`
+              )
+              .join("")}</ul>`
+          : `<p class="subtitle">${esc(emptyMsg)}</p>`;
+
+      const runCmd =
+        script.kind === "python"
+          ? `python3 ${script.path}${script.cli_flags.includes("--help") ? " --help" : ""}`
+          : `# Trigger via GitHub Actions: ${script.name}`;
+
+      inspectorEl.innerHTML = `
+        <span class="badge">${esc(script.stage)}</span>
+        <h2 style="margin-top:0.45rem;">${esc(script.path)}</h2>
+        <p class="subtitle">${esc(script.docstring || script.summary)}</p>
+
+        <div class="section">
+          <h3>Run Command</h3>
+          <div class="cmd-box">${esc(runCmd)}</div>
+        </div>
+
+        <div class="section">
+          <h3>Reads / Inputs (${script.reads.length})</h3>
+          ${renderArtifactList(script.reads, "No direct file inputs detected.")}
+        </div>
+
+        <div class="section">
+          <h3>Writes / Outputs (${script.writes.length})</h3>
+          ${renderArtifactList(script.writes, "No direct file outputs detected.")}
+        </div>
+
+        <div class="section">
+          <h3>Upstream Scripts (${upstream.size})</h3>
+          ${renderNeighborButtons(upstream, "Root ingestion or standalone script.")}
+        </div>
+
+        <div class="section">
+          <h3>Downstream Scripts (${downstream.size})</h3>
+          ${renderNeighborButtons(downstream, "Terminal export or utility script.")}
+        </div>
+
+        ${
+          script.tables_touched.length
+            ? `<div class="section"><h3>SQLite Tables Referenced</h3><ul class="pill-list">${script.tables_touched
+                .map((t) => `<li class="pill">${esc(t)}</li>`)
+                .join("")}</ul></div>`
+            : ""
+        }
+
+        ${
+          script.cli_flags.length
+            ? `<div class="section"><h3>CLI Arguments</h3><ul class="pill-list">${script.cli_flags
+                .map((f) => `<li class="pill">${esc(f)}</li>`)
+                .join("")}</ul></div>`
+            : ""
+        }
+
+        ${
+          script.functions.length
+            ? `<div class="section"><h3>Key Functions</h3><ul class="pill-list">${script.functions
+                .map((fn) => `<li class="pill">${esc(fn)}()</li>`)
+                .join("")}</ul></div>`
+            : ""
+        }
+      `;
+
+      inspectorEl.querySelectorAll("[data-jump-script]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.selectedId = btn.getAttribute("data-jump-script");
+          render();
+        });
+      });
+    }
+
+    function render() {
+      renderLanes();
+      renderGrid();
+      renderInspector();
+    }
+
+    searchEl.addEventListener("input", (e) => {
+      state.query = e.target.value || "";
+      renderGrid();
+    });
+
+    stageEl.addEventListener("change", (e) => {
+      state.stage = e.target.value;
+      render();
+    });
+
+    try {
+      const res = await fetch("./pipeline_lineage.json", { cache: "no-store" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      state.data = await res.json();
+
+      const uniqueStages = Array.from(new Set(state.data.scripts.map((s) => s.stage))).sort();
+      stageEl.innerHTML = [
+        `<option value="ALL">All Medallion Stages (${state.data.scripts.length})</option>`,
+        ...uniqueStages.map((st) => `<option value="${esc(st)}">${esc(st)}</option>`),
+      ].join("");
+
+      metaEl.textContent = `${state.data.scripts.length} scripts & workflows · ${state.data.artifacts.length} data artifacts · ${state.data.edges.length} lineage edges (generated ${new Date(state.data.generated_at_utc).toLocaleString()})`;
+      if (state.data.scripts.length) {
+        state.selectedId = state.data.scripts[0].id;
+      }
+      render();
+    } catch (err) {
+      metaEl.textContent = "Could not load tools/pipeline_lineage.json. Run: python3 scripts/build_pipeline_lineage.py";
+    }
+  </script>
+</body>
+</html>

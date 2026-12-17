@@ -1,0 +1,2651 @@
+{
+  "generated_at_utc": "2026-12-17T18:51:32.270528+00:00",
+  "repo_root": "/home/malcolmcavin/small-company/apps/love-island",
+  "scripts": [
+    {
+      "id": ".github/workflows/fetch-photos.yml",
+      "name": "fetch-photos.yml",
+      "path": ".github/workflows/fetch-photos.yml",
+      "kind": "workflow",
+      "stage": "CI/CD Workflow",
+      "line_count": 120,
+      "summary": "GitHub Actions workflow executing fetch_universe_photos.py",
+      "docstring": "",
+      "functions": [],
+      "local_imports": [
+        "fetch_universe_photos.py"
+      ],
+      "external_imports": [
+        "GitHub Actions"
+      ],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [
+        "fetch_universe_photos.py"
+      ],
+      "writes": [
+        "Cloudflare R2 (universe/*)",
+        "data/universe/universe_photos.json",
+        "site/data/universe/cast.json"
+      ]
+    },
+    {
+      "id": "audit_script_shows.py",
+      "name": "audit_script_shows.py",
+      "path": "audit_script_shows.py",
+      "kind": "python",
+      "stage": "Taxonomy, Audit & QA",
+      "line_count": 34,
+      "summary": "Taxonomy, Audit & QA script (audit_script_shows.py)",
+      "docstring": "",
+      "functions": [],
+      "local_imports": [],
+      "external_imports": [
+        "sqlite3"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "people",
+        "appearances",
+        "crossover_links",
+        "islanders"
+      ],
+      "reads": [
+        "data/love_island/love_island.sqlite",
+        "data/universe",
+        "site/assets/islanders",
+        "site/assets/universe"
+      ],
+      "writes": [
+        "data/love_island/love_island.sqlite"
+      ]
+    },
+    {
+      "id": "audit_universe_completeness.py",
+      "name": "audit_universe_completeness.py",
+      "path": "audit_universe_completeness.py",
+      "kind": "python",
+      "stage": "Taxonomy, Audit & QA",
+      "line_count": 430,
+      "summary": "Audit Silver (SQLite) and Gold (cast.json) contestant completeness.",
+      "docstring": "Audit Silver (SQLite) and Gold (cast.json) contestant completeness.",
+      "functions": [
+        "audit_gold",
+        "audit_silver",
+        "classify_gold_person",
+        "main",
+        "resolve_bio_fields",
+        "write_csv"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "csv",
+        "sqlite3"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "people",
+        "appearances",
+        "crossover_links"
+      ],
+      "reads": [
+        "data/love_island/love_island.sqlite"
+      ],
+      "writes": [
+        "data/love_island/love_island.sqlite",
+        "data/universe/completeness_by_franchise.csv",
+        "site/data/universe/cast.json",
+        "site/data/universe/completeness_audit.json",
+        "site/data/universe/relationships.json"
+      ]
+    },
+    {
+      "id": "build_au_s8_db.py",
+      "name": "build_au_s8_db.py",
+      "path": "build_au_s8_db.py",
+      "kind": "python",
+      "stage": "Silver Transform",
+      "line_count": 200,
+      "summary": "Silver Transform script (build_au_s8_db.py)",
+      "docstring": "",
+      "functions": [
+        "clean_status",
+        "extract_day_num",
+        "load_au_s8",
+        "normalize_short_name"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "sqlite3"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "islanders"
+      ],
+      "reads": [],
+      "writes": [
+        "data/love_island/au_s8_wiki_tables.json",
+        "data/love_island/love_island.sqlite"
+      ]
+    },
+    {
+      "id": "build_love_island_relationships.py",
+      "name": "build_love_island_relationships.py",
+      "path": "build_love_island_relationships.py",
+      "kind": "python",
+      "stage": "Silver Transform",
+      "line_count": 535,
+      "summary": "Silver Transform script (build_love_island_relationships.py)",
+      "docstring": "",
+      "functions": [
+        "build_love_island_edges",
+        "clean_person_name",
+        "ensure_relationships_table",
+        "is_non_person_label",
+        "main",
+        "normalize_love_island_franchise",
+        "resolve",
+        "write_love_island_silver"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "sqlite3",
+        "unicodedata"
+      ],
+      "cli_flags": [
+        "--db-path",
+        "--out-json"
+      ],
+      "tables_touched": [
+        "people",
+        "appearances",
+        "relationship_edges",
+        "islanders"
+      ],
+      "reads": [],
+      "writes": [
+        "data/love_island/love_island.sqlite",
+        "data/universe/silver_love_island_edges.json"
+      ]
+    },
+    {
+      "id": "build_s8_db.py",
+      "name": "build_s8_db.py",
+      "path": "build_s8_db.py",
+      "kind": "python",
+      "stage": "Silver Transform",
+      "line_count": 299,
+      "summary": "Silver Transform script (build_s8_db.py)",
+      "docstring": "",
+      "functions": [
+        "classify_cell",
+        "clean_text",
+        "extract_day_num",
+        "load_coupling_grid",
+        "load_episodes",
+        "load_islanders",
+        "main",
+        "print_report"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "sqlite3"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "islanders"
+      ],
+      "reads": [
+        "data/love_island"
+      ],
+      "writes": [
+        "data/love_island/love_island.sqlite"
+      ]
+    },
+    {
+      "id": "build_ultimatum_relationships.py",
+      "name": "build_ultimatum_relationships.py",
+      "path": "build_ultimatum_relationships.py",
+      "kind": "python",
+      "stage": "Silver Transform",
+      "line_count": 466,
+      "summary": "Silver Transform script (build_ultimatum_relationships.py)",
+      "docstring": "",
+      "functions": [
+        "build_edges",
+        "clean_cell",
+        "ensure_relationship_edges_table",
+        "extract_row_fields",
+        "load_person_lookups",
+        "main",
+        "map_table_role_to_edge_type",
+        "norm_key",
+        "resolve_candidate",
+        "split_couple_pair"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "sqlite3"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "people",
+        "appearances",
+        "relationship_edges"
+      ],
+      "reads": [
+        "data/universe/bronze_ultimatum_cast.json",
+        "data/universe/bronze_ultimatum_queer_love_cast.json",
+        "data/universe/bronze_ultimatum_tables.json",
+        "data/universe/silver_ultimatum_edges.json"
+      ],
+      "writes": [
+        "data/love_island/love_island.sqlite"
+      ]
+    },
+    {
+      "id": "build_universe_relationships.py",
+      "name": "build_universe_relationships.py",
+      "path": "build_universe_relationships.py",
+      "kind": "python",
+      "stage": "Silver Transform",
+      "line_count": 629,
+      "summary": "Silver Transform script (build_universe_relationships.py)",
+      "docstring": "",
+      "functions": [
+        "add_mention",
+        "canonical_person_id",
+        "clean_person_name",
+        "collect_from_appearances_partners",
+        "collect_from_bronze_tables",
+        "collect_from_coupling_events",
+        "ensure_relationships_table",
+        "extract_names_from_cell",
+        "finalize_edges",
+        "is_non_person_label",
+        "is_valid_person_pair",
+        "load_known_names",
+        "main",
+        "normalize_franchise",
+        "upsert_edges"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "sqlite3",
+        "unicodedata"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "people",
+        "appearances",
+        "relationship_edges"
+      ],
+      "reads": [],
+      "writes": [
+        "data/love_island/love_island.sqlite",
+        "data/universe/bronze_universe_tables.json",
+        "data/universe/silver_relationship_edges.json"
+      ]
+    },
+    {
+      "id": "build_universe_silver.py",
+      "name": "build_universe_silver.py",
+      "path": "build_universe_silver.py",
+      "kind": "python",
+      "stage": "Silver Transform",
+      "line_count": 553,
+      "summary": "Silver Transform script (build_universe_silver.py)",
+      "docstring": "",
+      "functions": [
+        "canonical_person_id",
+        "ensure_person_columns",
+        "ensure_silver_schema",
+        "extract_person_bio_fields",
+        "ingest_new_bronze_batches",
+        "ingest_silver",
+        "load_bronze_file",
+        "main",
+        "pick",
+        "upsert_appearance",
+        "upsert_appearance_v2",
+        "upsert_person"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "sqlite3"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "people",
+        "appearances",
+        "crossover_links",
+        "islanders"
+      ],
+      "reads": [
+        "data/universe"
+      ],
+      "writes": [
+        "data/love_island/love_island.sqlite"
+      ]
+    },
+    {
+      "id": "episode_report.py",
+      "name": "episode_report.py",
+      "path": "episode_report.py",
+      "kind": "python",
+      "stage": "Silver Transform",
+      "line_count": 169,
+      "summary": "Silver Transform script (episode_report.py)",
+      "docstring": "",
+      "functions": [
+        "build_report",
+        "count_active_islanders",
+        "expand_day_range",
+        "load_wiki_episode_days",
+        "main",
+        "write_csv"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "csv",
+        "sqlite3"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "islanders"
+      ],
+      "reads": [
+        "data/love_island",
+        "data/love_island/love_island.sqlite"
+      ],
+      "writes": []
+    },
+    {
+      "id": "episodes_grabber.py",
+      "name": "episodes_grabber.py",
+      "path": "episodes_grabber.py",
+      "kind": "python",
+      "stage": "Utility / Helper",
+      "line_count": 46,
+      "summary": "Utility / Helper script (episodes_grabber.py)",
+      "docstring": "",
+      "functions": [
+        "fetch_love_island"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "requests"
+      ],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [
+        "data/love_island"
+      ],
+      "writes": []
+    },
+    {
+      "id": "export_relationship_edges.py",
+      "name": "export_relationship_edges.py",
+      "path": "export_relationship_edges.py",
+      "kind": "python",
+      "stage": "Gold Export",
+      "line_count": 125,
+      "summary": "Gold Export script (export_relationship_edges.py)",
+      "docstring": "",
+      "functions": [
+        "atomic_write_json",
+        "export_relationship_edges",
+        "fetch_relationship_edges",
+        "main"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "sqlite3",
+        "tempfile"
+      ],
+      "cli_flags": [
+        "--db-path",
+        "--out-path"
+      ],
+      "tables_touched": [
+        "relationship_edges"
+      ],
+      "reads": [
+        "data/love_island/love_island.sqlite"
+      ],
+      "writes": [
+        "data/love_island/love_island.sqlite",
+        "site/data/universe/relationship_edges.json"
+      ]
+    },
+    {
+      "id": "export_universe_data.py",
+      "name": "export_universe_data.py",
+      "path": "export_universe_data.py",
+      "kind": "python",
+      "stage": "Gold Export",
+      "line_count": 362,
+      "summary": "Gold Export script (export_universe_data.py)",
+      "docstring": "",
+      "functions": [
+        "appearance_sort_key",
+        "atomic_write_json",
+        "build_universe_payloads",
+        "export_universe_data",
+        "load_universe_photo_lookup",
+        "main",
+        "sha256_file",
+        "validate_universe_contract"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "hashlib",
+        "sqlite3",
+        "tempfile"
+      ],
+      "cli_flags": [
+        "--allow-shrink"
+      ],
+      "tables_touched": [
+        "people",
+        "appearances",
+        "crossover_links"
+      ],
+      "reads": [
+        "data/love_island/love_island.sqlite",
+        "data/universe"
+      ],
+      "writes": [
+        "data/love_island/love_island.sqlite",
+        "site/data/universe"
+      ]
+    },
+    {
+      "id": "export_web_data.py",
+      "name": "export_web_data.py",
+      "path": "export_web_data.py",
+      "kind": "python",
+      "stage": "Gold Export",
+      "line_count": 676,
+      "summary": "Gold Export script (export_web_data.py)",
+      "docstring": "",
+      "functions": [
+        "atomic_write_json",
+        "attach_islander_portraits",
+        "classify_entry_wave",
+        "enrich_islander_analytics",
+        "export_franchise_data",
+        "extract_days",
+        "load_au_s8_occupations",
+        "main",
+        "merge_tvmaze_episodes",
+        "normalize_iso_date",
+        "normalize_short_name",
+        "parse_day_span",
+        "parse_fandom_extended",
+        "parse_storylines",
+        "parse_week_number",
+        "sha256_file",
+        "slugify_short_name",
+        "validate_gold_contract"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "hashlib",
+        "sqlite3",
+        "tempfile"
+      ],
+      "cli_flags": [
+        "--allow-shrink",
+        "--franchise",
+        "--season"
+      ],
+      "tables_touched": [
+        "islanders"
+      ],
+      "reads": [
+        "data/love_island",
+        "data/love_island/love_island.sqlite",
+        "site/assets/islanders",
+        "site/data"
+      ],
+      "writes": [
+        "data/love_island/au_s8_wiki_tables.json",
+        "data/love_island/fandom_us_s8_tables.json",
+        "data/love_island/love_island.sqlite"
+      ]
+    },
+    {
+      "id": "fetch_islander_photos.py",
+      "name": "fetch_islander_photos.py",
+      "path": "fetch_islander_photos.py",
+      "kind": "python",
+      "stage": "Media & Enrichment",
+      "line_count": 224,
+      "summary": "Media & Enrichment script (fetch_islander_photos.py)",
+      "docstring": "",
+      "functions": [
+        "api_get",
+        "clean_fandom_cdn_url",
+        "extract_name_parts",
+        "fetch_gallery_images",
+        "fetch_islander_pageimage",
+        "get_pageimage_for_title",
+        "main",
+        "match_gallery_to_islander",
+        "run_for_franchise"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "urllib"
+      ],
+      "cli_flags": [
+        "--download",
+        "--franchise",
+        "--season"
+      ],
+      "tables_touched": [
+        "islanders"
+      ],
+      "reads": [
+        "data/love_island",
+        "site/assets/islanders",
+        "site/data"
+      ],
+      "writes": []
+    },
+    {
+      "id": "fetch_tvmaze_episodes.py",
+      "name": "fetch_tvmaze_episodes.py",
+      "path": "fetch_tvmaze_episodes.py",
+      "kind": "python",
+      "stage": "Media & Enrichment",
+      "line_count": 112,
+      "summary": "Media & Enrichment script (fetch_tvmaze_episodes.py)",
+      "docstring": "",
+      "functions": [
+        "api_get_json",
+        "compare_with_wiki_episodes",
+        "fetch_season_episodes",
+        "main",
+        "strip_html"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "urllib"
+      ],
+      "cli_flags": [
+        "--franchise",
+        "--season"
+      ],
+      "tables_touched": [],
+      "reads": [
+        "data/love_island",
+        "site/data"
+      ],
+      "writes": []
+    },
+    {
+      "id": "fetch_universe_feed.py",
+      "name": "fetch_universe_feed.py",
+      "path": "fetch_universe_feed.py",
+      "kind": "python",
+      "stage": "Media & Enrichment",
+      "line_count": 223,
+      "summary": "Media & Enrichment script (fetch_universe_feed.py)",
+      "docstring": "",
+      "functions": [
+        "classify_event",
+        "detect_franchises",
+        "fetch_xml",
+        "load_known_people",
+        "main",
+        "match_people",
+        "parse_feed_items",
+        "strip_html"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "hashlib",
+        "sqlite3",
+        "urllib",
+        "xml"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "people"
+      ],
+      "reads": [
+        "data/love_island/love_island.sqlite"
+      ],
+      "writes": []
+    },
+    {
+      "id": "fetch_universe_pairings.py",
+      "name": "fetch_universe_pairings.py",
+      "path": "fetch_universe_pairings.py",
+      "kind": "python",
+      "stage": "Media & Enrichment",
+      "line_count": 223,
+      "summary": "Media & Enrichment script (fetch_universe_pairings.py)",
+      "docstring": "",
+      "functions": [
+        "cache_path_for_title",
+        "clean_wiki_text",
+        "fetch_parsed_html",
+        "find_preceding_heading",
+        "main",
+        "parse_raw_table",
+        "slice_season_section"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "hashlib",
+        "html",
+        "urllib"
+      ],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [
+        "data/universe/.cache/wiki_html"
+      ],
+      "writes": [
+        "data/universe/bronze_universe_tables.json"
+      ]
+    },
+    {
+      "id": "fetch_universe_photos.py",
+      "name": "fetch_universe_photos.py",
+      "path": "fetch_universe_photos.py",
+      "kind": "python",
+      "stage": "Media & Enrichment",
+      "line_count": 546,
+      "summary": "Media & Enrichment script (fetch_universe_photos.py)",
+      "docstring": "",
+      "functions": [
+        "build_fandom_indexes",
+        "candidate_wikis_for_person",
+        "download_image",
+        "fetch_fandom_wiki_image",
+        "fetch_wikipedia_thumbnail",
+        "find_external_image",
+        "get_r2_config",
+        "is_junk_image_url",
+        "main",
+        "normalize_web_path",
+        "pick_best_short_candidate",
+        "slug",
+        "upload_file_to_r2"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "boto3",
+        "urllib"
+      ],
+      "cli_flags": [
+        "--limit",
+        "--retry-missing"
+      ],
+      "tables_touched": [
+        "people"
+      ],
+      "reads": [
+        "data/love_island/fandom_au_s8_photos.json",
+        "data/love_island/fandom_us_s8_photos.json",
+        "site/assets/universe"
+      ],
+      "writes": [
+        "Cloudflare R2 (universe/*)",
+        "data/universe/universe_photos.json",
+        "site/data/universe/cast.json"
+      ]
+    },
+    {
+      "id": "generate_project_state.py",
+      "name": "generate_project_state.py",
+      "path": "generate_project_state.py",
+      "kind": "python",
+      "stage": "Gold Export",
+      "line_count": 110,
+      "summary": "Gold Export script (generate_project_state.py)",
+      "docstring": "",
+      "functions": [
+        "load_json",
+        "main",
+        "norm_date",
+        "summarize_franchise"
+      ],
+      "local_imports": [],
+      "external_imports": [],
+      "cli_flags": [],
+      "tables_touched": [
+        "islanders",
+        "couples"
+      ],
+      "reads": [],
+      "writes": []
+    },
+    {
+      "id": "ingest_love_island_bronze_silver.py",
+      "name": "ingest_love_island_bronze_silver.py",
+      "path": "ingest_love_island_bronze_silver.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 331,
+      "summary": "Bronze Ingestion script (ingest_love_island_bronze_silver.py)",
+      "docstring": "",
+      "functions": [
+        "clean_display_name",
+        "ensure_tables",
+        "extract_short_name",
+        "is_valid_contestant_name",
+        "main",
+        "normalize_key",
+        "table_columns",
+        "upsert_appearance",
+        "upsert_person"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "hashlib",
+        "sqlite3"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "people",
+        "appearances"
+      ],
+      "reads": [],
+      "writes": [
+        "data/love_island/love_island.sqlite"
+      ]
+    },
+    {
+      "id": "ingest_ultimatum_contestants_silver.py",
+      "name": "ingest_ultimatum_contestants_silver.py",
+      "path": "ingest_ultimatum_contestants_silver.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 103,
+      "summary": "Bronze Ingestion script (ingest_ultimatum_contestants_silver.py)",
+      "docstring": "",
+      "functions": [
+        "canonical_person_id",
+        "main",
+        "norm_key"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "sqlite3"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "people",
+        "appearances"
+      ],
+      "reads": [
+        "data/universe/bronze_ultimatum_cast.json",
+        "data/universe/bronze_ultimatum_queer_love_cast.json"
+      ],
+      "writes": [
+        "data/love_island/love_island.sqlite"
+      ]
+    },
+    {
+      "id": "preview_tables.py",
+      "name": "preview_tables.py",
+      "path": "preview_tables.py",
+      "kind": "python",
+      "stage": "Utility / Helper",
+      "line_count": 41,
+      "summary": "Utility / Helper script (preview_tables.py)",
+      "docstring": "",
+      "functions": [
+        "esc",
+        "main"
+      ],
+      "local_imports": [],
+      "external_imports": [],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [
+        "data/love_island/us_s8_tables_preview.md"
+      ],
+      "writes": [
+        "data/love_island/us_s8_wiki_tables.json"
+      ]
+    },
+    {
+      "id": "run_pipeline.py",
+      "name": "run_pipeline.py",
+      "path": "run_pipeline.py",
+      "kind": "python",
+      "stage": "Utility / Helper",
+      "line_count": 72,
+      "summary": "Utility / Helper script (run_pipeline.py)",
+      "docstring": "",
+      "functions": [
+        "main",
+        "run_step"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "subprocess"
+      ],
+      "cli_flags": [
+        "--allow-shrink",
+        "--franchise",
+        "--season",
+        "--skip-state-refresh",
+        "--skip-tests",
+        "--skip-universe"
+      ],
+      "tables_touched": [],
+      "reads": [],
+      "writes": []
+    },
+    {
+      "id": "scrape_au_s8.py",
+      "name": "scrape_au_s8.py",
+      "path": "scrape_au_s8.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 39,
+      "summary": "Bronze Ingestion script (scrape_au_s8.py)",
+      "docstring": "",
+      "functions": [
+        "fetch_wiki_tables"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "bs4",
+        "urllib"
+      ],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [],
+      "writes": [
+        "data/love_island/au_s8_wiki_tables.json"
+      ]
+    },
+    {
+      "id": "scrape_lib_ultimatum_bronze.py",
+      "name": "scrape_lib_ultimatum_bronze.py",
+      "path": "scrape_lib_ultimatum_bronze.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 311,
+      "summary": "Bronze Ingestion script (scrape_lib_ultimatum_bronze.py)",
+      "docstring": "",
+      "functions": [
+        "clean_text",
+        "deduplicate_records",
+        "extract_lib_uk_rows",
+        "extract_ultimatum_rows",
+        "fetch_html",
+        "main",
+        "parse_int_or_none",
+        "parse_name_and_short",
+        "write_bronze_snapshot"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "bs4",
+        "requests"
+      ],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [
+        "data/universe"
+      ],
+      "writes": []
+    },
+    {
+      "id": "scrape_love_is_blind_bronze.py",
+      "name": "scrape_love_is_blind_bronze.py",
+      "path": "scrape_love_is_blind_bronze.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 200,
+      "summary": "Scrape Love Is Blind cast tables from Wikipedia into Bronze JSON.",
+      "docstring": "Scrape Love Is Blind cast tables from Wikipedia into Bronze JSON.",
+      "functions": [
+        "clean_text",
+        "fetch_page_html",
+        "main",
+        "parse_age",
+        "parse_participants_tables",
+        "parse_season",
+        "split_name"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "bs4",
+        "urllib"
+      ],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [],
+      "writes": [
+        "data/universe/bronze_love_is_blind_cast.json"
+      ]
+    },
+    {
+      "id": "scrape_love_island_bronze.py",
+      "name": "scrape_love_island_bronze.py",
+      "path": "scrape_love_island_bronze.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 201,
+      "summary": "Bronze Ingestion script (scrape_love_island_bronze.py)",
+      "docstring": "",
+      "functions": [
+        "clean_cell_text",
+        "fetch_html",
+        "main",
+        "parse_contestant_tables",
+        "parse_season_number"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "bs4",
+        "hashlib",
+        "urllib"
+      ],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [],
+      "writes": []
+    },
+    {
+      "id": "scrape_temptation_island_bronze.py",
+      "name": "scrape_temptation_island_bronze.py",
+      "path": "scrape_temptation_island_bronze.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 241,
+      "summary": "Scrape Temptation Island couple/cast tables from Wikipedia into Bronze JSON.",
+      "docstring": "Scrape Temptation Island couple/cast tables from Wikipedia into Bronze JSON.",
+      "functions": [
+        "clean_optional",
+        "clean_text",
+        "expand_table_grid",
+        "fetch_page_html",
+        "find_season_for_table",
+        "main",
+        "parse_age",
+        "parse_height_raw",
+        "parse_temptation_tables",
+        "parse_weight_raw"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "bs4",
+        "urllib"
+      ],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [],
+      "writes": [
+        "data/universe/bronze_temptation_island_cast.json"
+      ]
+    },
+    {
+      "id": "scrape_thth_bronze.py",
+      "name": "scrape_thth_bronze.py",
+      "path": "scrape_thth_bronze.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 164,
+      "summary": "Scrape Too Hot to Handle season cast tables from Wikipedia into Bronze JSON.",
+      "docstring": "Scrape Too Hot to Handle season cast tables from Wikipedia into Bronze JSON.",
+      "functions": [
+        "clean_text",
+        "fetch_page_html",
+        "find_season_for_table",
+        "main",
+        "parse_age",
+        "parse_thth_tables"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "bs4",
+        "urllib"
+      ],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [],
+      "writes": [
+        "data/universe/bronze_thth_cast.json"
+      ]
+    },
+    {
+      "id": "scrape_wiki_tables.py",
+      "name": "scrape_wiki_tables.py",
+      "path": "scrape_wiki_tables.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 99,
+      "summary": "Bronze Ingestion script (scrape_wiki_tables.py)",
+      "docstring": "",
+      "functions": [
+        "clean_text",
+        "extract_tables",
+        "fetch_html",
+        "main"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "bs4",
+        "urllib"
+      ],
+      "cli_flags": [
+        "--franchise",
+        "--html-file",
+        "--season",
+        "--source",
+        "--url"
+      ],
+      "tables_touched": [],
+      "reads": [
+        "data/love_island"
+      ],
+      "writes": []
+    },
+    {
+      "id": "scripts/build_pipeline_lineage.py",
+      "name": "build_pipeline_lineage.py",
+      "path": "scripts/build_pipeline_lineage.py",
+      "kind": "python",
+      "stage": "Silver Transform",
+      "line_count": 298,
+      "summary": "Silver Transform script (build_pipeline_lineage.py)",
+      "docstring": "",
+      "functions": [
+        "analyze_python",
+        "analyze_workflow",
+        "build_lineage",
+        "classify_stage",
+        "is_ignored",
+        "main"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "ast"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "people",
+        "appearances",
+        "crossover_links",
+        "relationship_edges",
+        "islanders",
+        "couples"
+      ],
+      "reads": [
+        "data/love_island/love_island.sqlite",
+        "data/universe/.cache",
+        "site/assets",
+        "site/data/"
+      ],
+      "writes": [
+        "Cloudflare R2 (universe/*)",
+        "data/love_island/love_island.sqlite"
+      ]
+    },
+    {
+      "id": "scripts/scrape_ultimatum_bronze.py",
+      "name": "scrape_ultimatum_bronze.py",
+      "path": "scripts/scrape_ultimatum_bronze.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 270,
+      "summary": "Bronze Ingestion script (scrape_ultimatum_bronze.py)",
+      "docstring": "",
+      "functions": [
+        "classify_table",
+        "clean_text",
+        "handle_data",
+        "handle_endtag",
+        "handle_starttag",
+        "main",
+        "parse_season_num",
+        "scrape_edition",
+        "split_couple"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "html",
+        "urllib"
+      ],
+      "cli_flags": [
+        "--tables-out"
+      ],
+      "tables_touched": [],
+      "reads": [
+        "data/universe/bronze_ultimatum_cast.json",
+        "data/universe/bronze_ultimatum_queer_love_cast.json",
+        "data/universe/bronze_ultimatum_tables.json"
+      ],
+      "writes": []
+    },
+    {
+      "id": "scripts/universe_taxonomy.py",
+      "name": "universe_taxonomy.py",
+      "path": "scripts/universe_taxonomy.py",
+      "kind": "python",
+      "stage": "Taxonomy, Audit & QA",
+      "line_count": 134,
+      "summary": "Taxonomy, Audit & QA script (universe_taxonomy.py)",
+      "docstring": "",
+      "functions": [
+        "attach_show_season_to_person",
+        "format_show",
+        "format_show_season",
+        "normalize_season",
+        "normalize_show"
+      ],
+      "local_imports": [],
+      "external_imports": [],
+      "cli_flags": [],
+      "tables_touched": [
+        "appearances"
+      ],
+      "reads": [],
+      "writes": []
+    },
+    {
+      "id": "seed_universe_bronze.py",
+      "name": "seed_universe_bronze.py",
+      "path": "seed_universe_bronze.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 186,
+      "summary": "Bronze Ingestion script (seed_universe_bronze.py)",
+      "docstring": "",
+      "functions": [
+        "main",
+        "write_bronze_snapshot"
+      ],
+      "local_imports": [],
+      "external_imports": [],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [
+        "data/universe"
+      ],
+      "writes": []
+    },
+    {
+      "id": "starter.py",
+      "name": "starter.py",
+      "path": "starter.py",
+      "kind": "python",
+      "stage": "Utility / Helper",
+      "line_count": 57,
+      "summary": "Utility / Helper script (starter.py)",
+      "docstring": "",
+      "functions": [
+        "extract_season8_tables"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "bs4",
+        "requests"
+      ],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [],
+      "writes": [
+        "data/love_island/us_s8_wiki_tables.json"
+      ]
+    },
+    {
+      "id": "tests/test_gold_contracts.py",
+      "name": "test_gold_contracts.py",
+      "path": "tests/test_gold_contracts.py",
+      "kind": "python",
+      "stage": "Gold Export",
+      "line_count": 164,
+      "summary": "Gold Export script (test_gold_contracts.py)",
+      "docstring": "",
+      "functions": [
+        "test_enrich_islander_analytics_filters_single_and_safe",
+        "test_live_gold_marts_exist_and_pass_contract",
+        "test_normalize_iso_date_formats",
+        "test_parse_day_span_and_extract_days",
+        "test_validate_gold_contract_blocks_drift_and_verifies_assets"
+      ],
+      "local_imports": [
+        "export_web_data"
+      ],
+      "external_imports": [
+        "export_web_data",
+        "pytest"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "islanders"
+      ],
+      "reads": [
+        "site/data"
+      ],
+      "writes": []
+    },
+    {
+      "id": "tests/test_universe_contracts.py",
+      "name": "test_universe_contracts.py",
+      "path": "tests/test_universe_contracts.py",
+      "kind": "python",
+      "stage": "Gold Export",
+      "line_count": 122,
+      "summary": "Gold Export script (test_universe_contracts.py)",
+      "docstring": "",
+      "functions": [
+        "test_canonical_person_id_aliases",
+        "test_live_universe_gold_marts_if_present",
+        "test_universe_silver_and_gold_chronology_and_contracts",
+        "test_validate_universe_contract_rejects_empty_cast"
+      ],
+      "local_imports": [
+        "build_universe_silver",
+        "export_universe_data"
+      ],
+      "external_imports": [
+        "build_universe_silver",
+        "export_universe_data",
+        "pytest",
+        "sqlite3"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "people",
+        "appearances",
+        "crossover_links"
+      ],
+      "reads": [
+        "site/data/universe/cast.json"
+      ],
+      "writes": [
+        "data/love_island/love_island.sqlite",
+        "site/data/universe/manifest.json"
+      ]
+    },
+    {
+      "id": "tmp/check_edges.py",
+      "name": "check_edges.py",
+      "path": "tmp/check_edges.py",
+      "kind": "python",
+      "stage": "Silver Transform",
+      "line_count": 32,
+      "summary": "Silver Transform script (check_edges.py)",
+      "docstring": "",
+      "functions": [],
+      "local_imports": [],
+      "external_imports": [],
+      "cli_flags": [],
+      "tables_touched": [
+        "relationship_edges"
+      ],
+      "reads": [
+        "data/love_island/love_island.sqlite"
+      ],
+      "writes": []
+    },
+    {
+      "id": "tools/qa_repull_server.py",
+      "name": "qa_repull_server.py",
+      "path": "tools/qa_repull_server.py",
+      "kind": "python",
+      "stage": "Taxonomy, Audit & QA",
+      "line_count": 64,
+      "summary": "Taxonomy, Audit & QA script (qa_repull_server.py)",
+      "docstring": "",
+      "functions": [
+        "do_GET",
+        "do_OPTIONS",
+        "do_POST"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "http"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "people"
+      ],
+      "reads": [],
+      "writes": [
+        "data/universe/universe_photos.json"
+      ]
+    },
+    {
+      "id": "update_file_map.py",
+      "name": "update_file_map.py",
+      "path": "update_file_map.py",
+      "kind": "python",
+      "stage": "Gold Export",
+      "line_count": 96,
+      "summary": "Gold Export script (update_file_map.py)",
+      "docstring": "",
+      "functions": [
+        "build_markdown_block",
+        "classify_path",
+        "main",
+        "scan_repo"
+      ],
+      "local_imports": [],
+      "external_imports": [],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [
+        "data/love_island/love_island.sqlite",
+        "site/assets/",
+        "site/data/"
+      ],
+      "writes": []
+    }
+  ],
+  "edges": [
+    {
+      "from": ".github/workflows/fetch-photos.yml",
+      "to": "tests/test_universe_contracts.py",
+      "via": "site/data/universe/cast.json",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_script_shows.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_script_shows.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_script_shows.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_script_shows.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_script_shows.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_script_shows.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_script_shows.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_script_shows.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_script_shows.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_universe_completeness.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_universe_completeness.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_universe_completeness.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_universe_completeness.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_universe_completeness.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_universe_completeness.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_universe_completeness.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_universe_completeness.py",
+      "to": "tests/test_universe_contracts.py",
+      "via": "site/data/universe/cast.json",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_universe_completeness.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "audit_universe_completeness.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_au_s8_db.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_au_s8_db.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_au_s8_db.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_au_s8_db.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_au_s8_db.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_au_s8_db.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_au_s8_db.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_au_s8_db.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_au_s8_db.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_au_s8_db.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_love_island_relationships.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_love_island_relationships.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_love_island_relationships.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_love_island_relationships.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_love_island_relationships.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_love_island_relationships.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_love_island_relationships.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_love_island_relationships.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_love_island_relationships.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_love_island_relationships.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_s8_db.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_s8_db.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_s8_db.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_s8_db.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_s8_db.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_s8_db.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_s8_db.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_s8_db.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_s8_db.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_s8_db.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_ultimatum_relationships.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_ultimatum_relationships.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_ultimatum_relationships.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_ultimatum_relationships.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_ultimatum_relationships.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_ultimatum_relationships.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_ultimatum_relationships.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_ultimatum_relationships.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_ultimatum_relationships.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_ultimatum_relationships.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_relationships.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_relationships.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_relationships.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_relationships.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_relationships.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_relationships.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_relationships.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_relationships.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_relationships.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_relationships.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_silver.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_silver.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_silver.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_silver.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_silver.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_silver.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_silver.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_silver.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_silver.py",
+      "to": "tests/test_universe_contracts.py",
+      "via": "build_universe_silver.py",
+      "type": "import"
+    },
+    {
+      "from": "build_universe_silver.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "build_universe_silver.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_relationship_edges.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_relationship_edges.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_relationship_edges.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_relationship_edges.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_relationship_edges.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_relationship_edges.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_relationship_edges.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_relationship_edges.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_relationship_edges.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_universe_data.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_universe_data.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_universe_data.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_universe_data.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_universe_data.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_universe_data.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_universe_data.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_universe_data.py",
+      "to": "tests/test_universe_contracts.py",
+      "via": "export_universe_data.py",
+      "type": "import"
+    },
+    {
+      "from": "export_universe_data.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_universe_data.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_web_data.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_web_data.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_web_data.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_web_data.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_web_data.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_web_data.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_web_data.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_web_data.py",
+      "to": "tests/test_gold_contracts.py",
+      "via": "export_web_data.py",
+      "type": "import"
+    },
+    {
+      "from": "export_web_data.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "export_web_data.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "fetch_universe_photos.py",
+      "to": ".github/workflows/fetch-photos.yml",
+      "via": "fetch_universe_photos.py",
+      "type": "import"
+    },
+    {
+      "from": "fetch_universe_photos.py",
+      "to": "tests/test_universe_contracts.py",
+      "via": "site/data/universe/cast.json",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_love_island_bronze_silver.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_love_island_bronze_silver.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_love_island_bronze_silver.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_love_island_bronze_silver.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_love_island_bronze_silver.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_love_island_bronze_silver.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_love_island_bronze_silver.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_love_island_bronze_silver.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_love_island_bronze_silver.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_love_island_bronze_silver.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_ultimatum_contestants_silver.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_ultimatum_contestants_silver.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_ultimatum_contestants_silver.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_ultimatum_contestants_silver.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_ultimatum_contestants_silver.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_ultimatum_contestants_silver.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_ultimatum_contestants_silver.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_ultimatum_contestants_silver.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_ultimatum_contestants_silver.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "ingest_ultimatum_contestants_silver.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/build_pipeline_lineage.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/build_pipeline_lineage.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/build_pipeline_lineage.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/build_pipeline_lineage.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/build_pipeline_lineage.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/build_pipeline_lineage.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/build_pipeline_lineage.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/build_pipeline_lineage.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/build_pipeline_lineage.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "tests/test_universe_contracts.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "tests/test_universe_contracts.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "tests/test_universe_contracts.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "tests/test_universe_contracts.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "tests/test_universe_contracts.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "tests/test_universe_contracts.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "tests/test_universe_contracts.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "tests/test_universe_contracts.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "tests/test_universe_contracts.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "tests/test_universe_contracts.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "Cloudflare R2 (universe/*)",
+      "exists": false,
+      "info": null,
+      "producers": [
+        ".github/workflows/fetch-photos.yml",
+        "fetch_universe_photos.py",
+        "scripts/build_pipeline_lineage.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/love_island",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "build_s8_db.py",
+        "episode_report.py",
+        "episodes_grabber.py",
+        "export_web_data.py",
+        "fetch_islander_photos.py",
+        "fetch_tvmaze_episodes.py",
+        "scrape_wiki_tables.py"
+      ]
+    },
+    {
+      "path": "data/love_island/au_s8_wiki_tables.json",
+      "exists": true,
+      "info": "4 records",
+      "producers": [
+        "build_au_s8_db.py",
+        "export_web_data.py",
+        "scrape_au_s8.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/love_island/fandom_au_s8_photos.json",
+      "exists": true,
+      "info": "22 records",
+      "producers": [],
+      "consumers": [
+        "fetch_universe_photos.py"
+      ]
+    },
+    {
+      "path": "data/love_island/fandom_us_s8_photos.json",
+      "exists": true,
+      "info": "34 records",
+      "producers": [],
+      "consumers": [
+        "fetch_universe_photos.py"
+      ]
+    },
+    {
+      "path": "data/love_island/fandom_us_s8_tables.json",
+      "exists": true,
+      "info": "7 records",
+      "producers": [
+        "export_web_data.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/love_island/love_island.sqlite",
+      "exists": true,
+      "info": null,
+      "producers": [
+        "audit_script_shows.py",
+        "audit_universe_completeness.py",
+        "build_au_s8_db.py",
+        "build_love_island_relationships.py",
+        "build_s8_db.py",
+        "build_ultimatum_relationships.py",
+        "build_universe_relationships.py",
+        "build_universe_silver.py",
+        "export_relationship_edges.py",
+        "export_universe_data.py",
+        "export_web_data.py",
+        "ingest_love_island_bronze_silver.py",
+        "ingest_ultimatum_contestants_silver.py",
+        "scripts/build_pipeline_lineage.py",
+        "tests/test_universe_contracts.py"
+      ],
+      "consumers": [
+        "audit_script_shows.py",
+        "audit_universe_completeness.py",
+        "episode_report.py",
+        "export_relationship_edges.py",
+        "export_universe_data.py",
+        "export_web_data.py",
+        "fetch_universe_feed.py",
+        "scripts/build_pipeline_lineage.py",
+        "tmp/check_edges.py",
+        "update_file_map.py"
+      ]
+    },
+    {
+      "path": "data/love_island/us_s8_tables_preview.md",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "preview_tables.py"
+      ]
+    },
+    {
+      "path": "data/love_island/us_s8_wiki_tables.json",
+      "exists": true,
+      "info": "4 records",
+      "producers": [
+        "preview_tables.py",
+        "starter.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/universe",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "audit_script_shows.py",
+        "build_universe_silver.py",
+        "export_universe_data.py",
+        "scrape_lib_ultimatum_bronze.py",
+        "seed_universe_bronze.py"
+      ]
+    },
+    {
+      "path": "data/universe/.cache",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "scripts/build_pipeline_lineage.py"
+      ]
+    },
+    {
+      "path": "data/universe/.cache/wiki_html",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "fetch_universe_pairings.py"
+      ]
+    },
+    {
+      "path": "data/universe/bronze_love_is_blind_cast.json",
+      "exists": true,
+      "info": "4 keys",
+      "producers": [
+        "scrape_love_is_blind_bronze.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/universe/bronze_temptation_island_cast.json",
+      "exists": true,
+      "info": "6 keys",
+      "producers": [
+        "scrape_temptation_island_bronze.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/universe/bronze_thth_cast.json",
+      "exists": true,
+      "info": "6 keys",
+      "producers": [
+        "scrape_thth_bronze.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/universe/bronze_ultimatum_cast.json",
+      "exists": true,
+      "info": "6 keys",
+      "producers": [],
+      "consumers": [
+        "build_ultimatum_relationships.py",
+        "ingest_ultimatum_contestants_silver.py",
+        "scripts/scrape_ultimatum_bronze.py"
+      ]
+    },
+    {
+      "path": "data/universe/bronze_ultimatum_queer_love_cast.json",
+      "exists": true,
+      "info": "6 keys",
+      "producers": [],
+      "consumers": [
+        "build_ultimatum_relationships.py",
+        "ingest_ultimatum_contestants_silver.py",
+        "scripts/scrape_ultimatum_bronze.py"
+      ]
+    },
+    {
+      "path": "data/universe/bronze_ultimatum_tables.json",
+      "exists": true,
+      "info": "6 keys",
+      "producers": [],
+      "consumers": [
+        "build_ultimatum_relationships.py",
+        "scripts/scrape_ultimatum_bronze.py"
+      ]
+    },
+    {
+      "path": "data/universe/bronze_universe_tables.json",
+      "exists": true,
+      "info": "6 keys",
+      "producers": [
+        "build_universe_relationships.py",
+        "fetch_universe_pairings.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/universe/completeness_by_franchise.csv",
+      "exists": true,
+      "info": null,
+      "producers": [
+        "audit_universe_completeness.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/universe/silver_love_island_edges.json",
+      "exists": true,
+      "info": "6 keys",
+      "producers": [
+        "build_love_island_relationships.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/universe/silver_relationship_edges.json",
+      "exists": true,
+      "info": "5 keys",
+      "producers": [
+        "build_universe_relationships.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/universe/silver_ultimatum_edges.json",
+      "exists": true,
+      "info": "8 keys",
+      "producers": [],
+      "consumers": [
+        "build_ultimatum_relationships.py"
+      ]
+    },
+    {
+      "path": "data/universe/universe_photos.json",
+      "exists": true,
+      "info": "4 keys",
+      "producers": [
+        ".github/workflows/fetch-photos.yml",
+        "fetch_universe_photos.py",
+        "tools/qa_repull_server.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "fetch_universe_photos.py",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        ".github/workflows/fetch-photos.yml"
+      ]
+    },
+    {
+      "path": "site/assets",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "scripts/build_pipeline_lineage.py"
+      ]
+    },
+    {
+      "path": "site/assets/",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "update_file_map.py"
+      ]
+    },
+    {
+      "path": "site/assets/islanders",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "audit_script_shows.py",
+        "export_web_data.py",
+        "fetch_islander_photos.py"
+      ]
+    },
+    {
+      "path": "site/assets/universe",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "audit_script_shows.py",
+        "fetch_universe_photos.py"
+      ]
+    },
+    {
+      "path": "site/data",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "export_web_data.py",
+        "fetch_islander_photos.py",
+        "fetch_tvmaze_episodes.py",
+        "tests/test_gold_contracts.py"
+      ]
+    },
+    {
+      "path": "site/data/",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "scripts/build_pipeline_lineage.py",
+        "update_file_map.py"
+      ]
+    },
+    {
+      "path": "site/data/universe",
+      "exists": true,
+      "info": null,
+      "producers": [
+        "export_universe_data.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "site/data/universe/cast.json",
+      "exists": true,
+      "info": "1588 records",
+      "producers": [
+        ".github/workflows/fetch-photos.yml",
+        "audit_universe_completeness.py",
+        "fetch_universe_photos.py"
+      ],
+      "consumers": [
+        "tests/test_universe_contracts.py"
+      ]
+    },
+    {
+      "path": "site/data/universe/completeness_audit.json",
+      "exists": true,
+      "info": "3 keys",
+      "producers": [
+        "audit_universe_completeness.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "site/data/universe/manifest.json",
+      "exists": true,
+      "info": "6 keys",
+      "producers": [
+        "tests/test_universe_contracts.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "site/data/universe/relationship_edges.json",
+      "exists": true,
+      "info": "5 keys",
+      "producers": [
+        "export_relationship_edges.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "site/data/universe/relationships.json",
+      "exists": false,
+      "info": null,
+      "producers": [
+        "audit_universe_completeness.py"
+      ],
+      "consumers": []
+    }
+  ]
+}
