@@ -287,12 +287,26 @@
         });
       }
 
+      const byName = new Map(
+        state.cast
+          .filter((p) => p?.full_name)
+          .map((p) => [String(p.full_name).trim().toLowerCase(), p])
+      );
+
       for (const edge of state.edges || []) {
         if (!edge || typeof edge !== "object") continue;
-        const sourceId = String(edge.source_id ?? edge.from_person_id ?? edge.person_id ?? edge.a_id ?? "");
-        const targetId = String(edge.target_id ?? edge.to_person_id ?? edge.other_person_id ?? edge.b_id ?? "");
-        const sourceName = String(edge.source_name ?? edge.from_name ?? edge.person_a ?? "").trim();
-        const targetName = String(edge.target_name ?? edge.to_name ?? edge.person_b ?? "").trim();
+        const sourceId = String(
+          edge.person_a_id ?? edge.source_id ?? edge.from_person_id ?? edge.person_id ?? edge.a_id ?? ""
+        );
+        const targetId = String(
+          edge.person_b_id ?? edge.target_id ?? edge.to_person_id ?? edge.other_person_id ?? edge.b_id ?? ""
+        );
+        const sourceName = String(
+          edge.person_a_raw ?? edge.source_name ?? edge.from_name ?? edge.person_a ?? ""
+        ).trim();
+        const targetName = String(
+          edge.person_b_raw ?? edge.target_name ?? edge.to_name ?? edge.person_b ?? ""
+        ).trim();
 
         const matchesId = pid && (sourceId === pid || targetId === pid);
         const matchesName =
@@ -304,16 +318,27 @@
 
         const isSource = matchesId ? sourceId === pid : sourceName.toLowerCase() === nameLower;
         const otherId = isSource ? targetId : sourceId;
-        const otherPerson = otherId ? byId.get(otherId) : null;
-        const otherName = (isSource ? targetName : sourceName) || otherPerson?.full_name || "Connected Person";
-        const relType = edge.relationship_type || edge.edge_type || edge.link_type || edge.type || "Connection";
+        const otherName = (isSource ? targetName : sourceName) || "Connected Person";
+        const otherPerson =
+          (otherId && byId.get(otherId)) || byName.get(otherName.toLowerCase()) || null;
+        const rawType = String(edge.relationship_type || edge.edge_type || edge.link_type || edge.type || "Connection");
+        const relLabel =
+          rawType === "couple_pairing"
+            ? "Coupled / Dated"
+            : rawType === "show_match"
+              ? "Show Match"
+              : rawType === "crossover"
+                ? "Crossover"
+                : rawType;
+        const mentions = edge.mention_count ? `${edge.mention_count} events` : "";
         const contextBits = [
           edge.franchise ? formatShowSeason(edge.franchise, edge.season) : "",
-          edge.status || edge.outcome_status || "",
+          mentions,
+          edge.outcome_status || edge.status || "",
         ].filter(Boolean);
 
         items.push({
-          title: `${otherName} — ${relType}`,
+          title: `${otherName} — ${relLabel}`,
           meta: contextBits.join(" · ") || "Relationship edge",
           targetPersonId: otherPerson ? String(otherPerson.person_id) : null,
         });
@@ -667,20 +692,33 @@
     });
 
     try {
-      const [castRes, edgesRes] = await Promise.all([
+      const [castRes, crossoverRes, relRes] = await Promise.all([
         fetch("./data/universe/cast.json", { cache: "no-store" }),
         fetch("./data/universe/crossover_edges.json", { cache: "no-store" }).catch(() => null),
+        fetch("./data/universe/relationship_edges.json", { cache: "no-store" }).catch(() => null),
       ]);
       if (!castRes.ok) throw new Error(`HTTP ${castRes.status}`);
       state.cast = await castRes.json();
-      if (edgesRes && edgesRes.ok) {
-        const edgesPayload = await edgesRes.json();
-        state.edges = Array.isArray(edgesPayload)
-          ? edgesPayload
-          : Array.isArray(edgesPayload?.edges)
-            ? edgesPayload.edges
+
+      const extractEdges = async (res, fallbackType) => {
+        if (!res || !res.ok) return [];
+        const payload = await res.json();
+        const rows = Array.isArray(payload)
+          ? payload
+          : Array.isArray(payload?.edges)
+            ? payload.edges
             : [];
-      }
+        return rows.map((e) => ({
+          ...e,
+          relationship_type: e?.relationship_type || e?.edge_type || e?.link_type || e?.type || fallbackType,
+        }));
+      };
+
+      const [crossoverEdges, relationshipEdges] = await Promise.all([
+        extractEdges(crossoverRes, "crossover"),
+        extractEdges(relRes, "couple_pairing"),
+      ]);
+      state.edges = [...crossoverEdges, ...relationshipEdges];
       render();
     } catch {
       countEl.textContent = "Could not load cast data.";
