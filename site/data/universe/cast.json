@@ -7332,12 +7332,12 @@
     "latest_age": null,
     "origin_franchise": "TEMPTATION_ISLAND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/anthony.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/anthony.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -7414,12 +7414,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/anthony-lascalea.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/anthony-lascalea.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -7471,12 +7471,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-antigoni-buxton-f7c1ca.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-antigoni-buxton-f7c1ca.jpg",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -7534,12 +7534,12 @@
     "latest_age": 29,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-anton-danyluk-8f080a.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-anton-danyluk-8f080a.jpg",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -7817,12 +7817,12 @@
     "latest_age": 30,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/antonio-mattei.webp",
+    "photo_url": "https://photos.cavinops.com/universe/antonio-mattei.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/Zero"
+      "r2_key": "universe/antonio-mattei.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -7864,12 +7864,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/april-king.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/april-king.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -7921,12 +7921,12 @@
     "latest_age": 23,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/april-marie.webp",
+    "photo_url": "https://photos.cavinops.com/universe/april-marie.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/After_Maria"
+      "r2_key": "universe/april-marie.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -7968,12 +7968,12 @@
     "latest_age": 32,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-arabella-chi-276966.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-arabella-chi-276966.jpg",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -8131,12 +8131,12 @@
     "latest_age": 25,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/aria.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/aria.webp",
     "photo_meta": {
-      "status": "cached",
-      "source": "wikipedia_thumbnail",
-      "match_type": "external_fetch",
-      "source_url": "https://en.wikipedia.org/wiki/Aria"
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/aria.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -8178,12 +8178,12 @@
     "latest_age": 32,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/ariel-gomerez.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/ariel-gomerez.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -8317,12 +8317,12 @@
     "latest_age": 30,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/ashleigh-berry.webp",
+    "photo_url": "https://photos.cavinops.com/universe/ashleigh-berry.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Ashleigh_Berry"
+      "r2_key": "universe/ashleigh-berry.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -8363,12 +8363,12 @@
     "latest_age": 26,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/ashley.webp",
+    "photo_url": "https://photos.cavinops.com/universe/ashley.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/Ashley_Redfield"
+      "r2_key": "universe/ashley.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -8688,12 +8688,12 @@
     "latest_age": 30,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/ashley-johnson.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/ashley-johnson.webp",
     "photo_meta": {
-      "status": "cached",
-      "source": "wikipedia_thumbnail",
-      "match_type": "external_fetch",
-      "source_url": "https://en.wikipedia.org/wiki/Ashley_Johnson"
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/ashley-johnson.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -8735,12 +8735,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/ashley-randermann.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/ashley-randermann.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
@@ -8792,12 +8792,12 @@
     "latest_age": null,
     "origin_franchise": "TEMPTATION_ISLAND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/ashley-rodriguez.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/ashley-rodriguez.webp",
+      "updated_at_utc": "2026-12-18T14:29:54.136959+00:00"
     },
     "appearances": [
       {
