@@ -285,6 +285,18 @@ def _append_unique(target: list[str], value: str | None) -> None:
             target.append(v)
 
 
+UK_S4_ALIASES = {'alex g': 'person-alex-george-f0303a', 'alex m': 'alex-henderson', 'charlie b': 'person-charlie-brake-19d0af', 'charlie f': 'person-charlie-frederick-f4b63b', 'charlie w': 'charlie-mawson', 'ellie b': 'person-ellie-brown-6371a7', 'ellie j': 'person-ellie-jones-6a2ba7', 'jack fi': 'person-jack-fincham-b5f78d', 'jack fo': 'person-jack-fowler-195c42', 'josh d': 'josh-denzel-80c543', 'josh m': 'josh-mair-08d284', 'laura a': 'person-laura-anderson-f778fb', 'laura c': 'person-laura-crane-e2bd77'}
+
+def _fallback_person_id(raw_name: str, franchise: str, season: int) -> str | None:
+    cleaned = clean_person_name(raw_name)
+    if not cleaned or is_non_person_label(cleaned):
+        return None
+    slug = re.sub(r'[^a-z0-9]+', '-', _norm_key(cleaned)).strip('-')
+    if not slug or slug.isdigit():
+        return None
+    fr = normalize_love_island_franchise(franchise).lower()
+    return f'li-{fr}-s{int(season or 0)}-{slug}'
+
 def _add_pair_event(
     pair_buckets: dict[tuple[str, str, str, int], dict],
     unresolved: list[str],
@@ -311,11 +323,22 @@ def _add_pair_event(
     s_int = int(season or 0)
     id_a, canon_a = resolver.resolve(name_a, f_norm, s_int)
     id_b, canon_b = resolver.resolve(name_b, f_norm, s_int)
+    if f_norm == "LOVE_ISLAND_UK" and s_int == 4:
+        if not id_a:
+            id_a = UK_S4_ALIASES.get(_norm_key(name_a))
+        if not id_b:
+            id_b = UK_S4_ALIASES.get(_norm_key(name_b))
 
     if not id_a:
         _append_unique(unresolved, f"{f_norm} S{s_int}: {name_a}")
     if not id_b:
         _append_unique(unresolved, f"{f_norm} S{s_int}: {name_b}")
+    if not id_a:
+        id_a = _fallback_person_id(name_a, f_norm, s_int)
+        canon_a = canon_a or name_a
+    if not id_b:
+        id_b = _fallback_person_id(name_b, f_norm, s_int)
+        canon_b = canon_b or name_b
     if not id_a or not id_b or id_a == id_b:
         return
 

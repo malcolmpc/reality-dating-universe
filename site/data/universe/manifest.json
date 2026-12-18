@@ -1,7 +1,7 @@
 {
   "medallion_layer": "gold",
   "scope": "reality_universe",
-  "built_at_utc": "2026-12-17T19:08:02.507955+00:00",
+  "built_at_utc": "2026-12-18T05:04:09.148478+00:00",
   "row_counts": {
     "people": 1588,
     "appearances": 1812,
@@ -21,7 +21,7 @@
   "upstream_lineage": {
     "sqlite_db": {
       "path": "data/love_island/love_island.sqlite",
-      "sha256": "e73cdf01f681c86d8a1ed854550baf9f99792f1d750a88206908d1307fefb1f6"
+      "sha256": "901f76ca8fa46050a399b5086c9ebfd11d308e7f401705a41f9ae9ef8dcb6fe3"
     },
     "universe_photos": {
       "path": "data/universe/universe_photos.json",

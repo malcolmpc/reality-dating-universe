@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T19:08:05.689696+00:00",
+  "generated_at_utc": "2026-12-18T05:10:37.772393+00:00",
   "repo_root": "/home/malcolmcavin/small-company/apps/love-island",
   "scripts": [
     {
@@ -134,7 +134,7 @@
       "path": "build_love_island_relationships.py",
       "kind": "python",
       "stage": "Silver Transform",
-      "line_count": 607,
+      "line_count": 630,
       "summary": "Silver Transform script (build_love_island_relationships.py)",
       "docstring": "",
       "functions": [
@@ -1100,6 +1100,41 @@
       ]
     },
     {
+      "id": "scripts/scrape_love_island_couplings.py",
+      "name": "scrape_love_island_couplings.py",
+      "path": "scripts/scrape_love_island_couplings.py",
+      "kind": "python",
+      "stage": "Bronze Ingestion",
+      "line_count": 204,
+      "summary": "Bronze Ingestion script (scrape_love_island_couplings.py)",
+      "docstring": "",
+      "functions": [
+        "ensure_coupling_events",
+        "fetch_wiki_html",
+        "main",
+        "parse_coupling_pairs",
+        "strip_tags"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "html",
+        "sqlite3",
+        "urllib"
+      ],
+      "cli_flags": [],
+      "tables_touched": [
+        "islanders",
+        "couples"
+      ],
+      "reads": [
+        "data/universe/.cache/love_island_wiki"
+      ],
+      "writes": [
+        "data/love_island/love_island.sqlite",
+        "data/universe/bronze_love_island_cast.json"
+      ]
+    },
+    {
       "id": "scripts/scrape_ultimatum_bronze.py",
       "name": "scrape_ultimatum_bronze.py",
       "path": "scripts/scrape_ultimatum_bronze.py",
@@ -1134,6 +1169,39 @@
         "data/universe/bronze_ultimatum_tables.json"
       ],
       "writes": []
+    },
+    {
+      "id": "scripts/stage_wiki_couplings.py",
+      "name": "stage_wiki_couplings.py",
+      "path": "scripts/stage_wiki_couplings.py",
+      "kind": "python",
+      "stage": "Silver Transform",
+      "line_count": 187,
+      "summary": "Silver Transform script (stage_wiki_couplings.py)",
+      "docstring": "",
+      "functions": [
+        "clean_name",
+        "extract_tables_json",
+        "fetch_html",
+        "find_cast_and_matrix",
+        "main"
+      ],
+      "local_imports": [],
+      "external_imports": [
+        "bs4",
+        "sqlite3",
+        "urllib"
+      ],
+      "cli_flags": [],
+      "tables_touched": [],
+      "reads": [
+        "data/universe/.cache/love_island_wiki",
+        "data/universe/.cache/love_island_wiki_tables"
+      ],
+      "writes": [
+        "data/love_island/love_island.sqlite",
+        "data/universe/quarantine_love_island_labels.json"
+      ]
     },
     {
       "id": "scripts/universe_taxonomy.py",
@@ -2212,6 +2280,126 @@
       "type": "artifact"
     },
     {
+      "from": "scripts/scrape_love_island_couplings.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/scrape_love_island_couplings.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/scrape_love_island_couplings.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/scrape_love_island_couplings.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/scrape_love_island_couplings.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/scrape_love_island_couplings.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/scrape_love_island_couplings.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/scrape_love_island_couplings.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/scrape_love_island_couplings.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/scrape_love_island_couplings.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/stage_wiki_couplings.py",
+      "to": "audit_script_shows.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/stage_wiki_couplings.py",
+      "to": "audit_universe_completeness.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/stage_wiki_couplings.py",
+      "to": "episode_report.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/stage_wiki_couplings.py",
+      "to": "export_relationship_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/stage_wiki_couplings.py",
+      "to": "export_universe_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/stage_wiki_couplings.py",
+      "to": "export_web_data.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/stage_wiki_couplings.py",
+      "to": "fetch_universe_feed.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/stage_wiki_couplings.py",
+      "to": "scripts/build_pipeline_lineage.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/stage_wiki_couplings.py",
+      "to": "tmp/check_edges.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
+      "from": "scripts/stage_wiki_couplings.py",
+      "to": "update_file_map.py",
+      "via": "data/love_island/love_island.sqlite",
+      "type": "artifact"
+    },
+    {
       "from": "tests/test_universe_contracts.py",
       "to": "audit_script_shows.py",
       "via": "data/love_island/love_island.sqlite",
@@ -2383,6 +2571,8 @@
         "ingest_love_island_bronze_silver.py",
         "ingest_ultimatum_contestants_silver.py",
         "scripts/build_pipeline_lineage.py",
+        "scripts/scrape_love_island_couplings.py",
+        "scripts/stage_wiki_couplings.py",
         "tests/test_universe_contracts.py"
       ],
       "consumers": [
@@ -2440,6 +2630,25 @@
       ]
     },
     {
+      "path": "data/universe/.cache/love_island_wiki",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "scripts/scrape_love_island_couplings.py",
+        "scripts/stage_wiki_couplings.py"
+      ]
+    },
+    {
+      "path": "data/universe/.cache/love_island_wiki_tables",
+      "exists": true,
+      "info": null,
+      "producers": [],
+      "consumers": [
+        "scripts/stage_wiki_couplings.py"
+      ]
+    },
+    {
       "path": "data/universe/.cache/wiki_html",
       "exists": true,
       "info": null,
@@ -2454,6 +2663,15 @@
       "info": "4 keys",
       "producers": [
         "scrape_love_is_blind_bronze.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/universe/bronze_love_island_cast.json",
+      "exists": true,
+      "info": "5 keys",
+      "producers": [
+        "scripts/scrape_love_island_couplings.py"
       ],
       "consumers": []
     },
@@ -2525,6 +2743,15 @@
       "info": null,
       "producers": [
         "audit_universe_completeness.py"
+      ],
+      "consumers": []
+    },
+    {
+      "path": "data/universe/quarantine_love_island_labels.json",
+      "exists": true,
+      "info": "3626 records",
+      "producers": [
+        "scripts/stage_wiki_couplings.py"
       ],
       "consumers": []
     },
