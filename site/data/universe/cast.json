@@ -9051,12 +9051,12 @@
     "latest_age": 32,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/ashley-w.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/ashley-w.webp",
+      "updated_at_utc": "2026-12-19T13:41:52.205759+00:00"
     },
     "appearances": [
       {
@@ -9108,12 +9108,12 @@
     "latest_age": 32,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/ashley-wala.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/ashley-wala.webp",
+      "updated_at_utc": "2026-12-19T13:41:52.205759+00:00"
     },
     "appearances": [
       {
@@ -9228,12 +9228,12 @@
     "latest_age": 42,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/aussie-chau.webp",
+    "photo_url": "https://photos.cavinops.com/universe/aussie-chau.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/Inside_the_Mind_of_a_Dog"
+      "r2_key": "universe/aussie-chau.webp",
+      "updated_at_utc": "2026-12-19T13:41:52.205759+00:00"
     },
     "appearances": [
       {
@@ -9338,12 +9338,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/austin-borders.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/austin-borders.webp",
+      "updated_at_utc": "2026-12-19T13:41:52.205759+00:00"
     },
     "appearances": [
       {
@@ -9458,12 +9458,12 @@
     "latest_age": 24,
     "origin_franchise": "LOVE_ISLAND_AU",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/au/s8_ava.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/ava-toulson.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/ava-toulson.webp",
+      "updated_at_utc": "2026-12-19T13:41:52.205759+00:00"
     },
     "appearances": [
       {
@@ -9539,12 +9539,12 @@
     "latest_age": 32,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/ava-van-jenson.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/ava-van-jenson.webp",
+      "updated_at_utc": "2026-12-19T13:41:52.205759+00:00"
     },
     "appearances": [
       {
@@ -9968,12 +9968,12 @@
     "latest_age": 32,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/bardha-krasniqi.webp",
+    "photo_url": "https://photos.cavinops.com/universe/bardha-krasniqi.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Bardha_Krasniqi"
+      "r2_key": "universe/bardha-krasniqi.webp",
+      "updated_at_utc": "2026-12-19T13:41:52.205759+00:00"
     },
     "appearances": [
       {
@@ -10014,12 +10014,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/bartise-bowden.webp",
+    "photo_url": "https://photos.cavinops.com/universe/bartise-bowden.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Bartise_Bowden"
+      "r2_key": "universe/bartise-bowden.webp",
+      "updated_at_utc": "2026-12-19T13:41:52.205759+00:00"
     },
     "appearances": [
       {
@@ -10178,12 +10178,12 @@
     "latest_age": 25,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_beatriz.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/beatriz-hatz.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/beatriz-hatz.webp",
+      "updated_at_utc": "2026-12-19T13:41:52.205759+00:00"
     },
     "appearances": [
       {
@@ -10259,12 +10259,12 @@
     "latest_age": 24,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/beaux-raymond.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/beaux-raymond.webp",
+      "updated_at_utc": "2026-12-19T13:41:52.205759+00:00"
     },
     "appearances": [
       {
@@ -10470,12 +10470,12 @@
     "latest_age": 25,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ben-gleeson-ed9d11.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-ben-gleeson-ed9d11.webp",
+      "updated_at_utc": "2026-12-19T13:41:52.205759+00:00"
     },
     "appearances": [
       {
