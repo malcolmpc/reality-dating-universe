@@ -10596,12 +10596,12 @@
     "latest_age": 28,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/ben-mezzenga.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/ben-mezzenga.webp",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -10653,12 +10653,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ben-porter-4b5e45.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-ben-porter-4b5e45.webp",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -10716,12 +10716,12 @@
     "latest_age": 22,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ben-richardson-aced0a.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-ben-richardson-aced0a.jpg",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -10779,12 +10779,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/benaiah-grunewald-brydie.webp",
+    "photo_url": "https://photos.cavinops.com/universe/benaiah-grunewald-brydie.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Benaiah_Grunewald_Brydie"
+      "r2_key": "universe/benaiah-grunewald-brydie.webp",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -10882,12 +10882,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-benjamin-noel-747eeb.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-benjamin-noel-747eeb.webp",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -10945,12 +10945,12 @@
     "latest_age": 26,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/benji-smith.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/benji-smith.webp",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -11002,12 +11002,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-bennett-sipes-4524ab.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-bennett-sipes-4524ab.webp",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -11128,12 +11128,12 @@
     "latest_age": 19,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-bethany-rogers-dd20cc.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-bethany-rogers-dd20cc.jpg",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -11437,12 +11437,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-billy-brown-92cb44.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-billy-brown-92cb44.webp",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -11582,12 +11582,12 @@
     "latest_age": 35,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/billy-jervis.webp",
+    "photo_url": "https://photos.cavinops.com/universe/billy-jervis.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Billy_Jervis"
+      "r2_key": "universe/billy-jervis.webp",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -11691,12 +11691,12 @@
     "latest_age": 26,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/blake.webp",
+    "photo_url": "https://photos.cavinops.com/universe/blake.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/The_Magic_School_Bus_Rides_Again_Kids_In_Space"
+      "r2_key": "universe/blake.webp",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -11738,12 +11738,12 @@
     "latest_age": 34,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/blake-anderson.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/blake-anderson.webp",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
@@ -11995,12 +11995,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/bliss-poureetezadi.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/bliss-poureetezadi.webp",
+      "updated_at_utc": "2026-12-20T13:55:58.515102+00:00"
     },
     "appearances": [
       {
