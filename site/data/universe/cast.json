@@ -12115,12 +12115,12 @@
     "latest_age": 32,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/blue-braithwaite.webp",
+    "photo_url": "https://photos.cavinops.com/universe/blue-braithwaite.webp",
     "photo_meta": {
-      "status": "fetched",
-      "source": "fandom_loveisblind",
-      "match_type": "fandom_search_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Season_3_%28UK%29"
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/blue-braithwaite.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
@@ -12160,12 +12160,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/bobby-johnson.webp",
+    "photo_url": "https://photos.cavinops.com/universe/bobby-johnson.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Bobby_Johnson"
+      "r2_key": "universe/bobby-johnson.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
@@ -12452,12 +12452,12 @@
     "latest_age": 35,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/brad-morgan.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/brad-morgan.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
@@ -12509,12 +12509,12 @@
     "latest_age": 39,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/brandie-bowman.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/brandie-bowman.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
@@ -12629,12 +12629,12 @@
     "latest_age": 36,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/brandon-mcghee.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/brandon-mcghee.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
@@ -12686,12 +12686,12 @@
     "latest_age": 35,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/brannigan-max.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/brannigan-max.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
@@ -12857,12 +12857,12 @@
     "latest_age": 32,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/brennon-lemieux.webp",
+    "photo_url": "https://photos.cavinops.com/universe/brennon-lemieux.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Brennon_Lemieux"
+      "r2_key": "universe/brennon-lemieux.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
@@ -12993,12 +12993,12 @@
     "latest_age": 36,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/brett-brown.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/brett-brown.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
@@ -13176,12 +13176,12 @@
     "latest_age": 32,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/brian-ngo.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/brian-ngo.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
@@ -13337,12 +13337,12 @@
     "latest_age": 24,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/briana-holmes.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/briana-holmes.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
@@ -13394,12 +13394,12 @@
     "latest_age": 25,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/brianna-balram.webp",
+    "photo_url": "https://photos.cavinops.com/universe/brianna-balram.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_toohottohandle",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://toohottohandle.fandom.com/wiki/Brianna_Balram"
+      "r2_key": "universe/brianna-balram.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
@@ -13501,12 +13501,12 @@
     "latest_age": 28,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/brianna-giscombe.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/brianna-giscombe.webp",
+      "updated_at_utc": "2026-12-21T17:23:04.296170+00:00"
     },
     "appearances": [
       {
