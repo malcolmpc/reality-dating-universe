@@ -13706,12 +13706,12 @@
     "latest_age": 23,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/brittan-byrd.webp",
+    "photo_url": "https://photos.cavinops.com/universe/brittan-byrd.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_toohottohandle",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://toohottohandle.fandom.com/wiki/Brittan_Byrd"
+      "r2_key": "universe/brittan-byrd.webp",
+      "updated_at_utc": "2026-12-22T15:24:34.953867+00:00"
     },
     "appearances": [
       {
@@ -13896,12 +13896,12 @@
     "latest_age": 25,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/brittany-mills.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/brittany-mills.webp",
+      "updated_at_utc": "2026-12-22T15:24:34.953867+00:00"
     },
     "appearances": [
       {
@@ -13953,12 +13953,12 @@
     "latest_age": 37,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/brittany-s.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/brittany-s.webp",
+      "updated_at_utc": "2026-12-22T15:24:34.953867+00:00"
     },
     "appearances": [
       {
@@ -14124,12 +14124,12 @@
     "latest_age": 30,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/bry-thomas.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/bry-thomas.webp",
+      "updated_at_utc": "2026-12-22T15:24:34.953867+00:00"
     },
     "appearances": [
       {
@@ -14244,12 +14244,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_bryce.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/bryce-alakai.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/bryce-alakai.webp",
+      "updated_at_utc": "2026-12-22T15:24:34.953867+00:00"
     },
     "appearances": [
       {
@@ -14415,12 +14415,12 @@
     "latest_age": 29,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_bryce.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/bryce-hirschberg.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "short_name_fallback",
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/bryce-hirschberg.webp",
+      "updated_at_utc": "2026-12-22T15:24:34.953867+00:00"
     },
     "appearances": [
       {
@@ -14461,12 +14461,12 @@
     "latest_age": 22,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/bryce-saltmarsh.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/bryce-saltmarsh.webp",
+      "updated_at_utc": "2026-12-22T15:24:34.953867+00:00"
     },
     "appearances": [
       {
@@ -14690,12 +14690,12 @@
     "latest_age": 31,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/caitlin-mckee.webp",
+    "photo_url": "https://photos.cavinops.com/universe/caitlin-mckee.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Caitlin_McKee"
+      "r2_key": "universe/caitlin-mckee.webp",
+      "updated_at_utc": "2026-12-22T15:24:34.953867+00:00"
     },
     "appearances": [
       {
@@ -14763,12 +14763,12 @@
     "latest_age": 29,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_caleb.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/caleb.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "short_name_fallback",
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/caleb.webp",
+      "updated_at_utc": "2026-12-22T15:24:34.953867+00:00"
     },
     "appearances": [
       {
@@ -14873,12 +14873,12 @@
     "latest_age": 21,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_caleb.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/caleb-mcdaniel.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/caleb-mcdaniel.webp",
+      "updated_at_utc": "2026-12-22T15:24:34.953867+00:00"
     },
     "appearances": [
       {
@@ -15017,12 +15017,12 @@
     "latest_age": 27,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-callum-jones-82d267.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-callum-jones-82d267.webp",
+      "updated_at_utc": "2026-12-22T15:24:34.953867+00:00"
     },
     "appearances": [
       {
