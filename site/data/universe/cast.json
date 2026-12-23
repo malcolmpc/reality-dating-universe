@@ -15180,12 +15180,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-cally-jane-beech-3e088b.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-cally-jane-beech-3e088b.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -15361,12 +15361,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/cam-halloran.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/cam-halloran.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -15418,12 +15418,12 @@
     "latest_age": 24,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/cam-holmes.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/cam-holmes.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -15466,12 +15466,12 @@
     "latest_age": 28,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/cameron-hamilton.webp",
+    "photo_url": "https://photos.cavinops.com/universe/cameron-hamilton.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Cameron_Hamilton"
+      "r2_key": "universe/cameron-hamilton.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -15539,12 +15539,12 @@
     "latest_age": 27,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-camilla-thurlow-76299c.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-camilla-thurlow-76299c.jpg",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -15665,12 +15665,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-cara-de-la-hoyde-da15fd.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-cara-de-la-hoyde-da15fd.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -15791,12 +15791,12 @@
     "latest_age": 28,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_carl.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/carl-schmidt.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/carl-schmidt.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -15836,12 +15836,12 @@
     "latest_age": 22,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-carlos-borges-5cf72f.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-carlos-borges-5cf72f.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -15899,12 +15899,12 @@
     "latest_age": 34,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/carlton-morton.webp",
+    "photo_url": "https://photos.cavinops.com/universe/carlton-morton.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Carlton_Morton"
+      "r2_key": "universe/carlton-morton.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -15972,12 +15972,12 @@
     "latest_age": 24,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/carly-lawrence.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/carly-lawrence.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -16020,12 +16020,12 @@
     "latest_age": 22,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-carmen-kocourek-1b4a5e.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-carmen-kocourek-1b4a5e.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -16337,12 +16337,12 @@
     "latest_age": 30,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/carter-wall.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/carter-wall.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
@@ -16514,12 +16514,12 @@
     "latest_age": 34,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/casey.webp",
+    "photo_url": "https://photos.cavinops.com/universe/casey.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/Rise_of_the_Teenage_Mutant_Ninja_Turtles%3A_The_Movie"
+      "r2_key": "universe/casey.webp",
+      "updated_at_utc": "2026-12-23T15:20:17.395247+00:00"
     },
     "appearances": [
       {
