@@ -16842,12 +16842,12 @@
     "latest_age": 28,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-cashel-barnett-06a4ff.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-cashel-barnett-06a4ff.jpg",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -17276,12 +17276,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-catherine-marshall-89f9aa.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-catherine-marshall-89f9aa.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -17339,12 +17339,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/catherine-richards.webp",
+    "photo_url": "https://photos.cavinops.com/universe/catherine-richards.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Catherine_Richards"
+      "r2_key": "universe/catherine-richards.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -17385,12 +17385,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-cely-vazquez-cdffdb.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-cely-vazquez-cdffdb.jpg",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -17448,12 +17448,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-chad-robinson-626866.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-chad-robinson-626866.jpg",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -17511,12 +17511,12 @@
     "latest_age": 26,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_chandlar.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/chandlar-wilson.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/chandlar-wilson.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -17592,12 +17592,12 @@
     "latest_age": 27,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/chanel.png",
+    "photo_url": "https://photos.cavinops.com/universe/chanel.webp",
     "photo_meta": {
-      "status": "cached",
-      "source": "wikipedia_thumbnail",
-      "match_type": "external_fetch",
-      "source_url": "https://en.wikipedia.org/wiki/Chanel"
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/chanel.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -17702,12 +17702,12 @@
     "latest_age": 35,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/charita-scott.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/charita-scott.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -17822,12 +17822,12 @@
     "latest_age": 28,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/charlie-antony.webp",
+    "photo_url": "https://photos.cavinops.com/universe/charlie-antony.webp",
     "photo_meta": {
-      "status": "fetched",
-      "source": "fandom_loveisblind",
+      "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29"
+      "r2_key": "universe/charlie-antony.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -17931,12 +17931,12 @@
     "latest_age": 31,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-charlie-frederick-f4b63b.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-charlie-frederick-f4b63b.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -18094,12 +18094,12 @@
     "latest_age": 21,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/charlie-jeer.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/charlie-jeer.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -18142,12 +18142,12 @@
     "latest_age": 30,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-charlie-lynch-5e6543.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-charlie-lynch-5e6543.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -18205,12 +18205,12 @@
     "latest_age": 34,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/charlie-mawson.webp",
+    "photo_url": "https://photos.cavinops.com/universe/charlie-mawson.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Charlie_Mawson"
+      "r2_key": "universe/charlie-mawson.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -18314,12 +18314,12 @@
     "latest_age": 22,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-charlie-taylor-474212.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-charlie-taylor-474212.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
@@ -18377,12 +18377,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-charlie-williams-a8bf84.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-charlie-williams-a8bf84.webp",
+      "updated_at_utc": "2026-12-24T15:13:41.105543+00:00"
     },
     "appearances": [
       {
