@@ -18440,12 +18440,12 @@
     "latest_age": 30,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-charlotte-sumner-190891.png",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-charlotte-sumner-190891.png",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -18503,12 +18503,12 @@
     "latest_age": 26,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/chase-demoor.webp",
+    "photo_url": "https://photos.cavinops.com/universe/chase-demoor.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_toohottohandle",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://toohottohandle.fandom.com/wiki/Chase_DeMoor"
+      "r2_key": "universe/chase-demoor.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -18636,12 +18636,12 @@
     "latest_age": 34,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/chassidy-mickale.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/chassidy-mickale.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -18693,12 +18693,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_chay.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/chay-nehra.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/chay-nehra.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -18837,12 +18837,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ched-uzor-d62f8b.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-ched-uzor-d62f8b.jpg",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -18900,12 +18900,12 @@
     "latest_age": 31,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/chelsea-blackwell.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/chelsea-blackwell.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -18957,12 +18957,12 @@
     "latest_age": 31,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/chelsea-griffin.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/chelsea-griffin.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -19014,12 +19014,12 @@
     "latest_age": null,
     "origin_franchise": "TEMPTATION_ISLAND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/chelsea-orcutt.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/chelsea-orcutt.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -19096,12 +19096,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/chelsey-jordan.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/chelsey-jordan.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -19450,12 +19450,12 @@
     "latest_age": 24,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/chloe-veitch.webp",
+    "photo_url": "https://photos.cavinops.com/universe/chloe-veitch.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_toohottohandle",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://toohottohandle.fandom.com/wiki/Chloe_Veitch"
+      "r2_key": "universe/chloe-veitch.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -19587,12 +19587,12 @@
     "latest_age": 24,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/chris-aalli.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/chris-aalli.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -19635,12 +19635,12 @@
     "latest_age": 20,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-chris-baxter-7b7953.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-chris-baxter-7b7953.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -19698,12 +19698,12 @@
     "latest_age": 32,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/chris-clemens.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/chris-clemens.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -19755,12 +19755,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/chris-fusco.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/chris-fusco.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -19875,12 +19875,12 @@
     "latest_age": 28,
     "origin_franchise": "DATED_AND_RELATED",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/chris-hahn.webp",
+    "photo_url": "https://photos.cavinops.com/universe/chris-hahn.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/Dated_and_Related"
+      "r2_key": "universe/chris-hahn.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
@@ -19930,12 +19930,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-chris-hughes-d50d61.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-chris-hughes-d50d61.webp",
+      "updated_at_utc": "2026-12-25T15:19:52.465332+00:00"
     },
     "appearances": [
       {
