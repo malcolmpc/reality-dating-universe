@@ -19993,12 +19993,12 @@
     "latest_age": 29,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-chris-middleton-39c086.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-chris-middleton-39c086.jpg",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -20056,12 +20056,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/chris-o-byrne.webp",
+    "photo_url": "https://photos.cavinops.com/universe/chris-o-byrne.webp",
     "photo_meta": {
-      "status": "fetched",
-      "source": "fandom_loveisblind",
+      "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29"
+      "r2_key": "universe/chris-o-byrne.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -20165,12 +20165,12 @@
     "latest_age": 33,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-chris-taylor-c4d73e.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-chris-taylor-c4d73e.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -20454,12 +20454,12 @@
     "latest_age": 30,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/christina-carmela.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/christina-carmela.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -20502,12 +20502,12 @@
     "latest_age": 31,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/christine-hamilton.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/christine-hamilton.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -20605,12 +20605,12 @@
     "latest_age": 27,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/christine-obanor.webp",
+    "photo_url": "https://photos.cavinops.com/universe/christine-obanor.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_toohottohandle",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://toohottohandle.fandom.com/wiki/Christine_Obanor"
+      "r2_key": "universe/christine-obanor.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -20681,12 +20681,12 @@
     "latest_age": 28,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/christopher-fox.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/christopher-fox.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -20738,12 +20738,12 @@
     "latest_age": null,
     "origin_franchise": "TEMPTATION_ISLAND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/christopher-wells.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/christopher-wells.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -21067,12 +21067,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/ciara-murphy.webp",
+    "photo_url": "https://photos.cavinops.com/universe/ciara-murphy.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Ciara_Murphy"
+      "r2_key": "universe/ciara-murphy.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -21113,12 +21113,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ciaran-davies-38cbf0.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-ciaran-davies-38cbf0.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -21276,12 +21276,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-clarisse-juliette-873271.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-clarisse-juliette-873271.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -21402,12 +21402,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-claudia-bonifazio-cf4026.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-claudia-bonifazio-cf4026.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -21465,12 +21465,12 @@
     "latest_age": 28,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-claudia-fogarty-5f4982.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-claudia-fogarty-5f4982.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
@@ -21528,12 +21528,12 @@
     "latest_age": 31,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/clay-gravesande.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/clay-gravesande.webp",
+      "updated_at_utc": "2026-12-26T14:33:07.092005+00:00"
     },
     "appearances": [
       {
