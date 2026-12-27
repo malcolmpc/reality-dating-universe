@@ -21868,12 +21868,12 @@
     "latest_age": 26,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/cole-barnett.webp",
+    "photo_url": "https://photos.cavinops.com/universe/cole-barnett.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Cole_Barnett"
+      "r2_key": "universe/cole-barnett.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
@@ -21941,12 +21941,12 @@
     "latest_age": 25,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/colleen-reed.webp",
+    "photo_url": "https://photos.cavinops.com/universe/colleen-reed.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Colleen_Reed"
+      "r2_key": "universe/colleen-reed.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
@@ -22418,12 +22418,12 @@
     "latest_age": 31,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/connor-moore.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/connor-moore.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
@@ -22475,12 +22475,12 @@
     "latest_age": 28,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-connor-newsum-be3649.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-connor-newsum-be3649.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
@@ -22538,12 +22538,12 @@
     "latest_age": 32,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/connor-spies.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/connor-spies.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
@@ -22658,12 +22658,12 @@
     "latest_age": 31,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/conor-griffin.webp",
+    "photo_url": "https://photos.cavinops.com/universe/conor-griffin.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Conor_Griffin"
+      "r2_key": "universe/conor-griffin.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
@@ -22704,12 +22704,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-conor-howard-06a71e.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-conor-howard-06a71e.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
@@ -22767,12 +22767,12 @@
     "latest_age": 25,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-conor-phillips-69b8fa.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-conor-phillips-69b8fa.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
@@ -22893,12 +22893,12 @@
     "latest_age": 22,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_corbin.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/corbin-mims.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/corbin-mims.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
@@ -22974,12 +22974,12 @@
     "latest_age": 24,
     "origin_franchise": "LOVE_ISLAND_US",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/islanders/us/s8_corey.jpg",
+    "photo_url": "https://photos.cavinops.com/universe/corey-sawyer-jr.webp",
     "photo_meta": {
-      "status": "reused_islanders",
-      "source": "fandom_s8_cache",
-      "match_type": "exact_full_name",
-      "source_url": null
+      "source": "fandom_loveisland",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/corey-sawyer-jr.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
@@ -23137,12 +23137,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-cormac-murphy-8da980.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-cormac-murphy-8da980.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
@@ -23326,12 +23326,12 @@
     "latest_age": 25,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/courtney-randolph.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/courtney-randolph.webp",
+      "updated_at_utc": "2026-12-27T14:56:25.014008+00:00"
     },
     "appearances": [
       {
