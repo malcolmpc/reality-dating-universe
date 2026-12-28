@@ -23500,12 +23500,12 @@
     "latest_age": 27,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-craig-lawson-22b2b2.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-craig-lawson-22b2b2.jpg",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -23563,12 +23563,12 @@
     "latest_age": 24,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/creed-mckinnon.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/creed-mckinnon.webp",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -23611,12 +23611,12 @@
     "latest_age": 19,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/cristian-lager.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/cristian-lager.webp",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -23967,12 +23967,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/davont-black.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/davont-black.webp",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -24150,12 +24150,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/dakota-easley.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/dakota-easley.webp",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -24207,12 +24207,12 @@
     "latest_age": 32,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/dale-dalida.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/dale-dalida.webp",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -24390,12 +24390,12 @@
     "latest_age": 31,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/damian-powers.webp",
+    "photo_url": "https://photos.cavinops.com/universe/damian-powers.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Damian_Powers"
+      "r2_key": "universe/damian-powers.webp",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -24491,12 +24491,12 @@
     "latest_age": 21,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-dan-rose-8888e2.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-dan-rose-8888e2.webp",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -24554,12 +24554,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/danette-coombs.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/danette-coombs.webp",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -24611,12 +24611,12 @@
     "latest_age": 21,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-dani-dyer-878a88.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-dani-dyer-878a88.jpg",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -24674,12 +24674,12 @@
     "latest_age": 21,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-danica-taylor-a1a772.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-danica-taylor-a1a772.jpg",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -24737,12 +24737,12 @@
     "latest_age": 30,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/daniel-hastings.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/daniel-hastings.webp",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -24794,12 +24794,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-daniel-lukakis-764af5.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-daniel-lukakis-764af5.jpg",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
@@ -24975,12 +24975,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/danielle-drouin.webp",
+    "photo_url": "https://photos.cavinops.com/universe/danielle-drouin.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Danielle_Drouin"
+      "r2_key": "universe/danielle-drouin.webp",
+      "updated_at_utc": "2026-12-28T18:18:15.809469+00:00"
     },
     "appearances": [
       {
