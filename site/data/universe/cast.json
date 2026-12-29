@@ -25048,12 +25048,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/danielle-kelly.webp",
+    "photo_url": "https://photos.cavinops.com/universe/danielle-kelly.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_loveisblind",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Season_2_%28UK%29"
+      "r2_key": "universe/danielle-kelly.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25157,12 +25157,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-danielle-pyne-0c5613.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-danielle-pyne-0c5613.jpg",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25220,12 +25220,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/danielle-ruhl.webp",
+    "photo_url": "https://photos.cavinops.com/universe/danielle-ruhl.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Danielle_Ruhl"
+      "r2_key": "universe/danielle-ruhl.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25293,12 +25293,12 @@
     "latest_age": 29,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-danielle-sellers-741b60.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-danielle-sellers-741b60.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25393,12 +25393,12 @@
     "latest_age": 30,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/danielle-washington.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/danielle-washington.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25513,12 +25513,12 @@
     "latest_age": 21,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-danny-williams-8b22f4.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-danny-williams-8b22f4.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25576,12 +25576,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-darylle-sargeant-45fc07.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-darylle-sargeant-45fc07.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25702,12 +25702,12 @@
     "latest_age": 34,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/dave.webp",
+    "photo_url": "https://photos.cavinops.com/universe/dave.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/Dave_Louvopolis"
+      "r2_key": "universe/dave.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25749,12 +25749,12 @@
     "latest_age": 38,
     "origin_franchise": "MARRIED_AT_FIRST_SIGHT_AUSTRALIA",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/dave-hand.webp",
+    "photo_url": "https://photos.cavinops.com/universe/dave-hand.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/Walter_Nyland"
+      "r2_key": "universe/dave-hand.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25804,12 +25804,12 @@
     "latest_age": 33,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/david.webp",
+    "photo_url": "https://photos.cavinops.com/universe/david.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/David_Ferguson"
+      "r2_key": "universe/david.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25851,12 +25851,12 @@
     "latest_age": null,
     "origin_franchise": "TEMPTATION_ISLAND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/david-benavidez.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/david-benavidez.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25933,12 +25933,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/david-bettenburg.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/david-bettenburg.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -25990,12 +25990,12 @@
     "latest_age": 28,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/david-birtwistle.webp",
+    "photo_url": "https://photos.cavinops.com/universe/david-birtwistle.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_toohottohandle",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://toohottohandle.fandom.com/wiki/David_Birtwistle"
+      "r2_key": "universe/david-birtwistle.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -26036,12 +26036,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/david-romero.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/david-romero.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -26156,12 +26156,12 @@
     "latest_age": 27,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-davide-sanclimenti-e5d4f4.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-davide-sanclimenti-e5d4f4.jpg",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -26323,12 +26323,12 @@
     "latest_age": 25,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-de-andre-heath-fb1e85.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-de-andre-heath-fb1e85.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -26386,12 +26386,12 @@
     "latest_age": 29,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/demari-davis.webp",
+    "photo_url": "https://photos.cavinops.com/universe/demari-davis.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_toohottohandle",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://toohottohandle.fandom.com/wiki/Demari_Davis"
+      "r2_key": "universe/demari-davis.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
@@ -26588,12 +26588,12 @@
     "latest_age": 31,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/deepti-vempati.webp",
+    "photo_url": "https://photos.cavinops.com/universe/deepti-vempati.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Deepti_Vempati"
+      "r2_key": "universe/deepti-vempati.webp",
+      "updated_at_utc": "2026-12-29T16:04:03.584238+00:00"
     },
     "appearances": [
       {
