@@ -28301,12 +28301,12 @@
     "latest_age": 33,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/dynasty-ballard.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/dynasty-ballard.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -28358,12 +28358,12 @@
     "latest_age": 30,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/ebony-alexis.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/ebony-alexis.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -28415,12 +28415,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-eddie-brown-ba5f50.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-eddie-brown-ba5f50.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -28478,12 +28478,12 @@
     "latest_age": 25,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-eden-dally-28a9e1.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/person-eden-dally-28a9e1.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -28541,12 +28541,12 @@
     "latest_age": null,
     "origin_franchise": "TEMPTATION_ISLAND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/edgar-de-santiago.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/edgar-de-santiago.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -28623,12 +28623,12 @@
     "latest_age": 29,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/edmond-harvey.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/edmond-harvey.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -28762,12 +28762,12 @@
     "latest_age": 39,
     "origin_franchise": "THE_ULTIMATUM",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/edris.webp",
+    "photo_url": "https://photos.cavinops.com/universe/edris.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_netflix",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://netflix.fandom.com/wiki/Eidra_Park"
+      "r2_key": "universe/edris.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -28872,12 +28872,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/efrain-batista.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/efrain-batista.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -28992,12 +28992,12 @@
     "latest_age": 30,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ekin-su-c-lc-lo-lu-65f62f.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-ekin-su-c-lc-lo-lu-65f62f.jpg",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -29338,12 +29338,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-eliza-kennedy-ed055f.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-eliza-kennedy-ed055f.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -29401,12 +29401,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-elizabeth-weber-3ab4de.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-elizabeth-weber-3ab4de.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -29527,12 +29527,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/ella-liliana.webp",
+    "photo_url": "https://photos.cavinops.com/universe/ella-liliana.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_loveisblind",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Ella_Liliana"
+      "r2_key": "universe/ella-liliana.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -29573,12 +29573,12 @@
     "latest_age": 23,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ella-thomas-205571.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-ella-thomas-205571.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -29636,12 +29636,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/elle.webp",
+    "photo_url": "https://photos.cavinops.com/universe/elle.webp",
     "photo_meta": {
-      "status": "fetched",
       "source": "fandom_loveisblind",
       "match_type": "fandom_search_fetch",
-      "source_url": "https://loveisblind.fandom.com/wiki/Emma_Willis"
+      "r2_key": "universe/elle.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -29682,12 +29682,12 @@
     "latest_age": 25,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/elle-monae.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/elle-monae.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
@@ -29730,12 +29730,12 @@
     "latest_age": 20,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ellie-brown-6371a7.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-ellie-brown-6371a7.webp",
+      "updated_at_utc": "2026-12-31T15:52:38.233664+00:00"
     },
     "appearances": [
       {
