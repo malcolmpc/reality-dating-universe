@@ -29856,12 +29856,12 @@
     "latest_age": 22,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ellie-jackson-8f46b6.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-ellie-jackson-8f46b6.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -29919,12 +29919,12 @@
     "latest_age": 22,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ellie-jones-6a2ba7.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-ellie-jones-6a2ba7.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -30045,12 +30045,12 @@
     "latest_age": 22,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-ellisha-jade-white-8d8c18.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-ellisha-jade-white-8d8c18.jpg",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -30171,12 +30171,12 @@
     "latest_age": 32,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-elma-pazar-64c049.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-elma-pazar-64c049.jpg",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -30334,12 +30334,12 @@
     "latest_age": 24,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": "./assets/universe/elys-hutchinson.webp",
+    "photo_url": "https://photos.cavinops.com/universe/elys-hutchinson.webp",
     "photo_meta": {
-      "status": "cached",
       "source": "fandom_toohottohandle",
       "match_type": "fandom_wiki_fetch",
-      "source_url": "https://toohottohandle.fandom.com/wiki/Elys_Hutchinson"
+      "r2_key": "universe/elys-hutchinson.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -30410,12 +30410,12 @@
     "latest_age": 27,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-em-miguel-leigh-e8121e.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-em-miguel-leigh-e8121e.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -30536,12 +30536,12 @@
     "latest_age": 27,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/emily-miller.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/emily-miller.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -30710,12 +30710,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-emily-ward-5f307f.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-emily-ward-5f307f.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -30893,12 +30893,12 @@
     "latest_age": 19,
     "origin_franchise": "Love Island (UK)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-emma-jane-woodham-ec2941.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-emma-jane-woodham-ec2941.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -31082,12 +31082,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/enoch-culliver.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/enoch-culliver.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -31139,12 +31139,12 @@
     "latest_age": 24,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-eoghan-murphy-f65832.jpg",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "wikipedia_thumbnail",
+      "match_type": "wikipedia_exact_fetch",
+      "r2_key": "universe/person-eoghan-murphy-f65832.jpg",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -31202,12 +31202,12 @@
     "latest_age": 10,
     "origin_franchise": "TOO_HOT_TO_HANDLE",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/episode-9.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_toohottohandle",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/episode-9.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -31250,12 +31250,12 @@
     "latest_age": 26,
     "origin_franchise": "Love Island (AU)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-eric-gracia-de8dec.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-eric-gracia-de8dec.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -31313,12 +31313,12 @@
     "latest_age": 27,
     "origin_franchise": "Love Island (US)",
     "updated_at_utc": "2026-12-13 05:02:59",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/person-eric-hall-12e98f.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_netflix",
+      "match_type": "fandom_search_fetch",
+      "r2_key": "universe/person-eric-hall-12e98f.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
@@ -31376,12 +31376,12 @@
     "latest_age": 27,
     "origin_franchise": "LOVE_IS_BLIND",
     "updated_at_utc": "2026-12-14 21:43:51",
-    "photo_url": null,
+    "photo_url": "https://photos.cavinops.com/universe/erica-anthony.webp",
     "photo_meta": {
-      "status": "missing",
-      "source": null,
-      "match_type": null,
-      "source_url": null
+      "source": "fandom_loveisblind",
+      "match_type": "fandom_wiki_fetch",
+      "r2_key": "universe/erica-anthony.webp",
+      "updated_at_utc": "2027-01-01T16:12:28.169994+00:00"
     },
     "appearances": [
       {
